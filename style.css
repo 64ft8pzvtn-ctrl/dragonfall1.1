@@ -13,3 +13,18 @@
 
 #questtrack{position:absolute;left:15px;top:118px;max-width:220px;padding:7px 10px;background:rgba(10,9,8,.72);border-left:2px solid #c7a05f;color:#e4d1a8;font:11px/1.6 Arial,sans-serif;pointer-events:none;display:none;text-shadow:0 1px 2px #000}
 @media(max-width:700px){#questtrack{top:108px;max-width:165px;font-size:9px;padding:5px 7px}}
+
+/* Dragonfall v4: clearer combat, inventory management and full character sheet */
+.danger-btn{margin:5px 4px 0 0!important;background:linear-gradient(#6d2924,#321513)!important;border-color:#bd6255!important;color:#ffe0d8!important}
+.inventory-foot{font-size:11px;color:#b7a98e;line-height:1.6;text-align:left}
+#modal h3{color:#d9b979;font-size:14px;text-align:left;border-bottom:1px solid #5e4a31;padding:7px 0 5px;margin:12px 0 8px}
+.character-gear{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;text-align:left}
+.character-gear article{min-width:0;padding:9px;background:linear-gradient(145deg,#29231b,#13110e);border:1px solid #705a3a;border-radius:4px}
+.character-gear article small{display:block;color:#b9aa8e;font-size:10px;line-height:1.5}
+.character-gear article b{display:block;font-size:12px;overflow-wrap:anywhere;margin:3px 0}
+.character-gear article button{margin-top:5px;background:#51402a;border:1px solid #b08a54;color:#f3dfb7;padding:5px 9px;border-radius:3px;font-size:10px}
+.character-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;text-align:left}
+.character-stats div{padding:7px 9px;background:#17140f;border:1px solid #493b29;color:#cfc1a7;font-size:12px}
+.character-stats b{float:right;color:#f0d69f}
+#modal button:disabled{opacity:.5;filter:grayscale(.7)}
+@media(max-width:700px){.character-gear{grid-template-columns:repeat(2,minmax(0,1fr))}.character-stats{gap:4px}.character-stats div{font-size:11px;padding:6px}}
