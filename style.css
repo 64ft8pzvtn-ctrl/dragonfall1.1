@@ -41,3 +41,21 @@
 .inventory-filters button.active{background:linear-gradient(#8b693e,#49341e);border-color:#d2ad70;color:#fff0cf}
 .skill-actions{display:flex;justify-content:center;gap:7px;flex-wrap:wrap}
 @media(max-width:700px){.inventory-filters{gap:4px}.inventory-filters button,.skill-actions button{font-size:10px;padding:6px 7px}}
+
+
+/* Dragonfall v8: radial combat, consumable belt and cooldown clock */
+#controls{height:190px;bottom:max(10px,env(safe-area-inset-bottom))}
+.actions{position:absolute;right:14px;bottom:0;width:220px;height:174px;display:block}
+.actions button{position:absolute;width:52px;height:52px;font-size:10px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1px;padding:3px;overflow:hidden}
+.actions [data-skill="0"]{right:82px;bottom:75px}
+.actions [data-skill="1"]{right:12px;bottom:135px}
+.actions [data-skill="2"]{right:150px;bottom:75px}
+.actions [data-skill="3"]{right:82px;bottom:145px}
+.actions #attack{right:0;bottom:0;width:66px;height:66px;font-size:25px;z-index:2}
+.actions button[data-skill]::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(rgba(0,0,0,.78) calc(var(--cd,0)*1%),transparent 0);pointer-events:none}
+.actions .cd-time{position:relative;z-index:1;color:#fff4cf;font:bold 10px Arial;text-shadow:0 1px 3px #000;min-height:11px}
+#quickslots{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:flex;gap:5px;pointer-events:auto}
+#quickslots button{width:43px;height:42px;white-space:pre-line;font-size:10px;border-radius:7px;border:1px solid #a88b58;background:linear-gradient(#3a3023,#17130f);color:#e9d5a9;font:bold 13px Arial;box-shadow:0 2px 8px #000a;touch-action:none}
+#quickslots button:active{filter:brightness(1.5)}
+@media(max-width:900px){#quickslots{left:48%;bottom:19px}#quickslots button{width:35px;height:38px}.actions{right:7px;transform:scale(.92);transform-origin:bottom right}#stick-area{left:9px}}
+@media(orientation:portrait){#controls{height:155px}.actions{transform:scale(.78);right:3px}.actions [data-skill="0"]{right:72px;bottom:56px}.actions [data-skill="1"]{right:7px;bottom:105px}.actions [data-skill="2"]{right:132px;bottom:56px}.actions [data-skill="3"]{right:72px;bottom:116px}#quickslots{left:47%;bottom:12px}#quickslots button{width:30px;height:34px}}
