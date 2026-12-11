@@ -59,3 +59,6 @@
 #quickslots button:active{filter:brightness(1.5)}
 @media(max-width:900px){#quickslots{left:48%;bottom:19px}#quickslots button{width:35px;height:38px}.actions{right:7px;transform:scale(.92);transform-origin:bottom right}#stick-area{left:9px}}
 @media(orientation:portrait){#controls{height:155px}.actions{transform:scale(.78);right:3px}.actions [data-skill="0"]{right:72px;bottom:56px}.actions [data-skill="1"]{right:7px;bottom:105px}.actions [data-skill="2"]{right:132px;bottom:56px}.actions [data-skill="3"]{right:72px;bottom:116px}#quickslots{left:47%;bottom:12px}#quickslots button{width:30px;height:34px}}
+
+/* Dragonfall v9: preserve modal scroll while refreshing character, skill and inventory panels */
+#modal section,#modal .intro,.inventory-grid{overflow-anchor:none;scroll-behavior:auto}
