@@ -84,3 +84,6 @@
 #location{top:14px;left:148px}#location b{font-size:15px}#location small{font-size:10px}
 .local-map-wrap{width:min(82vw,760px);margin:8px auto}.local-map-wrap canvas{width:100%;height:auto;max-height:55vh;border:1px solid #8d7650;background:#171b15;touch-action:pan-y}
 @media(max-width:700px){#minimap{width:104px;height:104px;left:7px;top:max(7px,env(safe-area-inset-top))}#location{top:10px;left:120px}#location b{font-size:12px}#location small{font-size:8px}#brandmark{font-size:8px;top:4px}}
+
+/* v25 click-to-move map interaction */
+#local-map-large{touch-action:none;cursor:crosshair}
