@@ -8,10 +8,10 @@ const path = require('node:path');
 function makeElement(id = '') {
   const el = {
     id, style: {}, dataset: {}, classList: { add(){}, remove(){}, toggle(){}, contains(){return false;} },
-    children: [], value: '', checked: false, textContent: '', innerHTML: '',
+    children: [], value: '', checked: false, textContent: '', innerHTML: '', _queryCache:new Map(),
     addEventListener(){}, removeEventListener(){}, appendChild(x){this.children.push(x);return x;},
     remove(){}, setAttribute(){}, getAttribute(){return null;}, closest(){return null;},
-    querySelector(){return makeElement();}, querySelectorAll(){return [];},
+    querySelector(sel){if(!this._queryCache.has(sel))this._queryCache.set(sel,makeElement(`${this.id}:${sel}`));return this._queryCache.get(sel);}, querySelectorAll(){return [];},
     getBoundingClientRect(){return {left:0,top:0,width:100,height:100};},
     setPointerCapture(){}, focus(){}, click(){},
     getContext(){return ctx;}
@@ -46,7 +46,7 @@ function loadGameSnapshot(options = {}) {
     effectiveSkillRank, classSkillTreeBonus, classSkillSynergyBonus, classSkillSynergyMultiplier, classSkillSynergyBonusFromSource, amazonPassiveRank, assassinPassiveRank, barbarianPassiveRank, necromancerEffectiveRank, druidEffectiveRank, paladinEffectiveRank, sorceressEffectiveRank, castTreeSkill, castBarbarianSkill, castNecromancerSkill, castDruidSkill, castPaladinSkill, castSorceressSkill, summonCombatAlly, nearestSummonTauntTarget, addPersistentTrap, getSkillTraps:()=>skillTraps, skillProjectiles,
     setSkillStats, assassinStatWithSynergy, barbarianStat, necromancerStat, paladinStat, druidStat, sorceressStat,
     amazonSkillRanks, assassinSkillRanks, barbarianSkillRanks, necromancerSkillRanks, druidSkillRanks, paladinSkillRanks, sorceressSkillRanks, barbarianSkillBar, sorceressSkillBar,
-    setDifficultyTier: (v) => { difficultyTier = v; },
+    setDifficultyTier: (v) => { difficultyTier = v; }, enterArea, openWaypoint, getWaypointProgress:()=>JSON.parse(JSON.stringify(waypointProgress)), getAreaVisitedByDifficulty:()=>JSON.parse(JSON.stringify(areaVisitedByDifficulty)), getModalHtml:()=>document.getElementById('modal').querySelector('section').innerHTML,
     getSnapshot: () => JSON.parse(JSON.stringify({player, equipment, inventory, stash, skillRanks, amazonSkillRanks, assassinSkillRanks, barbarianSkillRanks, necromancerSkillRanks, druidSkillRanks, paladinSkillRanks, sorceressSkillRanks, difficultyTier, skillTreeBonuses:player.skillTreeBonuses}))
   };\n`;
   source = source.slice(0, marker) + injected + source.slice(marker);

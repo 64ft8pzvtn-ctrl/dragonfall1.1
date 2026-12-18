@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T08:39:34.444Z",
+  "generatedAt": "2026-12-18T09:01:35.919Z",
   "source": "game.js",
-  "sourceBytes": 841469,
+  "sourceBytes": 843082,
   "sourceLines": 2108,
   "playerFieldCount": 197,
   "unclassifiedPlayerFieldCount": 3,
@@ -8301,6 +8301,8 @@
     "joyEnd": 2100
   },
   "projectFiles": [
+    "Dragonfall_2.22_Audit_Report.md",
+    "Dragonfall_2.23_Audit_Report.md",
     "README.md",
     "assets",
     "audit",
