@@ -1,4 +1,4 @@
-# Dragonfall 2.20
+# Dragonfall 2.21
 
 基于 **Dragonfall_2.08** 原项目直接升级，没有另起项目。保留原有五幕地图、区域、任务、装备与掉落、符文/宝石、佣兵、难度、传送小站、PWA 与已有职业内容。
 
@@ -154,3 +154,22 @@
 ### 本版验证边界
 
 已加入命中公式边界/等级差测试、菜单结构检查、语法检查和静态页面布局检查。当前环境没有 iPhone Safari 真机，浏览器自动化只用于桌面 Chromium 的启动与 UI 冒烟测试；仍需在目标手机上确认触控手感。
+
+## Dragonfall 2.21：新角色出生点、HUD 重排与技能前置关系修正
+
+- 新建角色完成职业选择后，出生区域改为第一章城镇 **罗格营地（a1-01）**，不再直接进入鲜血荒地（a1-02）；旧存档按存档中记录的区域恢复，不会把已有角色强行传回城镇。
+- 重新整理战斗 HUD：8 个技能键固定为 4 列 × 2 行的网格，不再对所有技能键使用绝对定位；普攻键从技能区移出，放入 1–4 快捷物品栏所在的底部横排，并保持较大的触控尺寸。
+- 顶部地图/难度/任务等入口固定在屏幕顶部、位于小地图右侧，采用 4 列 × 2 行紧凑布局；位置不再落到小地图下方。
+- 修正六个职业技能树中 `POSTREQ` 被误当成 `prereq` 的方向错误：先按“技能 → 解锁的后续技能”构建反向关系，再生成每项技能的真实前置技能列表。
+- 死灵法师原始 `NECROMANCER_POSTREQ` 数组并非同一种出边格式，改用按技能名称明确登记的 Diablo II 前置表，修正召唤、毒骨、诅咒三系的前置关系；例如 Skeleton Mastery 需要 Raise Skeleton，Revive 需要 Raise Skeletal Mage 与 Iron Golem，Poison Explosion 需要 Poison Dagger 与 Corpse Explosion，Lower Resist 需要 Life Tap 与 Decrepify。
+- 德鲁伊 Firestorm（等级 1）现在无前置技能；Molten Boulder（等级 6）要求 Firestorm；Fissure（等级 12）要求 Molten Boulder。前置技能的学习方向与技能树连线一致。
+- 新增 `audit/tests/skill-prerequisites.test.js`，覆盖七个职业共 210 项技能的前置图：引用存在性、同树限制、等级顺序、循环依赖、重点技能链、HUD 结构和新角色出生点。
+- 存档版本升级至 50，沿用 `dragonfall-save-v24`，兼容 2.20（49）、2.19（48）、2.18（47）及更早有效存档。
+
+### 2.21 验证
+
+- `node --check game.js` 通过。
+- `node audit/run-audit.js`：82/82 项自动化测试通过。
+- 210 项职业技能施放探针：0 个运行错误、0 个无可观察效果项目。
+- 7 个技能树各 30 项，共 210 项前置关系完成图结构验证；Druid Firestorm / Molten Boulder / Fissure 与 Necromancer 多前置技能链有专门断言。
+- 浏览器截图/真机触控需以本轮实际测试记录为准；静态测试通过不等于已完成 iPhone Safari 触控验收。

@@ -197,3 +197,48 @@
 @media(max-width:700px){#menu{top:max(58px,calc(env(safe-area-inset-top) + 52px));right:6px;max-width:calc(100vw - 12px);gap:3px}#menu button{height:28px;min-width:35px;padding:0 6px;font-size:9px}#modal section{width:96vw;padding:16px 14px}.actions{right:72px;bottom:78px;width:194px;height:94px;grid-template-columns:repeat(4,44px);grid-template-rows:repeat(2,44px);gap:3px}.actions button{width:44px;height:44px;font-size:9px}.actions #attack{right:-65px;width:60px;height:60px;font-size:25px}#quickslots button{width:34px;height:36px;font-size:10px}}
 @media(orientation:portrait){#controls{height:210px}.actions{right:64px;bottom:84px;transform:none}.actions #attack{right:-61px}#quickslots{left:50%;bottom:10px}#stick-area{width:112px;height:112px;bottom:2px}}
 @media(orientation:portrait){#menu{top:max(116px,calc(env(safe-area-inset-top) + 108px));left:6px;right:6px;max-width:calc(100vw - 12px)}#questtrack{top:205px}}
+
+/* Dragonfall 2.21: deterministic HUD layout — no absolutely-positioned skill buttons. */
+#brandmark{display:none}
+#menu{z-index:24;top:max(8px,env(safe-area-inset-top));left:auto;right:10px;width:min(540px,calc(100vw - 160px));max-width:540px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:30px;gap:4px;justify-content:stretch;flex-wrap:initial;pointer-events:auto}
+#menu button{position:relative;width:100%;min-width:0;height:30px;margin:0;padding:0 4px;border-radius:4px;font-size:10px;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:clip;touch-action:manipulation}
+#minimap{z-index:12}
+#location{top:112px;left:10px;z-index:11}
+#controls{z-index:16;height:204px;bottom:max(8px,env(safe-area-inset-bottom));pointer-events:none}
+.actions{position:absolute;right:14px;left:auto;top:auto;bottom:72px;width:238px;height:112px;display:grid;grid-template-columns:repeat(4,55px);grid-template-rows:repeat(2,55px);gap:5px;align-content:end;justify-content:end;pointer-events:auto;transform:none}
+.actions button,.actions button[data-skill]{position:relative!important;inset:auto!important;width:55px;height:55px;min-width:0;min-height:0;margin:0;padding:2px;display:flex;align-items:center;justify-content:center;flex-direction:column;border-radius:50%;font-size:11px;line-height:1.1;overflow:hidden;transform:none!important}
+.actions .cd-time{display:block;min-height:10px;font-size:10px}
+#quickslots{position:absolute;left:auto;right:12px;top:auto;bottom:4px;z-index:5;display:flex;align-items:center;justify-content:flex-end;gap:5px;width:auto;transform:none;pointer-events:auto}
+#quickslots button{position:relative;width:40px;height:40px;min-width:40px;margin:0;padding:0;border-radius:7px;font-size:12px;line-height:1}
+#quickslots #attack{position:relative!important;inset:auto!important;flex:0 0 auto;width:64px;height:64px;margin:0 0 0 2px;padding:0;border-radius:50%;font-size:28px;line-height:1;z-index:2;transform:none!important}
+@media(max-width:900px){
+ #menu{left:120px;right:8px;top:max(7px,env(safe-area-inset-top));width:auto;max-width:none;grid-auto-rows:28px;gap:3px}
+ #menu button{height:28px;font-size:9px;padding:0 2px}
+ #location{top:112px;left:8px}
+ .actions{right:10px;bottom:72px;width:202px;height:94px;grid-template-columns:repeat(4,47px);grid-template-rows:repeat(2,47px);gap:4px}
+ .actions button,.actions button[data-skill]{width:47px;height:47px;font-size:10px}
+ #quickslots{right:10px;bottom:2px;gap:4px}
+ #quickslots button{width:36px;height:38px;min-width:36px}
+ #quickslots #attack{width:60px;height:60px;font-size:26px;margin-left:2px}
+}
+@media(max-width:700px){
+ #minimap{width:104px;height:104px;left:7px;top:max(7px,env(safe-area-inset-top))}
+ #menu{left:118px;right:6px;width:auto;max-width:none;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:27px;gap:3px}
+ #menu button{height:27px;min-width:0;font-size:9px;padding:0 1px}
+ #location{top:112px;left:8px}
+ #location b{font-size:12px}#location small{font-size:8px}
+ #controls{height:198px;bottom:max(6px,env(safe-area-inset-bottom))}
+ .actions{right:8px;bottom:68px;width:188px;height:88px;grid-template-columns:repeat(4,44px);grid-template-rows:repeat(2,44px);gap:4px}
+ .actions button,.actions button[data-skill]{width:44px;height:44px;font-size:9px}
+ .actions .cd-time{font-size:9px;min-height:9px}
+ #quickslots{right:8px;bottom:1px;gap:4px}
+ #quickslots button{width:34px;height:36px;min-width:34px;font-size:11px}
+ #quickslots #attack{width:58px;height:58px;font-size:25px;margin-left:2px}
+ #stick-area{left:7px;bottom:2px;width:112px;height:112px}
+}
+@media(orientation:portrait){
+ #menu{left:118px;right:6px;top:max(7px,env(safe-area-inset-top))}
+ #controls{height:198px}
+ .actions{right:8px;bottom:68px;transform:none}
+ #quickslots{left:auto;right:8px;bottom:1px;transform:none}
+}

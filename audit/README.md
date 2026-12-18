@@ -32,9 +32,10 @@ No npm packages are required; the tests use Node's built-in `node:test` runner.
 - `reports/skill-synergy-audit.md`: skill cast coverage and synergy implementation status.
 - `reports/skill-panel-diff.json` and `skill-panel-diff.md`: candidate differences between displayed skill damage ranges and actual hit/projectile inputs.
 - `reports/issues.json`: reproduced discrepancies and unresolved rule questions.
-- `tests/`: fixed reference tests and differential tests against the actual current game code.
+- `tests/`: fixed reference tests and differential tests against the actual current game code. `skill-prerequisites.test.js` audits all 210 skill prerequisite edges, cycle/level/tree consistency, known D2 chains and HUD structure.
 - `skill-cast-probe.js`: probes all 210 current skill cast entry points and records observable effects.
 - `synergy-coverage.js`: inventories skill synergy text and separates parsed damage-per-level clauses from unresolved non-damage/ambiguous clauses.
+- `reports/skill-prerequisite-audit-2.21.md`: root-cause and verification record for the 2.21 skill prerequisite correction.
 - `run-audit.js` / `run-audit.bat`: one-command regression runner for scanning, skill probes, synergy coverage, panel differences and all Node tests.
 
 ## Safety rule

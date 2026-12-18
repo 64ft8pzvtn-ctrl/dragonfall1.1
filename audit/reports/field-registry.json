@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-18T04:02:54.507Z",
+  "generatedAt": "2026-12-18T04:36:58.628Z",
   "source": "game.js",
-  "sourceBytes": 830834,
-  "sourceLines": 2068,
+  "sourceBytes": 833089,
+  "sourceLines": 2103,
   "playerFieldCount": 194,
   "unclassifiedPlayerFieldCount": 0,
   "playerFields": [
@@ -34,17 +34,17 @@
       "field": "allSkills",
       "category": "面板派生属性",
       "readLines": [
-        1500,
-        1678,
-        1679,
-        1680,
-        1837,
-        1941
+        1524,
+        1710,
+        1711,
+        1712,
+        1872,
+        1976
       ],
       "writeLines": [
         712,
-        1837,
-        1919
+        1872,
+        1954
       ],
       "readCount": 6,
       "writeCount": 3
@@ -54,24 +54,24 @@
       "category": "位置/动画/UI",
       "readLines": [
         794,
-        1918,
-        1919
+        1953,
+        1954
       ],
       "writeLines": [
         935,
-        1662,
-        1696,
-        1717,
-        1757,
-        1805,
-        1821,
-        1918,
-        1919,
-        1921,
-        1925,
-        1928,
-        1933,
-        1945
+        1694,
+        1729,
+        1751,
+        1792,
+        1840,
+        1856,
+        1953,
+        1954,
+        1956,
+        1960,
+        1963,
+        1968,
+        1980
       ],
       "readCount": 6,
       "writeCount": 19
@@ -84,21 +84,21 @@
       ],
       "writeLines": [
         935,
-        1662,
-        1696,
-        1717,
-        1757,
-        1805,
-        1821,
-        1912,
-        1918,
-        1919,
-        1921,
-        1925,
-        1928,
-        1933,
-        1945,
-        2009
+        1694,
+        1729,
+        1751,
+        1792,
+        1840,
+        1856,
+        1947,
+        1953,
+        1954,
+        1956,
+        1960,
+        1963,
+        1968,
+        1980,
+        2044
       ],
       "readCount": 1,
       "writeCount": 24
@@ -107,10 +107,10 @@
       "field": "arcanePower",
       "category": "临时战斗状态",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
-        1984
+        2019
       ],
       "readCount": 1,
       "writeCount": 1
@@ -119,12 +119,12 @@
       "field": "arcanePowerTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919,
-        1932
+        1954,
+        1967
       ],
       "writeLines": [
-        1919,
-        1984
+        1954,
+        2019
       ],
       "readCount": 2,
       "writeCount": 2
@@ -133,10 +133,10 @@
       "field": "armageddonTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 3,
       "writeCount": 1
@@ -162,17 +162,17 @@
         623
       ],
       "writeLines": [
-        1696,
-        1717,
-        1766,
-        1810,
-        1811,
-        1830,
-        1840,
-        1952,
-        1963,
-        1967,
-        1971
+        1729,
+        1751,
+        1801,
+        1845,
+        1846,
+        1865,
+        1875,
+        1987,
+        1998,
+        2002,
+        2006
       ],
       "readCount": 2,
       "writeCount": 13
@@ -182,20 +182,20 @@
       "category": "临时战斗状态",
       "readLines": [
         623,
-        1919
+        1954
       ],
       "writeLines": [
-        1696,
-        1717,
-        1766,
-        1810,
-        1811,
-        1835,
-        1919,
-        1952,
-        1963,
-        1967,
-        1971
+        1729,
+        1751,
+        1801,
+        1845,
+        1846,
+        1870,
+        1954,
+        1987,
+        1998,
+        2002,
+        2006
       ],
       "readCount": 3,
       "writeCount": 12
@@ -204,12 +204,12 @@
       "field": "assassinCharges",
       "category": "召唤物/陷阱/同伴",
       "readLines": [
-        1801,
-        1808
+        1836,
+        1843
       ],
       "writeLines": [
-        1801,
-        1808
+        1836,
+        1843
       ],
       "readCount": 8,
       "writeCount": 2
@@ -220,14 +220,14 @@
       "readLines": [
         778,
         794,
-        1871,
-        1919,
-        1933,
-        2009
+        1906,
+        1954,
+        1968,
+        2044
       ],
       "writeLines": [
-        1919,
-        1933
+        1954,
+        1968
       ],
       "readCount": 8,
       "writeCount": 2
@@ -238,10 +238,10 @@
       "readLines": [
         778,
         794,
-        1933
+        1968
       ],
       "writeLines": [
-        1933
+        1968
       ],
       "readCount": 3,
       "writeCount": 1
@@ -264,7 +264,7 @@
       "field": "attackRating",
       "category": "面板派生属性",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -276,7 +276,7 @@
       "field": "attackRatingPct",
       "category": "面板派生属性",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -288,7 +288,7 @@
       "field": "attackRatingVsDemons",
       "category": "装备与战斗修正",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -301,22 +301,22 @@
       "category": "面板派生属性",
       "readLines": [
         1480,
-        1696,
-        1805,
-        1810,
-        1839,
-        1933,
-        1945,
-        1952,
-        1975
+        1729,
+        1840,
+        1845,
+        1874,
+        1968,
+        1980,
+        1987,
+        2010
       ],
       "writeLines": [
         722,
-        1696,
-        1810,
-        1839,
-        1952,
-        1975
+        1729,
+        1845,
+        1874,
+        1987,
+        2010
       ],
       "readCount": 9,
       "writeCount": 6
@@ -328,7 +328,7 @@
         623
       ],
       "writeLines": [
-        1963
+        1998
       ],
       "readCount": 1,
       "writeCount": 1
@@ -338,11 +338,11 @@
       "category": "临时战斗状态",
       "readLines": [
         623,
-        1919
+        1954
       ],
       "writeLines": [
-        1919,
-        1963
+        1954,
+        1998
       ],
       "readCount": 2,
       "writeCount": 2
@@ -352,7 +352,7 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1827
+        1862
       ],
       "readCount": 0,
       "writeCount": 1
@@ -371,7 +371,7 @@
       "field": "baseMaxHp",
       "category": "角色元数据/存档",
       "readLines": [
-        1836
+        1871
       ],
       "writeLines": [],
       "readCount": 1,
@@ -381,7 +381,7 @@
       "field": "baseMaxMana",
       "category": "角色元数据/存档",
       "readLines": [
-        1836
+        1871
       ],
       "writeLines": [],
       "readCount": 1,
@@ -398,7 +398,7 @@
       "writeLines": [
         680,
         690,
-        1999
+        2034
       ],
       "readCount": 3,
       "writeCount": 3
@@ -407,11 +407,11 @@
       "field": "battleCommandTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1837,
-        1919
+        1872,
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -421,8 +421,8 @@
       "category": "临时战斗状态",
       "readLines": [],
       "writeLines": [
-        1836,
-        1919
+        1871,
+        1954
       ],
       "readCount": 0,
       "writeCount": 2
@@ -431,11 +431,11 @@
       "field": "battleOrdersTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1836,
-        1919
+        1871,
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -445,7 +445,7 @@
       "category": "临时战斗状态",
       "readLines": [],
       "writeLines": [
-        1840
+        1875
       ],
       "readCount": 0,
       "writeCount": 1
@@ -455,7 +455,7 @@
       "category": "临时战斗状态",
       "readLines": [],
       "writeLines": [
-        1840
+        1875
       ],
       "readCount": 0,
       "writeCount": 1
@@ -464,10 +464,10 @@
       "field": "bleedTick",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -492,8 +492,8 @@
       ],
       "writeLines": [
         623,
-        1665,
-        1919
+        1697,
+        1954
       ],
       "readCount": 3,
       "writeCount": 3
@@ -502,12 +502,12 @@
       "field": "boneArmorTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
         623,
-        1665,
-        1919
+        1697,
+        1954
       ],
       "readCount": 2,
       "writeCount": 3
@@ -516,7 +516,7 @@
       "field": "cannotBeFrozen",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1876
+        1911
       ],
       "writeLines": [
         711
@@ -530,10 +530,10 @@
       "readLines": [
         1479,
         1480,
-        1696,
-        1717,
-        1770,
-        1945
+        1729,
+        1751,
+        1805,
+        1980
       ],
       "writeLines": [
         722
@@ -549,7 +549,7 @@
       ],
       "writeLines": [
         690,
-        1999
+        2034
       ],
       "readCount": 1,
       "writeCount": 2
@@ -579,15 +579,15 @@
         1480,
         1490,
         1491,
-        1675,
-        1800,
-        1805,
-        1852,
-        1919,
-        1933,
-        1940,
-        1941,
-        2057
+        1707,
+        1835,
+        1840,
+        1887,
+        1954,
+        1968,
+        1975,
+        1976,
+        2092
       ],
       "writeLines": [
         620,
@@ -597,24 +597,24 @@
         719,
         935,
         1410,
-        1515,
-        1534,
-        1627,
-        1675,
-        1676,
-        1692,
-        1722,
-        1794,
-        1795,
-        1796,
-        1800,
-        1809,
-        1852,
-        1853,
-        1866,
-        1919,
-        1932,
-        1999
+        1539,
+        1559,
+        1659,
+        1707,
+        1708,
+        1725,
+        1757,
+        1829,
+        1830,
+        1831,
+        1835,
+        1844,
+        1887,
+        1888,
+        1901,
+        1954,
+        1967,
+        2034
       ],
       "readCount": 50,
       "writeCount": 95
@@ -624,7 +624,7 @@
       "category": "伤害与特殊攻击",
       "readLines": [
         1480,
-        1932
+        1967
       ],
       "writeLines": [
         723
@@ -648,19 +648,19 @@
       "field": "companions",
       "category": "召唤物/陷阱/同伴",
       "readLines": [
-        1773,
-        1775,
-        1779,
-        1783,
-        1784,
-        1785,
-        1866
+        1808,
+        1810,
+        1814,
+        1818,
+        1819,
+        1820,
+        1901
       ],
       "writeLines": [
-        1773,
-        1775,
-        1784,
-        2000
+        1808,
+        1810,
+        1819,
+        2035
       ],
       "readCount": 11,
       "writeCount": 4
@@ -669,7 +669,7 @@
       "field": "convictionAura",
       "category": "装备与战斗修正",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -683,7 +683,7 @@
       "readLines": [
         638,
         1480,
-        1932
+        1967
       ],
       "writeLines": [
         722
@@ -695,7 +695,7 @@
       "field": "crushingBlow",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         711
@@ -711,7 +711,7 @@
       ],
       "writeLines": [
         623,
-        1763
+        1798
       ],
       "readCount": 2,
       "writeCount": 2
@@ -721,11 +721,11 @@
       "category": "临时战斗状态",
       "readLines": [
         623,
-        1919
+        1954
       ],
       "writeLines": [
-        1763,
-        1919
+        1798,
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -738,18 +738,18 @@
         635,
         638,
         1480,
-        1662,
-        1696,
-        1716,
-        1717,
-        1757,
-        1778,
-        1802,
-        1803,
-        1804,
-        1805,
-        1822,
-        1933
+        1694,
+        1729,
+        1750,
+        1751,
+        1792,
+        1813,
+        1837,
+        1838,
+        1839,
+        1840,
+        1857,
+        1968
       ],
       "writeLines": [
         717
@@ -795,7 +795,7 @@
       "field": "damageToDemons",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -807,7 +807,7 @@
       "field": "damageToUndead",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -822,18 +822,18 @@
         769,
         793,
         1443,
-        1933,
-        1939
+        1968,
+        1974
       ],
       "writeLines": [
         936,
-        1889,
-        1912,
-        1919,
-        1921,
-        1925,
-        1928,
-        1933
+        1924,
+        1947,
+        1954,
+        1956,
+        1960,
+        1963,
+        1968
       ],
       "readCount": 5,
       "writeCount": 8
@@ -842,7 +842,7 @@
       "field": "deadlyStrike",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         711
@@ -868,7 +868,7 @@
         718,
         722,
         1474,
-        1932
+        1967
       ],
       "writeLines": [],
       "readCount": 5,
@@ -879,13 +879,13 @@
       "category": "临时战斗状态",
       "readLines": [
         623,
-        1919
+        1954
       ],
       "writeLines": [
-        1810,
-        1919,
-        1952,
-        1975
+        1845,
+        1954,
+        1987,
+        2010
       ],
       "readCount": 3,
       "writeCount": 4
@@ -894,10 +894,10 @@
       "field": "druidAuraClock",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -906,10 +906,10 @@
       "field": "druidAuraPower",
       "category": "职业技能/被动/光环",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1765
+        1800
       ],
       "readCount": 1,
       "writeCount": 1
@@ -918,10 +918,10 @@
       "field": "druidBaseMaxHp",
       "category": "角色元数据/存档",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 4,
       "writeCount": 2
@@ -930,10 +930,10 @@
       "field": "druidDamageAura",
       "category": "职业技能/被动/光环",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 1,
       "writeCount": 2
@@ -943,7 +943,7 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1766
+        1801
       ],
       "readCount": 0,
       "writeCount": 1
@@ -953,7 +953,7 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1767
+        1802
       ],
       "readCount": 0,
       "writeCount": 1
@@ -963,7 +963,7 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1767
+        1802
       ],
       "readCount": 0,
       "writeCount": 1
@@ -972,14 +972,14 @@
       "field": "druidMinions",
       "category": "召唤物/陷阱/同伴",
       "readLines": [
-        1758,
-        1866,
-        1919
+        1793,
+        1901,
+        1954
       ],
       "writeLines": [
-        1758,
-        1919,
-        2000
+        1793,
+        1954,
+        2035
       ],
       "readCount": 12,
       "writeCount": 4
@@ -988,10 +988,10 @@
       "field": "druidOakLifeBonus",
       "category": "职业技能/被动/光环",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 1,
       "writeCount": 2
@@ -1003,7 +1003,7 @@
         935
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -1022,10 +1022,10 @@
       "field": "druidSolarClock",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -1034,10 +1034,10 @@
       "field": "druidVineClock",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -1047,7 +1047,7 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1717
+        1751
       ],
       "readCount": 0,
       "writeCount": 1
@@ -1057,7 +1057,7 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1717
+        1751
       ],
       "readCount": 0,
       "writeCount": 1
@@ -1079,7 +1079,7 @@
       "category": "临时战斗状态",
       "readLines": [],
       "writeLines": [
-        1717
+        1751
       ],
       "readCount": 0,
       "writeCount": 1
@@ -1089,7 +1089,7 @@
       "category": "临时战斗状态",
       "readLines": [],
       "writeLines": [
-        1717
+        1751
       ],
       "readCount": 0,
       "writeCount": 1
@@ -1098,10 +1098,10 @@
       "field": "facing",
       "category": "位置/动画/UI",
       "readLines": [
-        1918
+        1953
       ],
       "writeLines": [
-        1918
+        1953
       ],
       "readCount": 1,
       "writeCount": 1
@@ -1110,7 +1110,7 @@
       "field": "fanaticismAura",
       "category": "装备与战斗修正",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -1135,12 +1135,12 @@
       "field": "feralRageTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919,
-        1932
+        1954,
+        1967
       ],
       "writeLines": [
-        1768,
-        1919
+        1803,
+        1954
       ],
       "readCount": 3,
       "writeCount": 2
@@ -1149,11 +1149,11 @@
       "field": "fireClawTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1768,
-        1919
+        1803,
+        1954
       ],
       "readCount": 1,
       "writeCount": 2
@@ -1162,7 +1162,7 @@
       "field": "fireDamage",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -1175,8 +1175,8 @@
       "category": "面板派生属性",
       "readLines": [
         1480,
-        1901,
-        1909
+        1936,
+        1944
       ],
       "writeLines": [
         723
@@ -1236,7 +1236,7 @@
       "field": "freezeResist",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
         712
@@ -1248,10 +1248,10 @@
       "field": "frenzyStacks",
       "category": "临时战斗状态",
       "readLines": [
-        1839
+        1874
       ],
       "writeLines": [
-        1839
+        1874
       ],
       "readCount": 1,
       "writeCount": 1
@@ -1263,7 +1263,7 @@
         440,
         443,
         1472,
-        2058
+        2093
       ],
       "writeLines": [
         440,
@@ -1271,7 +1271,7 @@
         463,
         464,
         1466,
-        2058
+        2093
       ],
       "readCount": 4,
       "writeCount": 6
@@ -1337,45 +1337,45 @@
         973,
         1445,
         1480,
-        1696,
-        1768,
-        1813,
-        1836,
-        1876,
-        1877,
-        1878,
-        1879,
-        1880,
-        1881,
-        1882,
-        1883,
-        1884,
-        1885,
-        1886,
-        1887,
-        1888,
-        1889,
-        1900,
-        1901,
-        1902,
-        1903,
-        1905,
-        1906,
-        1907,
-        1908,
-        1909,
+        1729,
+        1803,
+        1848,
+        1871,
+        1911,
         1912,
+        1913,
+        1914,
+        1915,
+        1916,
+        1917,
         1918,
         1919,
         1920,
         1921,
-        1925,
-        1928,
-        1932,
+        1922,
+        1923,
+        1924,
+        1935,
+        1936,
+        1937,
+        1938,
+        1940,
+        1941,
+        1942,
+        1943,
+        1944,
+        1947,
+        1953,
+        1954,
+        1955,
+        1956,
         1960,
-        1962,
-        1971,
-        2058
+        1963,
+        1967,
+        1995,
+        1997,
+        2006,
+        2093
       ],
       "writeLines": [
         463,
@@ -1392,45 +1392,45 @@
         935,
         973,
         1445,
-        1696,
-        1768,
-        1813,
-        1836,
-        1876,
-        1877,
-        1878,
-        1879,
-        1880,
-        1881,
-        1882,
-        1883,
-        1884,
-        1885,
-        1886,
-        1887,
-        1888,
-        1900,
-        1901,
-        1902,
-        1903,
-        1905,
-        1906,
-        1907,
-        1908,
-        1909,
+        1729,
+        1803,
+        1848,
+        1871,
+        1911,
+        1912,
+        1913,
+        1914,
+        1915,
+        1916,
+        1917,
         1918,
         1919,
         1920,
         1921,
-        1925,
-        1928,
-        1932,
-        1933,
+        1922,
+        1923,
+        1935,
+        1936,
+        1937,
+        1938,
+        1940,
+        1941,
+        1942,
+        1943,
+        1944,
+        1953,
+        1954,
+        1955,
+        1956,
         1960,
-        1962,
-        1971,
-        2000,
-        2058
+        1963,
+        1967,
+        1968,
+        1995,
+        1997,
+        2006,
+        2035,
+        2093
       ],
       "readCount": 79,
       "writeCount": 70
@@ -1440,7 +1440,7 @@
       "category": "面板派生属性",
       "readLines": [
         1480,
-        1920
+        1955
       ],
       "writeLines": [
         719
@@ -1452,12 +1452,12 @@
       "field": "hungerTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919,
-        1932
+        1954,
+        1967
       ],
       "writeLines": [
-        1768,
-        1919
+        1803,
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -1466,10 +1466,10 @@
       "field": "hurricaneTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 1
@@ -1478,10 +1478,10 @@
       "field": "hydraClock",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -1490,7 +1490,7 @@
       "field": "hydraPower",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [],
       "readCount": 1,
@@ -1500,10 +1500,10 @@
       "field": "hydraTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 1
@@ -1512,7 +1512,7 @@
       "field": "ignoreDefense",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -1525,12 +1525,12 @@
       "category": "任务/进度/经济",
       "readLines": [
         463,
-        1859,
-        2058
+        1894,
+        2093
       ],
       "writeLines": [
         463,
-        2058
+        2093
       ],
       "readCount": 4,
       "writeCount": 2
@@ -1571,27 +1571,26 @@
         1441,
         1474,
         1480,
-        1515,
-        1534,
-        1580,
-        1627,
-        1675,
-        1692,
-        1715,
-        1722,
-        1920,
-        1932,
-        2058
+        1539,
+        1559,
+        1606,
+        1659,
+        1707,
+        1725,
+        1749,
+        1757,
+        1955,
+        1967,
+        2093
       ],
       "writeLines": [
         679,
         680,
-        691,
         726,
-        2000
+        2035
       ],
       "readCount": 59,
-      "writeCount": 6
+      "writeCount": 5
     },
     {
       "field": "lifeOnKill",
@@ -1611,12 +1610,12 @@
       "readLines": [
         638,
         1480,
-        1768,
-        1932
+        1803,
+        1967
       ],
       "writeLines": [
         723,
-        1768
+        1803
       ],
       "readCount": 5,
       "writeCount": 2
@@ -1625,12 +1624,12 @@
       "field": "lifeTapTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919,
-        1932
+        1954,
+        1967
       ],
       "writeLines": [
-        1668,
-        1919
+        1700,
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -1639,7 +1638,7 @@
       "field": "lightningDamage",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -1704,25 +1703,25 @@
         973,
         1445,
         1480,
-        1662,
-        1696,
-        1717,
-        1757,
-        1803,
-        1804,
-        1805,
-        1819,
-        1836,
-        1876,
-        1886,
-        1918,
-        1919,
-        1920,
+        1694,
+        1729,
+        1751,
+        1792,
+        1838,
+        1839,
+        1840,
+        1854,
+        1871,
+        1911,
         1921,
-        1932,
-        1944,
-        1984,
-        2058
+        1953,
+        1954,
+        1955,
+        1956,
+        1967,
+        1979,
+        2019,
+        2093
       ],
       "writeLines": [
         623,
@@ -1733,26 +1732,26 @@
         726,
         973,
         1445,
-        1662,
-        1696,
-        1717,
-        1757,
-        1803,
-        1804,
-        1805,
-        1821,
-        1836,
-        1876,
-        1886,
-        1918,
-        1919,
-        1920,
+        1694,
+        1729,
+        1751,
+        1792,
+        1838,
+        1839,
+        1840,
+        1856,
+        1871,
+        1911,
         1921,
-        1932,
-        1945,
-        1984,
-        2000,
-        2058
+        1953,
+        1954,
+        1955,
+        1956,
+        1967,
+        1980,
+        2019,
+        2035,
+        2093
       ],
       "readCount": 34,
       "writeCount": 36
@@ -1774,12 +1773,12 @@
       "category": "面板派生属性",
       "readLines": [
         1480,
-        1696,
-        1920
+        1729,
+        1955
       ],
       "writeLines": [
         719,
-        1696
+        1729
       ],
       "readCount": 3,
       "writeCount": 2
@@ -1788,7 +1787,7 @@
       "field": "manaSteal",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -1800,12 +1799,12 @@
       "field": "maulTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919,
-        1932
+        1954,
+        1967
       ],
       "writeLines": [
-        1768,
-        1919
+        1803,
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -1856,25 +1855,25 @@
         973,
         1445,
         1480,
-        1696,
-        1768,
-        1813,
-        1836,
-        1918,
-        1919,
-        1920,
-        1932,
-        1933,
-        1960,
-        1962,
-        1971,
-        2058
+        1729,
+        1803,
+        1848,
+        1871,
+        1953,
+        1954,
+        1955,
+        1967,
+        1968,
+        1995,
+        1997,
+        2006,
+        2093
       ],
       "writeLines": [
         716,
-        1836,
-        1919,
-        2000
+        1871,
+        1954,
+        2035
       ],
       "readCount": 55,
       "writeCount": 5
@@ -1916,19 +1915,19 @@
         973,
         1445,
         1480,
-        1696,
-        1836,
-        1918,
-        1919,
-        1920,
-        1932,
-        1984,
-        2058
+        1729,
+        1871,
+        1953,
+        1954,
+        1955,
+        1967,
+        2019,
+        2093
       ],
       "writeLines": [
         716,
-        1836,
-        2000
+        1871,
+        2035
       ],
       "readCount": 32,
       "writeCount": 3
@@ -1965,11 +1964,11 @@
         724,
         726,
         1480,
-        1829
+        1864
       ],
       "writeLines": [
         716,
-        2000
+        2035
       ],
       "readCount": 10,
       "writeCount": 2
@@ -1988,11 +1987,11 @@
       "field": "mercAuraDamage",
       "category": "佣兵光环/派生属性",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         445,
-        1920
+        1955
       ],
       "readCount": 1,
       "writeCount": 2
@@ -2012,7 +2011,7 @@
       "category": "临时战斗状态",
       "readLines": [],
       "writeLines": [
-        1696
+        1729
       ],
       "readCount": 0,
       "writeCount": 1
@@ -2022,7 +2021,7 @@
       "category": "临时战斗状态",
       "readLines": [],
       "writeLines": [
-        1839
+        1874
       ],
       "readCount": 0,
       "writeCount": 1
@@ -2041,14 +2040,14 @@
       "field": "necroMinions",
       "category": "召唤物/陷阱/同伴",
       "readLines": [
-        1664,
-        1866,
-        1919
+        1696,
+        1901,
+        1954
       ],
       "writeLines": [
-        1664,
-        1919,
-        2000
+        1696,
+        1954,
+        2035
       ],
       "readCount": 13,
       "writeCount": 5
@@ -2058,7 +2057,7 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1663
+        1695
       ],
       "readCount": 0,
       "writeCount": 1
@@ -2068,7 +2067,7 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1663
+        1695
       ],
       "readCount": 0,
       "writeCount": 1
@@ -2085,7 +2084,7 @@
         679,
         687,
         726,
-        2000
+        2035
       ],
       "readCount": 4,
       "writeCount": 5
@@ -2106,11 +2105,11 @@
       "field": "paladinAura",
       "category": "职业技能/被动/光环",
       "readLines": [
-        1918
+        1953
       ],
       "writeLines": [
-        1696,
-        1918
+        1729,
+        1953
       ],
       "readCount": 7,
       "writeCount": 2
@@ -2119,11 +2118,11 @@
       "field": "paladinAuraHeal",
       "category": "职业技能/被动/光环",
       "readLines": [
-        1918
+        1953
       ],
       "writeLines": [
-        1696,
-        1918
+        1729,
+        1953
       ],
       "readCount": 2,
       "writeCount": 2
@@ -2143,8 +2142,8 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1802,
-        1827
+        1837,
+        1862
       ],
       "readCount": 0,
       "writeCount": 2
@@ -2154,8 +2153,8 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1802,
-        1827
+        1837,
+        1862
       ],
       "readCount": 0,
       "writeCount": 2
@@ -2165,8 +2164,8 @@
       "category": "职业技能/被动/光环",
       "readLines": [],
       "writeLines": [
-        1802,
-        1827
+        1837,
+        1862
       ],
       "readCount": 0,
       "writeCount": 2
@@ -2175,10 +2174,10 @@
       "field": "poisonDaggerPower",
       "category": "临时战斗状态",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
-        1666
+        1698
       ],
       "readCount": 1,
       "writeCount": 1
@@ -2187,12 +2186,12 @@
       "field": "poisonDaggerTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919,
-        1932
+        1954,
+        1967
       ],
       "writeLines": [
-        1666,
-        1919
+        1698,
+        1954
       ],
       "readCount": 5,
       "writeCount": 2
@@ -2202,8 +2201,8 @@
       "category": "伤害与特殊攻击",
       "readLines": [
         1480,
-        1920,
-        1932
+        1955,
+        1967
       ],
       "writeLines": [
         723
@@ -2215,7 +2214,7 @@
       "field": "poisonDuration",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         723
@@ -2249,13 +2248,13 @@
       "field": "portalGrace",
       "category": "临时战斗状态",
       "readLines": [
-        1919,
-        1920
+        1954,
+        1955
       ],
       "writeLines": [
         663,
         670,
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 3
@@ -2265,10 +2264,10 @@
       "category": "任务/进度/经济",
       "readLines": [
         723,
-        2058
+        2093
       ],
       "writeLines": [
-        2058
+        2093
       ],
       "readCount": 5,
       "writeCount": 1
@@ -2290,10 +2289,10 @@
       "field": "resistAll",
       "category": "装备与战斗修正",
       "readLines": [
-        1831
+        1866
       ],
       "writeLines": [
-        1831
+        1866
       ],
       "readCount": 1,
       "writeCount": 1
@@ -2308,7 +2307,7 @@
       "writeLines": [
         680,
         690,
-        1999
+        2034
       ],
       "readCount": 2,
       "writeCount": 3
@@ -2318,11 +2317,11 @@
       "category": "临时战斗状态",
       "readLines": [
         1443,
-        1919
+        1954
       ],
       "writeLines": [
         1443,
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -2363,10 +2362,10 @@
       "field": "shoutPower",
       "category": "临时战斗状态",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
-        1971
+        2006
       ],
       "readCount": 1,
       "writeCount": 1
@@ -2375,12 +2374,12 @@
       "field": "shoutTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919,
-        1932
+        1954,
+        1967
       ],
       "writeLines": [
-        1919,
-        1971
+        1954,
+        2006
       ],
       "readCount": 2,
       "writeCount": 2
@@ -2393,26 +2392,26 @@
         691,
         726,
         1480,
-        1515,
-        1534,
-        1580,
-        1627,
-        1675,
-        1676,
-        1692,
-        1715,
-        1722,
-        1852,
-        1853
+        1539,
+        1559,
+        1606,
+        1659,
+        1707,
+        1708,
+        1725,
+        1749,
+        1757,
+        1887,
+        1888
       ],
       "writeLines": [
         463,
         691,
         726,
-        1675,
-        1676,
-        1853,
-        2000
+        1707,
+        1708,
+        1888,
+        2035
       ],
       "readCount": 36,
       "writeCount": 27
@@ -2421,7 +2420,7 @@
       "field": "skillTreeBonuses",
       "category": "职业技能/被动/光环",
       "readLines": [
-        1499
+        1523
       ],
       "writeLines": [
         712
@@ -2436,8 +2435,8 @@
         463,
         1439,
         1472,
-        1859,
-        2058
+        1894,
+        2093
       ],
       "writeLines": [
         463,
@@ -2451,10 +2450,10 @@
       "category": "职业技能/被动/光环",
       "readLines": [
         712,
-        1717
+        1751
       ],
       "writeLines": [
-        1717
+        1751
       ],
       "readCount": 5,
       "writeCount": 1
@@ -2485,7 +2484,7 @@
       "readLines": [
         724,
         1480,
-        1829
+        1864
       ],
       "writeLines": [
         663,
@@ -2493,8 +2492,8 @@
         670,
         724,
         726,
-        1829,
-        2000
+        1864,
+        2035
       ],
       "readCount": 4,
       "writeCount": 7
@@ -2513,7 +2512,7 @@
         680,
         726,
         1481,
-        2000
+        2035
       ],
       "readCount": 5,
       "writeCount": 5
@@ -2522,12 +2521,12 @@
       "field": "statusBleed",
       "category": "临时战斗状态",
       "readLines": [
-        1876,
-        1919
+        1911,
+        1954
       ],
       "writeLines": [
-        1876,
-        1919
+        1911,
+        1954
       ],
       "readCount": 3,
       "writeCount": 2
@@ -2538,23 +2537,23 @@
       "readLines": [
         930,
         935,
-        1876,
-        1885,
-        1888,
-        1918,
-        1919,
-        1921
+        1911,
+        1920,
+        1923,
+        1953,
+        1954,
+        1956
       ],
       "writeLines": [
         930,
         935,
-        1876,
-        1885,
-        1888,
-        1906,
-        1907,
-        1919,
-        1921
+        1911,
+        1920,
+        1923,
+        1941,
+        1942,
+        1954,
+        1956
       ],
       "readCount": 14,
       "writeCount": 14
@@ -2574,13 +2573,13 @@
       "field": "summonClock",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919,
-        1958,
-        1968,
-        1977
+        1954,
+        1993,
+        2003,
+        2012
       ],
       "readCount": 2,
       "writeCount": 5
@@ -2589,12 +2588,12 @@
       "field": "summonPower",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1958,
-        1968,
-        1977
+        1993,
+        2003,
+        2012
       ],
       "readCount": 1,
       "writeCount": 3
@@ -2603,13 +2602,13 @@
       "field": "summonTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919,
-        1958,
-        1968,
-        1977
+        1954,
+        1993,
+        2003,
+        2012
       ],
       "readCount": 2,
       "writeCount": 4
@@ -2618,7 +2617,7 @@
       "field": "targetDefensePct",
       "category": "伤害与特殊攻击",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
         712
@@ -2642,10 +2641,10 @@
       "field": "thunderstormClock",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1919
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -2654,10 +2653,10 @@
       "field": "thunderstormPower",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1717
+        1751
       ],
       "readCount": 1,
       "writeCount": 1
@@ -2666,11 +2665,11 @@
       "field": "thunderstormTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919
+        1954
       ],
       "writeLines": [
-        1717,
-        1919
+        1751,
+        1954
       ],
       "readCount": 2,
       "writeCount": 2
@@ -2679,11 +2678,11 @@
       "field": "transformPower",
       "category": "临时战斗状态",
       "readLines": [
-        1932
+        1967
       ],
       "writeLines": [
-        1766,
-        1967
+        1801,
+        2002
       ],
       "readCount": 1,
       "writeCount": 2
@@ -2692,14 +2691,14 @@
       "field": "transformTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1766,
-        1919,
-        1932
+        1801,
+        1954,
+        1967
       ],
       "writeLines": [
-        1766,
-        1919,
-        1967
+        1801,
+        1954,
+        2002
       ],
       "readCount": 3,
       "writeCount": 3
@@ -2708,7 +2707,7 @@
       "field": "trapElement",
       "category": "召唤物/陷阱/同伴",
       "readLines": [
-        1920
+        1955
       ],
       "writeLines": [],
       "readCount": 1,
@@ -2718,10 +2717,10 @@
       "field": "trapPower",
       "category": "临时战斗状态",
       "readLines": [
-        1920
+        1955
       ],
       "writeLines": [
-        1953
+        1988
       ],
       "readCount": 1,
       "writeCount": 1
@@ -2730,11 +2729,11 @@
       "field": "trapPulse",
       "category": "召唤物/陷阱/同伴",
       "readLines": [
-        1920
+        1955
       ],
       "writeLines": [
-        1920,
-        1953
+        1955,
+        1988
       ],
       "readCount": 2,
       "writeCount": 3
@@ -2743,10 +2742,10 @@
       "field": "trapShots",
       "category": "召唤物/陷阱/同伴",
       "readLines": [
-        1920
+        1955
       ],
       "writeLines": [
-        1920
+        1955
       ],
       "readCount": 2,
       "writeCount": 1
@@ -2755,13 +2754,13 @@
       "field": "trapTimer",
       "category": "临时战斗状态",
       "readLines": [
-        1919,
-        1920
+        1954,
+        1955
       ],
       "writeLines": [
-        1919,
-        1920,
-        1953
+        1954,
+        1955,
+        1988
       ],
       "readCount": 2,
       "writeCount": 3
@@ -2770,10 +2769,10 @@
       "field": "trapX",
       "category": "召唤物/陷阱/同伴",
       "readLines": [
-        1920
+        1955
       ],
       "writeLines": [
-        1953
+        1988
       ],
       "readCount": 2,
       "writeCount": 1
@@ -2782,10 +2781,10 @@
       "field": "trapY",
       "category": "召唤物/陷阱/同伴",
       "readLines": [
-        1920
+        1955
       ],
       "writeLines": [
-        1953
+        1988
       ],
       "readCount": 2,
       "writeCount": 1
@@ -2841,122 +2840,122 @@
         952,
         982,
         1443,
-        1664,
-        1665,
-        1666,
-        1667,
-        1668,
-        1669,
-        1670,
-        1671,
-        1672,
         1696,
-        1717,
-        1758,
-        1759,
-        1760,
-        1761,
-        1762,
-        1763,
-        1764,
-        1765,
-        1766,
-        1768,
-        1778,
-        1788,
-        1802,
+        1697,
+        1698,
+        1699,
+        1700,
+        1701,
+        1702,
+        1703,
+        1704,
+        1729,
+        1751,
+        1793,
+        1794,
+        1795,
+        1796,
+        1797,
+        1798,
+        1799,
+        1800,
+        1801,
         1803,
-        1808,
-        1809,
-        1810,
-        1811,
-        1812,
         1813,
-        1832,
+        1823,
+        1837,
         1838,
-        1842,
+        1843,
         1844,
         1845,
         1846,
         1847,
         1848,
-        1849,
-        1866,
-        1871,
-        1875,
-        1876,
+        1867,
+        1873,
+        1877,
+        1879,
+        1880,
         1881,
         1882,
-        1885,
-        1889,
-        1896,
-        1899,
-        1900,
+        1883,
+        1884,
         1901,
-        1902,
-        1903,
-        1905,
         1906,
-        1908,
-        1909,
-        1915,
-        1918,
-        1919,
+        1910,
+        1911,
+        1916,
+        1917,
         1920,
-        1921,
-        1922,
-        1925,
-        1930,
-        1933,
+        1924,
+        1931,
         1934,
         1935,
+        1936,
+        1937,
+        1938,
+        1940,
+        1941,
+        1943,
+        1944,
         1950,
-        1951,
-        1952,
         1953,
+        1954,
         1955,
         1956,
         1957,
-        1958,
-        1961,
-        1963,
+        1960,
         1965,
-        1966,
-        1967,
         1968,
+        1969,
         1970,
-        1971,
-        1972,
-        1973,
-        1975,
-        1976,
-        1978,
-        1979,
-        1980,
-        1981,
-        1983,
-        1984,
         1985,
         1986,
+        1987,
+        1988,
+        1990,
         1991,
+        1992,
+        1993,
+        1996,
+        1998,
+        2000,
+        2001,
+        2002,
+        2003,
+        2005,
+        2006,
+        2007,
+        2008,
+        2010,
+        2011,
+        2013,
+        2014,
         2015,
-        2061
+        2016,
+        2018,
+        2019,
+        2020,
+        2021,
+        2026,
+        2050,
+        2096
       ],
       "writeLines": [
         663,
         664,
         670,
         1443,
-        1696,
-        1717,
-        1808,
-        1845,
-        1918,
-        1933,
-        1951,
-        1973,
-        1985,
-        2066
+        1729,
+        1751,
+        1843,
+        1880,
+        1953,
+        1968,
+        1986,
+        2008,
+        2020,
+        2101
       ],
       "readCount": 240,
       "writeCount": 17
@@ -2972,7 +2971,7 @@
       "writeLines": [
         679,
         726,
-        2000
+        2035
       ],
       "readCount": 3,
       "writeCount": 5
@@ -3004,122 +3003,122 @@
         952,
         982,
         1443,
-        1664,
-        1665,
-        1666,
-        1667,
-        1668,
-        1669,
-        1670,
-        1671,
-        1672,
         1696,
-        1717,
-        1758,
-        1759,
-        1760,
-        1761,
-        1762,
-        1763,
-        1764,
-        1765,
-        1766,
-        1768,
-        1778,
-        1788,
-        1802,
+        1697,
+        1698,
+        1699,
+        1700,
+        1701,
+        1702,
+        1703,
+        1704,
+        1729,
+        1751,
+        1793,
+        1794,
+        1795,
+        1796,
+        1797,
+        1798,
+        1799,
+        1800,
+        1801,
         1803,
-        1808,
-        1809,
-        1810,
-        1811,
-        1812,
         1813,
-        1832,
+        1823,
+        1837,
         1838,
-        1842,
+        1843,
         1844,
         1845,
         1846,
         1847,
         1848,
-        1849,
-        1866,
-        1871,
-        1875,
-        1876,
+        1867,
+        1873,
+        1877,
+        1879,
+        1880,
         1881,
         1882,
-        1885,
-        1889,
-        1896,
-        1899,
-        1900,
+        1883,
+        1884,
         1901,
-        1902,
-        1903,
-        1905,
         1906,
-        1908,
-        1909,
-        1915,
-        1918,
-        1919,
+        1910,
+        1911,
+        1916,
+        1917,
         1920,
-        1921,
-        1922,
-        1925,
-        1930,
-        1933,
+        1924,
+        1931,
         1934,
         1935,
+        1936,
+        1937,
+        1938,
+        1940,
+        1941,
+        1943,
+        1944,
         1950,
-        1951,
-        1952,
         1953,
+        1954,
         1955,
         1956,
         1957,
-        1958,
-        1961,
-        1963,
+        1960,
         1965,
-        1966,
-        1967,
         1968,
+        1969,
         1970,
-        1971,
-        1972,
-        1973,
-        1975,
-        1976,
-        1978,
-        1979,
-        1980,
-        1981,
-        1983,
-        1984,
         1985,
         1986,
+        1987,
+        1988,
+        1990,
         1991,
+        1992,
+        1993,
+        1996,
+        1998,
+        2000,
+        2001,
+        2002,
+        2003,
+        2005,
+        2006,
+        2007,
+        2008,
+        2010,
+        2011,
+        2013,
+        2014,
         2015,
-        2061
+        2016,
+        2018,
+        2019,
+        2020,
+        2021,
+        2026,
+        2050,
+        2096
       ],
       "writeLines": [
         663,
         664,
         670,
         1443,
-        1696,
-        1717,
-        1808,
-        1845,
-        1918,
-        1933,
-        1951,
-        1973,
-        1985,
-        2066
+        1729,
+        1751,
+        1843,
+        1880,
+        1953,
+        1968,
+        1986,
+        2008,
+        2020,
+        2101
       ],
       "readCount": 241,
       "writeCount": 17
@@ -3336,7 +3335,7 @@
         1429,
         1430,
         1457,
-        2058
+        2093
       ],
       "playerLines": [
         620,
@@ -3346,7 +3345,7 @@
         712
       ],
       "itemStatLines": [
-        2058
+        2093
       ],
       "explicitAggregateList": true,
       "itemLabelLine": 1457,
@@ -3379,23 +3378,23 @@
         1427,
         1428,
         1457,
-        1500,
-        1678,
-        1679,
-        1680,
-        1837,
-        1919,
-        1941
+        1524,
+        1710,
+        1711,
+        1712,
+        1872,
+        1954,
+        1976
       ],
       "playerLines": [
         712,
-        1500,
-        1678,
-        1679,
-        1680,
-        1837,
-        1919,
-        1941
+        1524,
+        1710,
+        1711,
+        1712,
+        1872,
+        1954,
+        1976
       ],
       "gearLines": [
         712
@@ -3616,9 +3615,9 @@
         1473,
         1476,
         1480,
-        1925,
-        1928,
-        2058
+        1960,
+        1963,
+        2093
       ],
       "playerLines": [
         623,
@@ -3632,7 +3631,7 @@
         718
       ],
       "itemStatLines": [
-        2058
+        2093
       ],
       "explicitAggregateList": true,
       "itemLabelLine": 1457,
@@ -3711,11 +3710,11 @@
         1422,
         1429,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         709,
@@ -3742,11 +3741,11 @@
         1286,
         1337,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -3792,11 +3791,11 @@
         712,
         1369,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -3849,26 +3848,26 @@
         1426,
         1457,
         1480,
-        1696,
-        1805,
-        1810,
-        1839,
-        1933,
-        1945,
-        1952,
-        1975
+        1729,
+        1840,
+        1845,
+        1874,
+        1968,
+        1980,
+        1987,
+        2010
       ],
       "playerLines": [
         722,
         1480,
-        1696,
-        1805,
-        1810,
-        1839,
-        1933,
-        1945,
-        1952,
-        1975
+        1729,
+        1840,
+        1845,
+        1874,
+        1968,
+        1980,
+        1987,
+        2010
       ],
       "gearLines": [
         722
@@ -4051,11 +4050,11 @@
         1314,
         1382,
         1457,
-        1876
+        1911
       ],
       "playerLines": [
         711,
-        1876
+        1911
       ],
       "gearLines": [
         711
@@ -4086,19 +4085,19 @@
         1457,
         1479,
         1480,
-        1696,
-        1717,
-        1770,
-        1945
+        1729,
+        1751,
+        1805,
+        1980
       ],
       "playerLines": [
         722,
         1479,
         1480,
-        1696,
-        1717,
-        1770,
-        1945
+        1729,
+        1751,
+        1805,
+        1980
       ],
       "gearLines": [
         722
@@ -4203,12 +4202,12 @@
         1410,
         1457,
         1480,
-        1932
+        1967
       ],
       "playerLines": [
         723,
         1480,
-        1932
+        1967
       ],
       "gearLines": [
         723
@@ -4313,11 +4312,11 @@
         712,
         1425,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -4345,13 +4344,13 @@
         1414,
         1457,
         1480,
-        1932
+        1967
       ],
       "playerLines": [
         638,
         722,
         1480,
-        1932
+        1967
       ],
       "gearLines": [
         722
@@ -4374,11 +4373,11 @@
         1328,
         1355,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         711,
-        1932
+        1967
       ],
       "gearLines": [
         711
@@ -4439,53 +4438,53 @@
         1457,
         1480,
         1494,
-        1526,
-        1571,
-        1619,
-        1652,
-        1655,
-        1660,
-        1662,
-        1664,
-        1667,
-        1671,
-        1672,
+        1550,
+        1596,
+        1645,
         1684,
+        1687,
+        1692,
+        1694,
         1696,
-        1700,
-        1706,
+        1699,
+        1703,
+        1704,
         1716,
-        1717,
-        1757,
-        1758,
-        1764,
-        1778,
-        1787,
-        1790,
-        1802,
-        1803,
-        1804,
-        1805,
-        1806,
-        1808,
-        1809,
-        1812,
+        1729,
+        1733,
+        1739,
+        1750,
+        1751,
+        1792,
+        1793,
+        1799,
+        1813,
         1822,
-        1848,
-        1875,
-        1877,
-        1888,
-        1897,
-        1899,
-        1904,
-        1919,
-        1920,
-        1921,
-        1925,
-        1928,
-        1930,
-        1933,
-        2058
+        1825,
+        1837,
+        1838,
+        1839,
+        1840,
+        1841,
+        1843,
+        1844,
+        1847,
+        1857,
+        1883,
+        1910,
+        1912,
+        1923,
+        1932,
+        1934,
+        1939,
+        1954,
+        1955,
+        1956,
+        1960,
+        1963,
+        1965,
+        1968,
+        2093
       ],
       "playerLines": [
         632,
@@ -4493,18 +4492,18 @@
         638,
         717,
         1480,
-        1662,
-        1696,
-        1716,
-        1717,
-        1757,
-        1778,
-        1802,
-        1803,
-        1804,
-        1805,
-        1822,
-        1933
+        1694,
+        1729,
+        1750,
+        1751,
+        1792,
+        1813,
+        1837,
+        1838,
+        1839,
+        1840,
+        1857,
+        1968
       ],
       "gearLines": [
         698,
@@ -4512,7 +4511,7 @@
         709
       ],
       "itemStatLines": [
-        2058
+        2093
       ],
       "explicitAggregateList": true,
       "itemLabelLine": 1457,
@@ -4655,11 +4654,11 @@
         1345,
         1368,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -4692,11 +4691,11 @@
         1352,
         1362,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -4718,11 +4717,11 @@
         1226,
         1355,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         711,
-        1932
+        1967
       ],
       "gearLines": [
         711
@@ -4848,16 +4847,16 @@
         1457,
         1474,
         1480,
-        1932,
-        1999,
-        2004
+        1967,
+        2034,
+        2039
       ],
       "playerLines": [
         717,
         718,
         722,
         1474,
-        1932
+        1967
       ],
       "gearLines": [
         717,
@@ -4940,8 +4939,8 @@
         1372,
         1457,
         1480,
-        1999,
-        2004
+        2034,
+        2039
       ],
       "playerLines": [
         680,
@@ -5028,11 +5027,11 @@
         722,
         1429,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712,
@@ -5129,11 +5128,11 @@
         1345,
         1350,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -5195,14 +5194,14 @@
         1414,
         1457,
         1480,
-        1901,
-        1909
+        1936,
+        1944
       ],
       "playerLines": [
         723,
         1480,
-        1901,
-        1909
+        1936,
+        1944
       ],
       "gearLines": [
         723
@@ -5319,11 +5318,11 @@
         1340,
         1356,
         1457,
-        1919
+        1954
       ],
       "playerLines": [
         712,
-        1919
+        1954
       ],
       "gearLines": [
         712
@@ -5564,63 +5563,63 @@
         1466,
         1470,
         1480,
-        1664,
         1696,
-        1717,
-        1758,
-        1768,
-        1776,
-        1778,
-        1784,
-        1802,
-        1804,
+        1729,
+        1751,
+        1793,
+        1803,
+        1811,
         1813,
-        1836,
-        1860,
-        1866,
-        1876,
-        1877,
-        1878,
-        1879,
-        1880,
-        1881,
-        1882,
-        1883,
-        1884,
-        1885,
-        1886,
-        1887,
-        1888,
-        1889,
-        1897,
-        1900,
+        1819,
+        1837,
+        1839,
+        1848,
+        1871,
+        1895,
         1901,
-        1902,
-        1903,
-        1904,
-        1905,
-        1906,
-        1907,
-        1908,
-        1909,
-        1910,
+        1911,
         1912,
+        1913,
+        1914,
+        1915,
+        1916,
+        1917,
         1918,
         1919,
         1920,
         1921,
-        1925,
-        1928,
-        1931,
+        1922,
+        1923,
+        1924,
         1932,
-        1933,
+        1935,
+        1936,
+        1937,
+        1938,
+        1939,
+        1940,
+        1941,
+        1942,
+        1943,
+        1944,
+        1945,
+        1947,
+        1953,
+        1954,
+        1955,
+        1956,
         1960,
-        1962,
-        1971,
-        1999,
-        2000,
-        2004,
-        2058
+        1963,
+        1966,
+        1967,
+        1968,
+        1995,
+        1997,
+        2006,
+        2034,
+        2035,
+        2039,
+        2093
       ],
       "playerLines": [
         463,
@@ -5640,47 +5639,47 @@
         973,
         1445,
         1480,
-        1696,
-        1768,
-        1813,
-        1836,
-        1876,
-        1877,
-        1878,
-        1879,
-        1880,
-        1881,
-        1882,
-        1883,
-        1884,
-        1885,
-        1886,
-        1887,
-        1888,
-        1889,
-        1900,
-        1901,
-        1902,
-        1903,
-        1905,
-        1906,
-        1907,
-        1908,
-        1909,
+        1729,
+        1803,
+        1848,
+        1871,
+        1911,
         1912,
+        1913,
+        1914,
+        1915,
+        1916,
+        1917,
         1918,
         1919,
         1920,
         1921,
-        1925,
-        1928,
-        1932,
-        1933,
+        1922,
+        1923,
+        1924,
+        1935,
+        1936,
+        1937,
+        1938,
+        1940,
+        1941,
+        1942,
+        1943,
+        1944,
+        1947,
+        1953,
+        1954,
+        1955,
+        1956,
         1960,
-        1962,
-        1971,
-        2000,
-        2058
+        1963,
+        1967,
+        1968,
+        1995,
+        1997,
+        2006,
+        2035,
+        2093
       ],
       "gearLines": [
         709,
@@ -5688,7 +5687,7 @@
       ],
       "itemStatLines": [
         680,
-        2058
+        2093
       ],
       "explicitAggregateList": true,
       "itemLabelLine": 1457,
@@ -5737,12 +5736,12 @@
         1414,
         1457,
         1480,
-        1920
+        1955
       ],
       "playerLines": [
         719,
         1480,
-        1920
+        1955
       ],
       "gearLines": [
         719
@@ -5788,11 +5787,11 @@
         1345,
         1426,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -5845,7 +5844,7 @@
         1227,
         1293,
         1457,
-        1686
+        1718
       ],
       "playerLines": [
         712
@@ -5914,15 +5913,15 @@
         1430,
         1457,
         1480,
-        1768,
-        1932
+        1803,
+        1967
       ],
       "playerLines": [
         638,
         723,
         1480,
-        1768,
-        1932
+        1803,
+        1967
       ],
       "gearLines": [
         723
@@ -5979,11 +5978,11 @@
         1352,
         1376,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -6230,42 +6229,42 @@
         1466,
         1470,
         1480,
-        1526,
-        1571,
-        1628,
-        1630,
-        1633,
-        1639,
-        1645,
+        1550,
+        1596,
+        1660,
         1662,
-        1684,
-        1696,
-        1700,
-        1706,
+        1665,
+        1671,
+        1677,
+        1694,
         1716,
-        1717,
-        1757,
-        1803,
-        1804,
-        1805,
-        1819,
-        1821,
-        1836,
-        1860,
-        1876,
-        1886,
-        1918,
-        1919,
-        1920,
+        1729,
+        1733,
+        1739,
+        1750,
+        1751,
+        1792,
+        1838,
+        1839,
+        1840,
+        1854,
+        1856,
+        1871,
+        1895,
+        1911,
         1921,
-        1932,
-        1944,
-        1945,
-        1984,
-        1999,
-        2000,
-        2004,
-        2058
+        1953,
+        1954,
+        1955,
+        1956,
+        1967,
+        1979,
+        1980,
+        2019,
+        2034,
+        2035,
+        2039,
+        2093
       ],
       "playerLines": [
         623,
@@ -6278,28 +6277,28 @@
         973,
         1445,
         1480,
-        1662,
-        1696,
-        1717,
-        1757,
-        1803,
-        1804,
-        1805,
-        1819,
-        1821,
-        1836,
-        1876,
-        1886,
-        1918,
-        1919,
-        1920,
+        1694,
+        1729,
+        1751,
+        1792,
+        1838,
+        1839,
+        1840,
+        1854,
+        1856,
+        1871,
+        1911,
         1921,
-        1932,
-        1944,
-        1945,
-        1984,
-        2000,
-        2058
+        1953,
+        1954,
+        1955,
+        1956,
+        1967,
+        1979,
+        1980,
+        2019,
+        2035,
+        2093
       ],
       "gearLines": [
         716
@@ -6350,14 +6349,14 @@
         1422,
         1457,
         1480,
-        1696,
-        1920
+        1729,
+        1955
       ],
       "playerLines": [
         719,
         1480,
-        1696,
-        1920
+        1729,
+        1955
       ],
       "gearLines": [
         719
@@ -6415,11 +6414,11 @@
         1362,
         1373,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -6608,8 +6607,8 @@
       "lines": [
         1378,
         1457,
-        1700,
-        1706
+        1733,
+        1739
       ],
       "playerLines": [],
       "gearLines": [],
@@ -6839,14 +6838,14 @@
         1406,
         1457,
         1480,
-        1920,
-        1932
+        1955,
+        1967
       ],
       "playerLines": [
         723,
         1480,
-        1920,
-        1932
+        1955,
+        1967
       ],
       "gearLines": [
         723
@@ -6871,11 +6870,11 @@
         1304,
         1328,
         1363,
-        1932
+        1967
       ],
       "playerLines": [
         723,
-        1932
+        1967
       ],
       "gearLines": [
         723
@@ -7156,7 +7155,7 @@
         1454,
         1457,
         1472,
-        1859
+        1894
       ],
       "playerLines": [],
       "gearLines": [
@@ -7215,12 +7214,12 @@
         1382,
         1457,
         1480,
-        1526,
-        1684,
-        1829,
-        1999,
-        2000,
-        2004
+        1550,
+        1716,
+        1864,
+        2034,
+        2035,
+        2039
       ],
       "playerLines": [
         663,
@@ -7229,8 +7228,8 @@
         724,
         726,
         1480,
-        1829,
-        2000
+        1864,
+        2035
       ],
       "gearLines": [
         716
@@ -7549,8 +7548,8 @@
         1457,
         1474,
         1480,
-        1999,
-        2004
+        2034,
+        2039
       ],
       "playerLines": [
         717,
@@ -7572,11 +7571,11 @@
         697,
         712,
         1457,
-        1932
+        1967
       ],
       "playerLines": [
         712,
-        1932
+        1967
       ],
       "gearLines": [
         712
@@ -7597,7 +7596,7 @@
         1423,
         1443,
         1457,
-        1896
+        1931
       ],
       "playerLines": [
         712,
@@ -7648,8 +7647,8 @@
         1289,
         1457,
         1480,
-        1999,
-        2004
+        2034,
+        2039
       ],
       "playerLines": [
         680,
@@ -8077,128 +8076,130 @@
     "addStat": 1481,
     "currentSkills": 1490,
     "recommendedSkillOrder": 1491,
-    "classSkillTreeBonus": 1499,
-    "effectiveSkillRank": 1500,
-    "classSkillDataList": 1501,
-    "classSkillHardRank": 1502,
-    "classSkillSynergyBonus": 1503,
-    "classSkillSynergyMultiplier": 1504,
-    "classSkillSynergyBonusFromSource": 1505,
-    "amazonEffectiveRank": 1506,
-    "assassinEffectiveRank": 1507,
-    "barbarianEffectiveRank": 1508,
-    "necromancerEffectiveRank": 1509,
-    "druidEffectiveRank": 1510,
-    "paladinEffectiveRank": 1511,
-    "sorceressEffectiveRank": 1512,
-    "amazonRank": 1513,
-    "amazonPrereqMet": 1514,
-    "amazonCanLearn": 1515,
-    "amazonSkillIndex": 1516,
-    "roundToDecimal": 1517,
-    "getBaseIncrement": 1518,
-    "setSpecialStats": 1519,
-    "getSynergySkill": 1520,
-    "setSkillStats": 1521,
-    "barbarianRank": 1531,
-    "barbarianIndex": 1532,
-    "barbarianPrereqMet": 1533,
-    "barbarianCanLearn": 1534,
-    "barbarianSynergyRank": 1535,
-    "barbarianStat": 1536,
-    "barbarianMasteryBonus": 1565,
-    "barbarianSpecial": 1566,
-    "assassinRank": 1577,
-    "assassinIndex": 1578,
-    "assassinPrereqMet": 1579,
-    "assassinCanLearn": 1580,
-    "assassinSynergyFor": 1581,
-    "assassinSynergyMultiplier": 1582,
-    "assassinStat": 1583,
-    "assassinStatWithSynergy": 1615,
-    "necromancerRank": 1624,
-    "necromancerIndex": 1625,
-    "necromancerPrereqMet": 1626,
-    "necromancerCanLearn": 1627,
-    "necromancerStat": 1628,
-    "necromancerSpecial": 1660,
-    "necromancerSynergyBonus": 1661,
-    "castNecromancerSkill": 1662,
-    "applyRecommendedSkills": 1675,
-    "resetSkills": 1676,
-    "classTreeRank": 1677,
-    "amazonPassiveRank": 1678,
-    "assassinPassiveRank": 1679,
-    "barbarianPassiveRank": 1680,
-    "paladinRank": 1689,
-    "paladinIndex": 1690,
-    "paladinPrereqMet": 1691,
-    "paladinCanLearn": 1692,
-    "paladinSynergy": 1693,
-    "paladinStat": 1694,
-    "paladinSpecial": 1695,
-    "castPaladinSkill": 1696,
-    "sorceressRank": 1712,
-    "sorceressIndex": 1713,
-    "sorceressPrereqMet": 1714,
-    "sorceressCanLearn": 1715,
-    "sorceressStat": 1716,
-    "castSorceressSkill": 1717,
-    "druidRank": 1719,
-    "druidIndex": 1720,
-    "druidPrereqMet": 1721,
-    "druidCanLearn": 1722,
-    "druidSynergy": 1723,
-    "druidStat": 1724,
-    "druidSpecial": 1756,
-    "castDruidSkill": 1757,
-    "summonCombatAlly": 1772,
-    "updateCombatAllies": 1782,
-    "treeSkillList": 1794,
-    "treeSkillBar": 1795,
-    "treeSkillRank": 1796,
-    "assignTreeSkill": 1797,
-    "refreshTreeSkillButtons": 1798,
-    "chooseTreeSkillSlot": 1799,
-    "castTreeSkill": 1800,
-    "castBarbarianSkill": 1815,
-    "openSkillTree": 1852,
-    "upgradeSkill": 1853,
-    "questMarker": 1854,
-    "questProgress": 1855,
-    "openNpc": 1856,
-    "acceptQuest": 1863,
-    "turnInQuest": 1864,
-    "drawAtmosphere": 1865,
-    "draw": 1866,
-    "bossSpecial": 1872,
-    "eliteSpecial": 1892,
-    "styleRadius": 1917,
-    "update": 1918,
-    "combatKillCheck": 1931,
-    "playerHit": 1932,
-    "attack": 1933,
-    "inAimFan": 1934,
-    "chooseTarget": 1935,
-    "skillSynergyBonus": 1937,
-    "skill": 1938,
-    "openWaypoint": 1990,
-    "interact": 1991,
-    "showModal": 1992,
-    "openMap": 1994,
-    "chooseClass": 1995,
-    "openClassSelect": 2004,
-    "sceneNeedsContinuousLoop": 2006,
-    "targetFrameInterval": 2014,
-    "scheduleFrame": 2019,
-    "stopFrame": 2020,
-    "frame": 2021,
-    "wakeGameLoop": 2031,
-    "pauseGameForBackground": 2032,
-    "resumeGameFromBackground": 2041,
-    "begin": 2055,
-    "joyMove": 2060,
-    "joyEnd": 2060
+    "buildSkillPrerequisites": 1498,
+    "buildSkillPrerequisitesFromNames": 1511,
+    "classSkillTreeBonus": 1523,
+    "effectiveSkillRank": 1524,
+    "classSkillDataList": 1525,
+    "classSkillHardRank": 1526,
+    "classSkillSynergyBonus": 1527,
+    "classSkillSynergyMultiplier": 1528,
+    "classSkillSynergyBonusFromSource": 1529,
+    "amazonEffectiveRank": 1530,
+    "assassinEffectiveRank": 1531,
+    "barbarianEffectiveRank": 1532,
+    "necromancerEffectiveRank": 1533,
+    "druidEffectiveRank": 1534,
+    "paladinEffectiveRank": 1535,
+    "sorceressEffectiveRank": 1536,
+    "amazonRank": 1537,
+    "amazonPrereqMet": 1538,
+    "amazonCanLearn": 1539,
+    "amazonSkillIndex": 1540,
+    "roundToDecimal": 1541,
+    "getBaseIncrement": 1542,
+    "setSpecialStats": 1543,
+    "getSynergySkill": 1544,
+    "setSkillStats": 1545,
+    "barbarianRank": 1556,
+    "barbarianIndex": 1557,
+    "barbarianPrereqMet": 1558,
+    "barbarianCanLearn": 1559,
+    "barbarianSynergyRank": 1560,
+    "barbarianStat": 1561,
+    "barbarianMasteryBonus": 1590,
+    "barbarianSpecial": 1591,
+    "assassinRank": 1603,
+    "assassinIndex": 1604,
+    "assassinPrereqMet": 1605,
+    "assassinCanLearn": 1606,
+    "assassinSynergyFor": 1607,
+    "assassinSynergyMultiplier": 1608,
+    "assassinStat": 1609,
+    "assassinStatWithSynergy": 1641,
+    "necromancerRank": 1656,
+    "necromancerIndex": 1657,
+    "necromancerPrereqMet": 1658,
+    "necromancerCanLearn": 1659,
+    "necromancerStat": 1660,
+    "necromancerSpecial": 1692,
+    "necromancerSynergyBonus": 1693,
+    "castNecromancerSkill": 1694,
+    "applyRecommendedSkills": 1707,
+    "resetSkills": 1708,
+    "classTreeRank": 1709,
+    "amazonPassiveRank": 1710,
+    "assassinPassiveRank": 1711,
+    "barbarianPassiveRank": 1712,
+    "paladinRank": 1722,
+    "paladinIndex": 1723,
+    "paladinPrereqMet": 1724,
+    "paladinCanLearn": 1725,
+    "paladinSynergy": 1726,
+    "paladinStat": 1727,
+    "paladinSpecial": 1728,
+    "castPaladinSkill": 1729,
+    "sorceressRank": 1746,
+    "sorceressIndex": 1747,
+    "sorceressPrereqMet": 1748,
+    "sorceressCanLearn": 1749,
+    "sorceressStat": 1750,
+    "castSorceressSkill": 1751,
+    "druidRank": 1754,
+    "druidIndex": 1755,
+    "druidPrereqMet": 1756,
+    "druidCanLearn": 1757,
+    "druidSynergy": 1758,
+    "druidStat": 1759,
+    "druidSpecial": 1791,
+    "castDruidSkill": 1792,
+    "summonCombatAlly": 1807,
+    "updateCombatAllies": 1817,
+    "treeSkillList": 1829,
+    "treeSkillBar": 1830,
+    "treeSkillRank": 1831,
+    "assignTreeSkill": 1832,
+    "refreshTreeSkillButtons": 1833,
+    "chooseTreeSkillSlot": 1834,
+    "castTreeSkill": 1835,
+    "castBarbarianSkill": 1850,
+    "openSkillTree": 1887,
+    "upgradeSkill": 1888,
+    "questMarker": 1889,
+    "questProgress": 1890,
+    "openNpc": 1891,
+    "acceptQuest": 1898,
+    "turnInQuest": 1899,
+    "drawAtmosphere": 1900,
+    "draw": 1901,
+    "bossSpecial": 1907,
+    "eliteSpecial": 1927,
+    "styleRadius": 1952,
+    "update": 1953,
+    "combatKillCheck": 1966,
+    "playerHit": 1967,
+    "attack": 1968,
+    "inAimFan": 1969,
+    "chooseTarget": 1970,
+    "skillSynergyBonus": 1972,
+    "skill": 1973,
+    "openWaypoint": 2025,
+    "interact": 2026,
+    "showModal": 2027,
+    "openMap": 2029,
+    "chooseClass": 2030,
+    "openClassSelect": 2039,
+    "sceneNeedsContinuousLoop": 2041,
+    "targetFrameInterval": 2049,
+    "scheduleFrame": 2054,
+    "stopFrame": 2055,
+    "frame": 2056,
+    "wakeGameLoop": 2066,
+    "pauseGameForBackground": 2067,
+    "resumeGameFromBackground": 2076,
+    "begin": 2090,
+    "joyMove": 2095,
+    "joyEnd": 2095
   },
   "projectFiles": [
     "README.md",
