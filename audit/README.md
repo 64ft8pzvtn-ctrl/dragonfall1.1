@@ -41,3 +41,5 @@ No npm packages are required; the tests use Node's built-in `node:test` runner.
 ## Safety rule
 
 A test named `live-differential` may intentionally assert that current game output differs from a D2 reference. Such a test is a defect reproduction, not a green-light acceptance test. Do not change its expected value to make the game pass. After a confirmed repair, convert it into an equality assertion and retain the pre-fix case as a regression fixture.
+
+- `tests/summon-lifecycle.test.js`: 2.22 menu 4+5 layout, summon caps/replacement/HP/lifetime, Hydra stacking, trap caps, Thunderstorm/Hurricane and Blade Shield refresh.

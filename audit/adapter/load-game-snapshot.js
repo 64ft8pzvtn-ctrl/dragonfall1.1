@@ -36,14 +36,14 @@ function loadGameSnapshot(options = {}) {
   const injected = `\n const __auditHitLog = []; const __auditOriginalPlayerHit = playerHit; playerHit = function(e, base, element='physical'){ __auditHitLog.push({base,element,targetHp:e?.hp}); return __auditOriginalPlayerHit(e,base,element); };
  globalThis.__DRAGONFALL_AUDIT__ = {
     player, classes, equipment, inventory, stash, GREEN_SET_CATALOG, GREEN_SET_NAMES,
-    enemies, skillCD, amazonSkillBar, assassinSkillBar, barbarianSkillBar, necromancerSkillBar, druidSkillBar, paladinSkillBar, sorceressSkillBar,
+    enemies, skillCD, amazonSkillBar, assassinSkillBar, barbarianSkillBar, necromancerSkillBar, druidSkillBar, paladinSkillBar, sorceressSkillBar, necromancerSkillRanks, druidSkillRanks, sorceressSkillRanks, skillTraps,
     setEnemies: (v) => { enemies = v; }, setSkillBar: (classId,slot,id) => { const m={amazon:amazonSkillBar,assassin:assassinSkillBar,barbarian:barbarianSkillBar,necromancer:necromancerSkillBar,druid:druidSkillBar,paladin:paladinSkillBar,sorceress:sorceressSkillBar}; m[classId][slot]=id; },
     getHitLog: () => __auditHitLog.slice(), clearHitLog: () => { __auditHitLog.length=0; },
-    AMAZON_SKILLS, BARBARIAN_SKILLS, ASSASSIN_SKILLS, NECROMANCER_SKILLS, PALADIN_SKILLS, DRUID_SKILLS, SORCERESS_SKILLS,
+    AMAZON_SKILLS, BARBARIAN_SKILLS, ASSASSIN_SKILLS, NECROMANCER_SKILLS, PALADIN_SKILLS, DRUID_SKILLS, SORCERESS_SKILLS, necromancerSkillBar, druidSkillBar, sorceressSkillBar,
     RUNEWORDS, RUNE_LIST, GEM_DATA, D2_BASE_CATALOG, UNIQUE_CATALOG, affixPool,
     gemEffectForSlot, runeSocketStats, socketBonus, detectRuneword, equipItem, unequipItem,
     recalcStats, effectiveResist, incomingDamage, playerHit, gainXP, addStat, save, restore, localStorage,
-    effectiveSkillRank, classSkillTreeBonus, classSkillSynergyBonus, classSkillSynergyMultiplier, classSkillSynergyBonusFromSource, amazonPassiveRank, assassinPassiveRank, barbarianPassiveRank, necromancerEffectiveRank, druidEffectiveRank, paladinEffectiveRank, sorceressEffectiveRank, castTreeSkill, castBarbarianSkill, castNecromancerSkill, castDruidSkill, castPaladinSkill, castSorceressSkill, skillProjectiles,
+    effectiveSkillRank, classSkillTreeBonus, classSkillSynergyBonus, classSkillSynergyMultiplier, classSkillSynergyBonusFromSource, amazonPassiveRank, assassinPassiveRank, barbarianPassiveRank, necromancerEffectiveRank, druidEffectiveRank, paladinEffectiveRank, sorceressEffectiveRank, castTreeSkill, castBarbarianSkill, castNecromancerSkill, castDruidSkill, castPaladinSkill, castSorceressSkill, summonCombatAlly, nearestSummonTauntTarget, addPersistentTrap, getSkillTraps:()=>skillTraps, skillProjectiles,
     setSkillStats, assassinStatWithSynergy, barbarianStat, necromancerStat, paladinStat, druidStat, sorceressStat,
     amazonSkillRanks, assassinSkillRanks, barbarianSkillRanks, necromancerSkillRanks, druidSkillRanks, paladinSkillRanks, sorceressSkillRanks, barbarianSkillBar, sorceressSkillBar,
     setDifficultyTier: (v) => { difficultyTier = v; },

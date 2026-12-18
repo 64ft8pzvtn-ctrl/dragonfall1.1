@@ -1,10 +1,10 @@
 {
   "projectVersion": "2.19",
   "baseDamage": 100,
-  "generatedAt": "2026-12-18T04:37:03.767Z",
+  "generatedAt": "2026-12-18T08:39:39.716Z",
   "skillsProbed": 210,
-  "comparableRanges": 56,
-  "mismatchCandidates": 42,
+  "comparableRanges": 53,
+  "mismatchCandidates": 40,
   "comparisons": [
     {
       "classId": "amazon",
@@ -399,23 +399,6 @@
     },
     {
       "classId": "assassin",
-      "skillId": "pt3r2c3",
-      "skillName": "Blade Sentinel",
-      "displayType": "generic",
-      "displayMin": 9,
-      "displayMax": 13,
-      "actualMin": 252.7798,
-      "actualMax": 252.7798,
-      "actualSources": [
-        "projectile"
-      ],
-      "ratioHigh": 19.445,
-      "ratioLow": 28.087,
-      "mismatch": true,
-      "statText": "Duration: 4.5 Seconds<br>Damage: 9-13<br>+3/8 Weapon Damage"
-    },
-    {
-      "classId": "assassin",
       "skillId": "pt3r4c3",
       "skillName": "Blade Fury",
       "displayType": "generic",
@@ -430,23 +413,6 @@
       "ratioLow": 16.033,
       "mismatch": true,
       "statText": "Damage: 11-13<br>+3/4 Weapon Damage<br>Mana Cost: 7 Per Blade"
-    },
-    {
-      "classId": "assassin",
-      "skillId": "pt3r6c3",
-      "skillName": "Blade Shield",
-      "displayType": "generic",
-      "displayMin": 6,
-      "displayMax": 35,
-      "actualMin": 220.4475,
-      "actualMax": 220.4475,
-      "actualSources": [
-        "hit"
-      ],
-      "ratioHigh": 6.298,
-      "ratioLow": 36.741,
-      "mismatch": true,
-      "statText": "Damage: 6-35<br>+1/4 Weapon Damage<br>Duration: 20 Seconds<br>Mana Cost: 27"
     },
     {
       "classId": "barbarian",
@@ -922,23 +888,6 @@
       ],
       "ratioHigh": 0.384,
       "ratioLow": 0.693,
-      "mismatch": false,
-      "statText": "Lightning Damage: 136-245 · Mana: 4.5"
-    },
-    {
-      "classId": "sorceress",
-      "skillId": "pt2r5c1",
-      "skillName": "Thunderstorm",
-      "displayType": "lightning",
-      "displayMin": 136,
-      "displayMax": 245,
-      "actualMin": 188.37,
-      "actualMax": 188.37,
-      "actualSources": [
-        "projectile"
-      ],
-      "ratioHigh": 0.769,
-      "ratioLow": 1.385,
       "mismatch": false,
       "statText": "Lightning Damage: 136-245 · Mana: 4.5"
     },

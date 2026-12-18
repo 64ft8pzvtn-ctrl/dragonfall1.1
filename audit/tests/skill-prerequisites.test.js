@@ -111,9 +111,11 @@ test('all eight skill keys are in one 4x2 grid; attack shares bottom quickslot r
  assert.match(css,/grid-template-columns:repeat\(4,55px\)/);
  assert.match(css,/grid-template-rows:repeat\(2,55px\)/);
 });
-test('all nine menu controls are top-anchored to the right of the minimap',()=>{
+test('all nine menu controls are compactly arranged in two rows (4+5) to the right of the minimap',()=>{
  const menu=html.match(/<div id="menu">([\s\S]*?)<\/div>/)?.[1]||'';
  assert.equal((menu.match(/<button/g)||[]).length,9);
  assert.match(css,/#menu\{z-index:24;top:max\(8px,env\(safe-area-inset-top\)\);left:auto;right:10px;width:min\(540px/);
- assert.match(css,/grid-template-columns:repeat\(3,minmax\(0,1fr\)\)/);
+ assert.match(css,/grid-template-columns:repeat\(20,minmax\(0,1fr\)\)/);
+ assert.match(css,/#menu button\{grid-column:span 5/);
+ assert.match(css,/#menu button:nth-child\(n\+5\)\{grid-column:span 4\}/);
 });

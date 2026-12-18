@@ -1,7 +1,7 @@
 {
   "projectVersion": "2.19",
   "baseDamage": 0,
-  "generatedAt": "2026-12-18T04:37:03.653Z",
+  "generatedAt": "2026-12-18T08:39:39.593Z",
   "skillCount": 210,
   "classes": {
     "amazon": 30,
@@ -574,7 +574,7 @@
       "description": "Creates a duplicate of yourself that draws fire from enemies",
       "synergy": "none",
       "special": "none",
-      "statText": "Life: +10%<br>Duration: 10 Seconds<br>Mana Cost: 73",
+      "statText": "Decoys: 1<br>Life: 284<br>Duration: 19.5 Seconds<br>Mana Cost: 73",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -634,7 +634,7 @@
       "description": "Summons a powerful Valkyrie ally",
       "synergy": "Decoy: +20% Life per Level<br>Penetrate: +40 Attack Rating per Level<br>Critical Strike<br>Dodge<br>Avoid<br>Evade",
       "special": "none",
-      "statText": "Life: 528<br>Attack: +40%<br>Mana Cost: 25",
+      "statText": "Max Valkyries: 1<br>Life: 324<br>Duration: 19.5 Seconds<br>Attack: +40%<br>Mana Cost: 25",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -1647,7 +1647,7 @@
       "description": "Summon a shadow of yourself that mimics your skills and fights by your side.",
       "synergy": "none",
       "special": "none",
-      "statText": "Life: 376<br>Attack: +40%<br>Defense Bonus: +12%<br>Mana Cost: 27",
+      "statText": "Shadows: 1<br>Life: 264<br>Duration: 19.5 Seconds<br>Attack: +40%<br>Defense Bonus: +12%<br>Mana Cost: 27",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -1751,7 +1751,7 @@
       "description": "Summon a powerful shadow of yourself to fight by your side.",
       "synergy": "none",
       "special": "none",
-      "statText": "Life: 376<br>Attack: +40%<br>Resist All: 5%<br>Mana Cost: 35",
+      "statText": "Shadows: 1<br>Life: 354<br>Duration: 19.5 Seconds<br>Attack: +40%<br>Resist All: 5%<br>Mana Cost: 35",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -1819,7 +1819,7 @@
       "description": "Throw a web of lightning to shock your enemies.",
       "synergy": "Fire Blast: +1 Missile per 3 Levels; Charged Bolt Sentry: +11% Lightning Damage per Level; Lightning Sentry: +11% Lightning Damage per Level; Death Sentry: +11% Lightning Damage per Level",
       "special": "none",
-      "statText": "Spikes: 6<br>Duration: 3.6 Seconds<br>Lightning Damage: 13-33<br>Mana Cost: 6",
+      "statText": "Traps: Max 5<br>Duration: 8.65 Seconds<br>Spikes: 6<br>Duration: 3.6 Seconds<br>Lightning Damage: 13-33<br>Mana Cost: 6",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -1849,19 +1849,11 @@
       "description": "Set a spinning blade to patrol between you and target point.",
       "synergy": "none",
       "special": "Mana Cost: 7; Shoots 5 Times",
-      "statText": "Duration: 4.5 Seconds<br>Damage: 9-13<br>+3/8 Weapon Damage",
+      "statText": "Sentinels: Max 5<br>Duration: 4.5 Seconds<br>Damage: 9-13<br>+3/8 Weapon Damage",
       "castResult": true,
       "error": null,
       "hitLog": [],
-      "projectiles": [
-        {
-          "damage": 62.71979999999999,
-          "element": "physical",
-          "skill": "Blade Sentinel",
-          "life": 1.65,
-          "pierce": 0
-        }
-      ],
+      "projectiles": [],
       "minions": [],
       "effects": {
         "armorBuff": 0,
@@ -1887,7 +1879,7 @@
       "description": "A trap that emits charged bolts at enemies that pass near.",
       "synergy": "Shock Web: +1 Bolt per 3 Levels; Lightning Sentry: +1 Shot per 4 Levels; Fire Blast: +6% Lightning Damage per Level; Lightning Sentry: +6% Lightning Damage per Level; Death Sentry: +6% Lightning Damage per Level",
       "special": "Shoots 5 Times; releases 5 Charged Bolts; Mana Cost: 13",
-      "statText": "Lightning Damage: 10-28<br>Mana Cost: 13",
+      "statText": "Traps: Max 5<br>Duration: 8+0.65 Seconds<br>Lightning Damage: 10-28<br>Mana Cost: 13",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -1917,7 +1909,7 @@
       "description": "A trap that emits waves of fire.",
       "synergy": "Fire Blast: +8% Fire Damage per Level; Wake of Inferno: +8% Fire Damage per Level",
       "special": "none",
-      "statText": "Fire Damage: 7-12<br>Mana Cost: 13",
+      "statText": "Traps: Max 5<br>Duration: 8+0.65 Seconds<br>Fire Damage: 7-12<br>Mana Cost: 13",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -1983,7 +1975,7 @@
       "description": "A trap that shoots lightning to scorch passing enemies.",
       "synergy": "Shock Web: +12% Lightning Damage per Level; Charged Bolt Sentry: +12% Lightning Damage per Level; Death Sentry: +12% Lightning Damage per Level",
       "special": "Shoots 10 Times",
-      "statText": "Lightning Damage: 30-90<br>Mana Cost: 20",
+      "statText": "Traps: Max 5<br>Duration: 8+0.65 Seconds<br>Lightning Damage: 30-90<br>Mana Cost: 20",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -2013,7 +2005,7 @@
       "description": "Trap that sprays fire at passing enemies.",
       "synergy": "Wake of Fire: +0.5 Yards per Level; Fire Blast: +10% Fire Damage per Level; Wake of Fire: +7% Fire Damage per Level; Death Sentry: +10% Fire Damage per Level",
       "special": "Shoots 10 Times",
-      "statText": "Fire Damage: 37-69<br>Mana Cost: 20",
+      "statText": "Traps: Max 5<br>Duration: 8+0.65 Seconds<br>Fire Damage: 37-69<br>Mana Cost: 20",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -2043,7 +2035,7 @@
       "description": "Trap that shoots lightning at your enemies or explodes nearby corpses, laying waste to more enemies.",
       "synergy": "Fire Blast: +1 Shot per 3 Levels; Lightning Sentry: +12% Lightning Damage per Level",
       "special": "Corpse Explosion Damage: 40-80% of Corpse Life; Shoots 5 Times",
-      "statText": "Radius: 3.3 Yards<br>Lightning Damage: 64-112%<br>Mana Cost: 20",
+      "statText": "Traps: Max 5<br>Duration: 8+0.65 Seconds<br>Radius: 3.3 Yards<br>Lightning Damage: 64-112%<br>Mana Cost: 20",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -2076,13 +2068,7 @@
       "statText": "Damage: 6-35<br>+1/4 Weapon Damage<br>Duration: 20 Seconds<br>Mana Cost: 27",
       "castResult": true,
       "error": null,
-      "hitLog": [
-        {
-          "base": 54.69749999999999,
-          "element": "physical",
-          "targetHp": 1000000
-        }
-      ],
+      "hitLog": [],
       "projectiles": [],
       "minions": [],
       "effects": {
@@ -2096,7 +2082,7 @@
         "sorceressPassiveRanks": null,
         "paladinAura": null
       },
-      "enemyHpAfter": 999945,
+      "enemyHpAfter": 1000000,
       "enemyStatus": {}
     },
     {
@@ -3134,7 +3120,7 @@
       "description": "Raises a skeleton warrior from a nearby corpse to fight for you.",
       "synergy": "Skeleton Mastery: +7% Damage per Level",
       "special": "技能具有召唤、尸体引爆或持续状态效果",
-      "statText": "Skeletons: 1<br>Damage: 8-14<br>Life: 98<br>Mana Cost: 3",
+      "statText": "Skeletons: 1 (每次施放 +1)<br>Life: 108<br>Duration: 常驻，直到被击杀或替换<br>Damage: 8-14<br>Life: 98<br>Mana Cost: 3",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -3146,7 +3132,7 @@
           "hp": 108,
           "damage": 29.7,
           "element": "physical",
-          "life": 9999
+          "life": 999999
         }
       ],
       "effects": {
@@ -3173,7 +3159,7 @@
       "description": "Summons a clay golem that slows enemies it strikes.",
       "synergy": "Golem Mastery: +20% Life per Level",
       "special": "技能具有召唤、尸体引爆或持续状态效果",
-      "statText": "Golem Life: 155<br>Attack: 17<br>Slow: 22%<br>Mana Cost: 9",
+      "statText": "Golems: 1<br>Life: 224<br>Duration: 常驻，直到被击杀或替换<br>Attack: 17<br>Slow: 22%<br>Mana Cost: 9",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -3185,7 +3171,7 @@
           "hp": 224,
           "damage": 37.949999999999996,
           "element": "physical",
-          "life": 9999
+          "life": 999999
         }
       ],
       "effects": {
@@ -3242,7 +3228,7 @@
       "description": "Raises a skeletal mage that attacks with elemental missiles.",
       "synergy": "Skeleton Mastery: +7% Life per Level",
       "special": "技能具有召唤、尸体引爆或持续状态效果",
-      "statText": "Mages: 1<br>Elemental Damage: 13-23<br>Life: 70<br>Mana Cost: 5",
+      "statText": "Mages: 1 (每次施放 +1)<br>Life: 80<br>Duration: 常驻，直到被击杀或替换<br>Elemental Damage: 13-23<br>Life: 70<br>Mana Cost: 5",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -3254,7 +3240,7 @@
           "hp": 80,
           "damage": 24.75,
           "element": "cold",
-          "life": 9999
+          "life": 999999
         }
       ],
       "effects": {
@@ -3281,7 +3267,7 @@
       "description": "Summons a blood golem that shares a portion of the life you gain.",
       "synergy": "Clay Golem / Golem Mastery: +20% Life per Level",
       "special": "技能具有召唤、尸体引爆或持续状态效果",
-      "statText": "Golem Life: 172<br>Damage: 19<br>Life Returned:  Blood Golem shares healing with you<br>Mana Cost: 11",
+      "statText": "Golems: 1<br>Life: 224<br>Duration: 常驻，直到被击杀或替换<br>Damage: 19<br>Life Returned:  Blood Golem shares healing with you<br>Mana Cost: 11",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -3293,7 +3279,7 @@
           "hp": 224,
           "damage": 37.949999999999996,
           "element": "physical",
-          "life": 9999
+          "life": 999999
         }
       ],
       "effects": {
@@ -3350,7 +3336,7 @@
       "description": "Creates an iron golem from a metallic item; it gains properties of the item.",
       "synergy": "Clay Golem / Golem Mastery: +20% Life per Level",
       "special": "技能具有召唤、尸体引爆或持续状态效果",
-      "statText": "Golem Life: 220<br>Damage: 24<br>Reflect: 10%<br>Mana Cost: 13",
+      "statText": "Golems: 1<br>Life: 224<br>Duration: 常驻，直到被击杀或替换<br>Damage: 24<br>Reflect: 10%<br>Mana Cost: 13",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -3362,7 +3348,7 @@
           "hp": 224,
           "damage": 37.949999999999996,
           "element": "physical",
-          "life": 9999
+          "life": 999999
         }
       ],
       "effects": {
@@ -3389,7 +3375,7 @@
       "description": "Summons a fire golem that damages nearby enemies and absorbs fire.",
       "synergy": "Golem Mastery: +20% Life per Level",
       "special": "技能具有召唤、尸体引爆或持续状态效果",
-      "statText": "Golem Life: 265<br>Fire Damage: 30-48<br>Fire Absorb: 23%<br>Mana Cost: 21",
+      "statText": "Golems: 1<br>Life: 224<br>Duration: 常驻，直到被击杀或替换<br>Fire Damage: 30-48<br>Fire Absorb: 23%<br>Mana Cost: 21",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -3401,7 +3387,7 @@
           "hp": 224,
           "damage": 37.949999999999996,
           "element": "fire",
-          "life": 9999
+          "life": 999999
         }
       ],
       "effects": {
@@ -3428,7 +3414,7 @@
       "description": "Temporarily raises a slain monster to fight at your side.",
       "synergy": "Skeleton Mastery: +7% Damage per Level",
       "special": "技能具有召唤、尸体引爆或持续状态效果",
-      "statText": "Revived Monsters: 1<br>Duration: 70 Seconds<br>Damage: +30%<br>Mana Cost: 16",
+      "statText": "Revived Monsters: 1 (每次施放 +1)<br>Life: 175<br>Duration: 70 Seconds<br>Damage: +30%<br>Mana Cost: 16",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -3618,7 +3604,7 @@
       "description": "Creates a wall of bone that blocks and damages enemies.",
       "synergy": "Bone Armor / Bone Prison: +15% Life per Level",
       "special": "none",
-      "statText": "Wall Life: 135<br>Bone Armor Synergy: +15% Absorb per Level<br>Mana Cost: 7",
+      "statText": "Wall Life: 135<br>Duration: 7.5 Seconds<br>Bone Armor Synergy: +15% Absorb per Level<br>Mana Cost: 7",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -3715,7 +3701,7 @@
       "description": "Creates a cage of bone around a target.",
       "synergy": "Bone Armor / Bone Wall: +15% Life per Level",
       "special": "none",
-      "statText": "Prison Life: 108<br>Bone Armor Synergy: +15% Absorb per Level<br>Mana Cost: 9",
+      "statText": "Prison Life: 108<br>Duration: 7.5 Seconds<br>Bone Armor Synergy: +15% Absorb per Level<br>Mana Cost: 9",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -5384,7 +5370,7 @@
       "description": "Open volcanic vents below your enemies, burning them to a crisp",
       "synergy": "Firestorm: +12% Fire Damage per Level; Volcano: +12% Fire Damage per Level",
       "special": null,
-      "statText": "Fire Damage: 15-25<br>Duration: 3.2 Seconds",
+      "statText": "Fire Damage: 15-25<br>Duration: 5.25 Seconds",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -5503,7 +5489,7 @@
       "description": "Summon forth a volcano to rain death and destruction over your enemies",
       "synergy": "Molten Boulder: +12% Damage per Level; Fissure: +12% Fire Damage per Level; Armageddon: +12% Fire Damage per Level",
       "special": null,
-      "statText": "Physical Damage: 8-10<br>Fire Damage: 8-11<br>Mana Cost: 25",
+      "statText": "Physical Damage: 8-10<br>Fire Damage: 8-11<br>Duration: 5.25 Seconds<br>Mana Cost: 25",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -5986,7 +5972,7 @@
       "description": "Summon ravens to peck out the eyes of your enemies",
       "synergy": "none",
       "special": null,
-      "statText": "Damage: 2-4<br>12 Hits<br>Ravens: 1<br>Mana Cost Per Raven: 6",
+      "statText": "Ravens: 1 (每次施放 +1)<br>Life: 72<br>Duration: 33 Seconds / 12 Hits<br>Damage: 2-4<br>Mana Cost Per Raven: 6",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6025,7 +6011,7 @@
       "description": "Summon a vine that spreads disease to all it contacts",
       "synergy": "none",
       "special": null,
-      "statText": "Life: 50<br>Poison Damage: 5-5<br>Over 4 Seconds<br>Mana Cost: 8",
+      "statText": "Vines: 1<br>Life: 172<br>Duration: 38 Seconds<br>Poison Damage: 5-5<br>Over 4 Seconds<br>Mana Cost: 8",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6064,7 +6050,7 @@
       "description": "Summon a spirit pet that increases life for you and your party",
       "synergy": "none",
       "special": null,
-      "statText": "Life: 60<br>Party Life: +30%<br>Radius: 20 Yards<br>Mana Cost: 15",
+      "statText": "Spirits: 1<br>Life: 202<br>Duration: 64 Seconds<br>Party Life: +30%<br>Radius: 20 Yards<br>Mana Cost: 15",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6103,7 +6089,7 @@
       "description": "Summon a wolf with teleporting ability to fight by your side",
       "synergy": "Summon Dire Wolf; Summon Grizzly",
       "special": null,
-      "statText": "Damage: 2.4-7.199999999999999<br>Wolves: 1<br>Attack: +50%<br>Defense: +50%<br>Mana Cost: 15",
+      "statText": "Wolves: 1 (每次施放 +1)<br>Life: 147<br>Duration: 被击杀或被替换<br>Damage: 2.4-7.199999999999999<br>Attack: +50%<br>Defense: +50%<br>Mana Cost: 15",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6115,7 +6101,7 @@
           "hp": 147,
           "damage": 24.05,
           "element": "physical",
-          "life": 9999
+          "life": 999999
         }
       ],
       "effects": {
@@ -6142,7 +6128,7 @@
       "description": "Summon a vine that eats corpses and replenishes your life",
       "synergy": "none",
       "special": null,
-      "statText": "Life: 90<br>Heals: 4.35%<br>Mana Cost: 10",
+      "statText": "Vines: 1<br>Life: 162<br>Duration: 48 Seconds<br>Heals: 4.35%<br>Mana Cost: 10",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6181,7 +6167,7 @@
       "description": "Summon a spirit pet that adds to the damage and attack rating of you and your party",
       "synergy": "none",
       "special": null,
-      "statText": "Life: 136<br>Damage: +20%<br>Attack: +25%<br>Radius: 20 Yards<br>Mana Cost: 20",
+      "statText": "Spirits: 1<br>Life: 202<br>Duration: 64 Seconds<br>Damage: +20%<br>Attack: +25%<br>Radius: 20 Yards<br>Mana Cost: 20",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6220,7 +6206,7 @@
       "description": "Summon a wolf that becomes enraged, eating corpses to increase damage it does to enemies",
       "synergy": "Summon Spirit Wolf; Summon Grizzly",
       "special": null,
-      "statText": "Life: 4900<br>Damage: 9.6-16.8<br>Wolves: 1<br>Life Bonus: +50%<br>Mana Cost: 20",
+      "statText": "Dire Wolves: 1 (每次施放 +1)<br>Life: 242<br>Duration: 被击杀或被替换<br>Damage: 9.6-16.8<br>Wolves: 1<br>Life Bonus: +50%<br>Mana Cost: 20",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6232,7 +6218,7 @@
           "hp": 242,
           "damage": 42.55,
           "element": "physical",
-          "life": 9999
+          "life": 999999
         }
       ],
       "effects": {
@@ -6259,7 +6245,7 @@
       "description": "Summon a vine that eats corpses and replenishes your mana",
       "synergy": "none",
       "special": null,
-      "statText": "Life: 165<br>Mana Recovery Rate: 2.0500000000000003%<br>Mana Cost: 14",
+      "statText": "Vines: 1<br>Life: 162<br>Duration: 48 Seconds<br>Mana Recovery Rate: 2.0500000000000003%<br>Mana Cost: 14",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6298,7 +6284,7 @@
       "description": "Summon spirit pet that reflects damage taken by you and your party back at your enemies",
       "synergy": "none",
       "special": null,
-      "statText": "Life: 213<br>50% Damage Returned<br>Radius: 20 Yards<br>Mana Cost: 25",
+      "statText": "Spirits: 1<br>Life: 182<br>Duration: 64 Seconds<br>50% Damage Returned<br>Radius: 20 Yards<br>Mana Cost: 25",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6337,7 +6323,7 @@
       "description": "Summon a ferocious grizzly bear",
       "synergy": "Summon Spirit Wolf; Summon Dire Wolf",
       "special": null,
-      "statText": "Damage: 37.5-75<br>Damage Bonus: +25%<br>Mana Cost: 40",
+      "statText": "Grizzly: 1<br>Life: 542<br>Duration: 被击杀或被替换<br>Damage: 37.5-75<br>Damage Bonus: +25%<br>Mana Cost: 40",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6349,7 +6335,7 @@
           "hp": 542,
           "damage": 66.60000000000001,
           "element": "physical",
-          "life": 9999
+          "life": 999999
         }
       ],
       "effects": {
@@ -6414,7 +6400,7 @@
       "description": "Increases your defense rating and freezes enemies that hit you",
       "synergy": "Frozen Armor: +10 Seconds and +5% Freeze Length per Level; Shiver Armor: +10 Seconds and +5% Freeze Length; Chilling Armor: +10 Seconds and +5% Freeze Length",
       "special": "防御、移动、被动增益或召唤效果",
-      "statText": "Defense: +31% · Duration 120s",
+      "statText": "Defense: +31% · Duration 12s",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6520,7 +6506,7 @@
       "description": "Increases your defense rating, freezes and damages enemies that hit you",
       "synergy": "Frozen Armor: +10 Seconds and +9% Cold Damage per Level; Chilling Armor: +10 Seconds and +9% Cold Damage per Level",
       "special": "防御、移动、被动增益或召唤效果",
-      "statText": "Defense: +31% · Duration 120s",
+      "statText": "Defense: +31% · Duration 12s",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6620,7 +6606,7 @@
       "description": "Increases defense and discharges an ice bolt in retaliation against ranged attackers",
       "synergy": "Frozen Armor: +10 Seconds and +7% Cold Damage per Level; Shiver Armor: +10 Seconds and +7% Cold Damage per Level",
       "special": "防御、移动、被动增益或召唤效果",
-      "statText": "Defense: +31% · Duration 120s",
+      "statText": "Defense: +31% · Duration 12s",
       "castResult": true,
       "error": null,
       "hitLog": [],
@@ -6994,19 +6980,11 @@
       "description": "Summons a deadly thunderstorm that strikes your enemies with bolts of lightning",
       "synergy": "none",
       "special": "none",
-      "statText": "Lightning Damage: 28-51 · Mana: 4.5",
+      "statText": "Duration: 9 Seconds<br>Lightning Damage: 28-51<br>Mana Cost: 4.5",
       "castResult": true,
       "error": null,
       "hitLog": [],
-      "projectiles": [
-        {
-          "damage": 53.82,
-          "element": "lightning",
-          "skill": "Thunderstorm",
-          "life": 1.6,
-          "pierce": 0
-        }
-      ],
+      "projectiles": [],
       "minions": [],
       "effects": {
         "armorBuff": 0,
@@ -7376,7 +7354,7 @@
       "description": "Summons a multi-headed beast of flame to reduce your enemies to ashes",
       "synergy": "Fire Bolt: +3% Fire Damage per Level; Fire Ball: +3% Fire Damage per Level",
       "special": "防御、移动、被动增益或召唤效果",
-      "statText": "Duration: 10s · Fire Damage: 22-35",
+      "statText": "Hydras: 1 per cast / Max 6<br>Life: 194<br>Duration: 10.4 Seconds<br>Fire Damage: 22-35",
       "castResult": true,
       "error": null,
       "hitLog": [],
