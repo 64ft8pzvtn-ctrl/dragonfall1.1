@@ -1,4 +1,4 @@
-# Dragonfall 2.09
+# Dragonfall 2.19
 
 基于 **Dragonfall_2.08** 原项目直接升级，没有另起项目。保留原有五幕地图、区域、任务、装备与掉落、符文/宝石、佣兵、难度、传送小站、PWA 与已有职业内容。
 
@@ -118,3 +118,25 @@
 - Cow King's Leathers 仅在秘密奶牛关掉落。
 - 为 Bul-Kathos 双剑增加第二武器槽。
 - 存档版本升级至 46，沿用原存档位置。
+
+
+## Dragonfall 2.18
+
+- 在 2.17 基础上新增 8 套扩展/精华绿色套装：M'avina's Battle Hymn、Natalya's Odium、Naj's Ancient Vestige、Orphan's Call、Sander's Folly、Sazabi's Grand Tribute、Tal Rasha's Wrappings、Trang-Oul's Avatar。
+- 新增 33 件固定套装部件；累计 32 套、127 件，保留此前 24 套/94 件装备及其掉落与套装奖励。
+- 按单件资料落实职业限制：M'avina 弓仅 Amazon、Natalya 刺客爪仅 Assassin、Tal Rasha 法球仅 Sorceress、Trang-Oul Cantor Trophy 仅 Necromancer；其余非职业专属部件仍可跨职业装备。
+- 存档版本升级至 47，继续使用原有 `dragonfall-save-v24` 存档位置，兼容 2.17 及更早存档。
+- 部分原版专属机制（例如 Amazon/Assassin 技能树细分加成、跨职业技能授予、吸血鬼变身外观、传送充能与部分触发技能）受当前战斗系统支持范围限制，已保留词缀数据但不等同于完整原版模拟。
+
+
+## Dragonfall 2.19：数值系统审计与首批修复
+
+- 从 2.18 原项目继续升级，未重建项目；保留全部职业、技能、装备、符文、宝石、套装与原存档键。
+- 新增独立 `audit/` 目录：静态字段注册、规则分类、独立参考计算引擎、实际游戏 VM 适配器、差分测试、技能施放探针、协同覆盖扫描和审计报告。
+- 已扫描并分类 194 个 player 字段、142 个装备/套装词缀字段和 210 个职业技能 ID；没有未分类的 player 字段。
+- 已修复：职业技能等级隔离；13 项职业技能树加成接入；被动技能读取软技能等级；修复 Barbarian 职业技能加成重复计入；保留抗性 overcap 并在难度惩罚后应用上限；装备自身 `requirementsPct` 生效；装备需求可使用其他已装备物品、镶嵌和已激活套装奖励提供的力量/敏捷；武器 ED 与非武器 ED 分阶段计算；核实 Aldur's Rhythm 的 +200% 是对恶魔伤害而非 weapon ED；修复负数资源上限、当前 HP/Mana 为 0 时换装自动补满的问题，以及 6 个重复聚合词缀导致的属性翻倍。
+- 已将 161 条可识别的百分比伤害/每级技能协同接入七职业实际伤害链；Fist of the Heavens 的 Holy Bolt 与 Lightning 分量分开计算。其余 163 条非伤害协同和 7 条格式不明确的伤害协同仍待逐项核实。
+- 210 个技能施放入口均通过自动探针；技能面板/实战伤害扫描发现 56 个可比较区间，其中 42 个（player.damage=100）及 25 个（player.damage=0）是需要逐技能核实的差异候选，并非全部已确认为公式错误。
+- 51 项 Node.js 自动化测试全部通过。Windows 用户可双击 `audit\run-audit.bat`；也可运行 `node audit/run-audit.js`。无需安装第三方包。
+- Critical/Deadly Strike、Crushing Blow、Hell 抗性惩罚 65、FHR/FBR、IAS/FCR 动作帧等仍保留为规则差异，不擅自改成 D2 原版；50 个未找到直接消费者的词缀候选也仍需人工追踪。
+- 存档版本升至 48，继续使用 `dragonfall-save-v24`，兼容 2.18 及更早版本。

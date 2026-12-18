@@ -1,0 +1,8205 @@
+{
+  "generatedAt": "2026-12-18T03:10:51.746Z",
+  "source": "game.js",
+  "sourceBytes": 829581,
+  "sourceLines": 2066,
+  "playerFieldCount": 194,
+  "unclassifiedPlayerFieldCount": 0,
+  "playerFields": [
+    {
+      "field": "allResist",
+      "category": "面板派生属性",
+      "readLines": [
+        620
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "allResistScrolls",
+      "category": "装备与战斗修正",
+      "readLines": [
+        463
+      ],
+      "writeLines": [
+        463
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "allSkills",
+      "category": "面板派生属性",
+      "readLines": [
+        1498,
+        1676,
+        1677,
+        1678,
+        1835,
+        1939
+      ],
+      "writeLines": [
+        710,
+        1835,
+        1917
+      ],
+      "readCount": 6,
+      "writeCount": 3
+    },
+    {
+      "field": "animClock",
+      "category": "位置/动画/UI",
+      "readLines": [
+        792,
+        1916,
+        1917
+      ],
+      "writeLines": [
+        933,
+        1660,
+        1694,
+        1715,
+        1755,
+        1803,
+        1819,
+        1916,
+        1917,
+        1919,
+        1923,
+        1926,
+        1931,
+        1943
+      ],
+      "readCount": 6,
+      "writeCount": 19
+    },
+    {
+      "field": "animState",
+      "category": "位置/动画/UI",
+      "readLines": [
+        791
+      ],
+      "writeLines": [
+        933,
+        1660,
+        1694,
+        1715,
+        1755,
+        1803,
+        1819,
+        1910,
+        1916,
+        1917,
+        1919,
+        1923,
+        1926,
+        1931,
+        1943,
+        2007
+      ],
+      "readCount": 1,
+      "writeCount": 24
+    },
+    {
+      "field": "arcanePower",
+      "category": "临时战斗状态",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        1982
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "arcanePowerTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917,
+        1930
+      ],
+      "writeLines": [
+        1917,
+        1982
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "armageddonTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 3,
+      "writeCount": 1
+    },
+    {
+      "field": "armor",
+      "category": "面板派生属性",
+      "readLines": [
+        621,
+        636,
+        1478
+      ],
+      "writeLines": [
+        716
+      ],
+      "readCount": 3,
+      "writeCount": 1
+    },
+    {
+      "field": "armorBuff",
+      "category": "临时战斗状态",
+      "readLines": [
+        621
+      ],
+      "writeLines": [
+        1694,
+        1715,
+        1764,
+        1808,
+        1809,
+        1828,
+        1838,
+        1950,
+        1961,
+        1965,
+        1969
+      ],
+      "readCount": 1,
+      "writeCount": 13
+    },
+    {
+      "field": "armorBuffTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        621,
+        1917
+      ],
+      "writeLines": [
+        1694,
+        1715,
+        1764,
+        1808,
+        1809,
+        1833,
+        1917,
+        1950,
+        1961,
+        1965,
+        1969
+      ],
+      "readCount": 2,
+      "writeCount": 12
+    },
+    {
+      "field": "assassinCharges",
+      "category": "召唤物/陷阱/同伴",
+      "readLines": [
+        1799,
+        1806
+      ],
+      "writeLines": [
+        1799,
+        1806
+      ],
+      "readCount": 8,
+      "writeCount": 2
+    },
+    {
+      "field": "attack",
+      "category": "临时战斗状态",
+      "readLines": [
+        776,
+        792,
+        1869,
+        1917,
+        1931,
+        2007
+      ],
+      "writeLines": [
+        1917,
+        1931
+      ],
+      "readCount": 8,
+      "writeCount": 2
+    },
+    {
+      "field": "attackDuration",
+      "category": "临时战斗状态",
+      "readLines": [
+        776,
+        792,
+        1931
+      ],
+      "writeLines": [
+        1931
+      ],
+      "readCount": 3,
+      "writeCount": 1
+    },
+    {
+      "field": "attackerTakesDamage",
+      "category": "装备与战斗修正",
+      "readLines": [
+        622,
+        709
+      ],
+      "writeLines": [
+        709,
+        710
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "attackRating",
+      "category": "面板派生属性",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "attackRatingPct",
+      "category": "面板派生属性",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "attackRatingVsDemons",
+      "category": "装备与战斗修正",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "attackSpeed",
+      "category": "面板派生属性",
+      "readLines": [
+        1478,
+        1694,
+        1803,
+        1808,
+        1837,
+        1931,
+        1943,
+        1950,
+        1973
+      ],
+      "writeLines": [
+        720,
+        1694,
+        1808,
+        1837,
+        1950,
+        1973
+      ],
+      "readCount": 9,
+      "writeCount": 6
+    },
+    {
+      "field": "auraPower",
+      "category": "临时战斗状态",
+      "readLines": [
+        621
+      ],
+      "writeLines": [
+        1961
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "auraTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        621,
+        1917
+      ],
+      "writeLines": [
+        1917,
+        1961
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "barbarianMastery",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1825
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "barbarianSkills",
+      "category": "技能等级/职业加成",
+      "readLines": [],
+      "writeLines": [
+        709
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "baseMaxHp",
+      "category": "角色元数据/存档",
+      "readLines": [
+        1834
+      ],
+      "writeLines": [],
+      "readCount": 1,
+      "writeCount": 0
+    },
+    {
+      "field": "baseMaxMana",
+      "category": "角色元数据/存档",
+      "readLines": [
+        1834
+      ],
+      "writeLines": [],
+      "readCount": 1,
+      "writeCount": 0
+    },
+    {
+      "field": "baseStats",
+      "category": "基础属性与资源",
+      "readLines": [
+        678,
+        688,
+        694
+      ],
+      "writeLines": [
+        678,
+        688,
+        1997
+      ],
+      "readCount": 3,
+      "writeCount": 3
+    },
+    {
+      "field": "battleCommandTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1835,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "battleOrdersBonus",
+      "category": "临时战斗状态",
+      "readLines": [],
+      "writeLines": [
+        1834,
+        1917
+      ],
+      "readCount": 0,
+      "writeCount": 2
+    },
+    {
+      "field": "battleOrdersTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1834,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "berserkMagicBonus",
+      "category": "临时战斗状态",
+      "readLines": [],
+      "writeLines": [
+        1838
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "berserkTimer",
+      "category": "临时战斗状态",
+      "readLines": [],
+      "writeLines": [
+        1838
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "bleedTick",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "blockChance",
+      "category": "面板派生属性",
+      "readLines": [
+        621
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "boneArmorAbsorb",
+      "category": "临时战斗状态",
+      "readLines": [
+        621
+      ],
+      "writeLines": [
+        621,
+        1663,
+        1917
+      ],
+      "readCount": 3,
+      "writeCount": 3
+    },
+    {
+      "field": "boneArmorTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        621,
+        1663,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 3
+    },
+    {
+      "field": "cannotBeFrozen",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1874
+      ],
+      "writeLines": [
+        709
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "castSpeed",
+      "category": "面板派生属性",
+      "readLines": [
+        1477,
+        1478,
+        1694,
+        1715,
+        1768,
+        1943
+      ],
+      "writeLines": [
+        720
+      ],
+      "readCount": 6,
+      "writeCount": 1
+    },
+    {
+      "field": "classDataVersion",
+      "category": "角色元数据/存档",
+      "readLines": [
+        688
+      ],
+      "writeLines": [
+        688,
+        1997
+      ],
+      "readCount": 1,
+      "writeCount": 2
+    },
+    {
+      "field": "classId",
+      "category": "角色元数据/存档",
+      "readLines": [
+        463,
+        678,
+        682,
+        688,
+        689,
+        694,
+        695,
+        778,
+        793,
+        794,
+        796,
+        1396,
+        1404,
+        1414,
+        1449,
+        1455,
+        1472,
+        1477,
+        1478,
+        1488,
+        1489,
+        1673,
+        1798,
+        1803,
+        1850,
+        1917,
+        1931,
+        1938,
+        1939,
+        2055
+      ],
+      "writeLines": [
+        620,
+        621,
+        678,
+        710,
+        717,
+        933,
+        1408,
+        1513,
+        1532,
+        1625,
+        1673,
+        1674,
+        1690,
+        1720,
+        1792,
+        1793,
+        1794,
+        1798,
+        1807,
+        1850,
+        1851,
+        1864,
+        1917,
+        1930,
+        1997
+      ],
+      "readCount": 50,
+      "writeCount": 95
+    },
+    {
+      "field": "coldDamage",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1478,
+        1930
+      ],
+      "writeLines": [
+        721
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "coldResist",
+      "category": "面板派生属性",
+      "readLines": [
+        1478
+      ],
+      "writeLines": [
+        721
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "companions",
+      "category": "召唤物/陷阱/同伴",
+      "readLines": [
+        1771,
+        1773,
+        1777,
+        1781,
+        1782,
+        1783,
+        1864
+      ],
+      "writeLines": [
+        1771,
+        1773,
+        1782,
+        1998
+      ],
+      "readCount": 11,
+      "writeCount": 4
+    },
+    {
+      "field": "convictionAura",
+      "category": "装备与战斗修正",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "critChance",
+      "category": "面板派生属性",
+      "readLines": [
+        636,
+        1478,
+        1930
+      ],
+      "writeLines": [
+        720
+      ],
+      "readCount": 3,
+      "writeCount": 1
+    },
+    {
+      "field": "crushingBlow",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        709
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "cycloneArmor",
+      "category": "临时战斗状态",
+      "readLines": [
+        621
+      ],
+      "writeLines": [
+        621,
+        1761
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "cycloneArmorTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        621,
+        1917
+      ],
+      "writeLines": [
+        1761,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "damage",
+      "category": "面板派生属性",
+      "readLines": [
+        630,
+        633,
+        636,
+        1478,
+        1660,
+        1694,
+        1714,
+        1715,
+        1755,
+        1776,
+        1800,
+        1801,
+        1802,
+        1803,
+        1820,
+        1931
+      ],
+      "writeLines": [
+        715
+      ],
+      "readCount": 16,
+      "writeCount": 1
+    },
+    {
+      "field": "damagePct",
+      "category": "装备与战斗修正",
+      "readLines": [],
+      "writeLines": [
+        715
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "damageReduction",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        621
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "damageTakenToMana",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        621
+      ],
+      "writeLines": [
+        709
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "damageToDemons",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "damageToUndead",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "dead",
+      "category": "位置/动画/UI",
+      "readLines": [
+        767,
+        791,
+        1441,
+        1931,
+        1937
+      ],
+      "writeLines": [
+        934,
+        1887,
+        1910,
+        1917,
+        1919,
+        1923,
+        1926,
+        1931
+      ],
+      "readCount": 5,
+      "writeCount": 8
+    },
+    {
+      "field": "deadlyStrike",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        709
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "defianceAura",
+      "category": "装备与战斗修正",
+      "readLines": [],
+      "writeLines": [
+        710
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "dex",
+      "category": "基础属性与资源",
+      "readLines": [
+        715,
+        716,
+        720,
+        1472,
+        1930
+      ],
+      "writeLines": [],
+      "readCount": 5,
+      "writeCount": 0
+    },
+    {
+      "field": "dodgeTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        621,
+        1917
+      ],
+      "writeLines": [
+        1808,
+        1917,
+        1950,
+        1973
+      ],
+      "readCount": 3,
+      "writeCount": 4
+    },
+    {
+      "field": "druidAuraClock",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "druidAuraPower",
+      "category": "职业技能/被动/光环",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1763
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "druidBaseMaxHp",
+      "category": "角色元数据/存档",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 4,
+      "writeCount": 2
+    },
+    {
+      "field": "druidDamageAura",
+      "category": "职业技能/被动/光环",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 1,
+      "writeCount": 2
+    },
+    {
+      "field": "druidForm",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1764
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "druidLycanthropy",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1765
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "druidLycanthropyLife",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1765
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "druidMinions",
+      "category": "召唤物/陷阱/同伴",
+      "readLines": [
+        1756,
+        1864,
+        1917
+      ],
+      "writeLines": [
+        1756,
+        1917,
+        1998
+      ],
+      "readCount": 12,
+      "writeCount": 4
+    },
+    {
+      "field": "druidOakLifeBonus",
+      "category": "职业技能/被动/光环",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 1,
+      "writeCount": 2
+    },
+    {
+      "field": "druidReflect",
+      "category": "职业技能/被动/光环",
+      "readLines": [
+        933
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "druidSkills",
+      "category": "技能等级/职业加成",
+      "readLines": [],
+      "writeLines": [
+        710
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "druidSolarClock",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "druidVineClock",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "enchantDamage",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1715
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "enchantTimer",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1715
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "ene",
+      "category": "基础属性与资源",
+      "readLines": [
+        678,
+        714,
+        717
+      ],
+      "writeLines": [],
+      "readCount": 4,
+      "writeCount": 0
+    },
+    {
+      "field": "energyShieldAbsorb",
+      "category": "临时战斗状态",
+      "readLines": [],
+      "writeLines": [
+        1715
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "energyShieldTimer",
+      "category": "临时战斗状态",
+      "readLines": [],
+      "writeLines": [
+        1715
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "facing",
+      "category": "位置/动画/UI",
+      "readLines": [
+        1916
+      ],
+      "writeLines": [
+        1916
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "fanaticismAura",
+      "category": "装备与战斗修正",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "fasterHitRecovery",
+      "category": "面板派生属性",
+      "readLines": [
+        1477,
+        1478
+      ],
+      "writeLines": [
+        720
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "feralRageTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917,
+        1930
+      ],
+      "writeLines": [
+        1766,
+        1917
+      ],
+      "readCount": 3,
+      "writeCount": 2
+    },
+    {
+      "field": "fireClawTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1766,
+        1917
+      ],
+      "readCount": 1,
+      "writeCount": 2
+    },
+    {
+      "field": "fireDamage",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "fireResist",
+      "category": "面板派生属性",
+      "readLines": [
+        1478,
+        1899,
+        1907
+      ],
+      "writeLines": [
+        721
+      ],
+      "readCount": 3,
+      "writeCount": 1
+    },
+    {
+      "field": "fireSkills",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        709
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "flatDamageReduction",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        621,
+        709
+      ],
+      "writeLines": [
+        709,
+        710
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "freeRogueVoucher",
+      "category": "任务/进度/经济",
+      "readLines": [
+        440,
+        441
+      ],
+      "writeLines": [
+        440,
+        463
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "freezePower",
+      "category": "伤害与特殊攻击",
+      "readLines": [],
+      "writeLines": [
+        721
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "freezeResist",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "frenzyStacks",
+      "category": "临时战斗状态",
+      "readLines": [
+        1837
+      ],
+      "writeLines": [
+        1837
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "gold",
+      "category": "任务/进度/经济",
+      "readLines": [
+        440,
+        443,
+        1470,
+        2056
+      ],
+      "writeLines": [
+        440,
+        443,
+        463,
+        464,
+        1464,
+        2056
+      ],
+      "readCount": 4,
+      "writeCount": 6
+    },
+    {
+      "field": "goldFind",
+      "category": "装备与战斗修正",
+      "readLines": [
+        976,
+        1478
+      ],
+      "writeLines": [
+        721
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "hasHoradricCube",
+      "category": "任务/进度/经济",
+      "readLines": [],
+      "writeLines": [
+        463
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "hasHoradricStaff",
+      "category": "任务/进度/经济",
+      "readLines": [],
+      "writeLines": [
+        463
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "hasKhalimWill",
+      "category": "任务/进度/经济",
+      "readLines": [],
+      "writeLines": [
+        463
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "hp",
+      "category": "基础属性与资源",
+      "readLines": [
+        463,
+        661,
+        722,
+        795,
+        927,
+        928,
+        929,
+        930,
+        931,
+        933,
+        934,
+        971,
+        1443,
+        1478,
+        1694,
+        1766,
+        1811,
+        1834,
+        1874,
+        1875,
+        1876,
+        1877,
+        1878,
+        1879,
+        1880,
+        1881,
+        1882,
+        1883,
+        1884,
+        1885,
+        1886,
+        1887,
+        1898,
+        1899,
+        1900,
+        1901,
+        1903,
+        1904,
+        1905,
+        1906,
+        1907,
+        1910,
+        1916,
+        1917,
+        1918,
+        1919,
+        1923,
+        1926,
+        1930,
+        1958,
+        1960,
+        1969,
+        2056
+      ],
+      "writeLines": [
+        463,
+        661,
+        665,
+        668,
+        722,
+        724,
+        927,
+        928,
+        929,
+        930,
+        931,
+        933,
+        971,
+        1443,
+        1694,
+        1766,
+        1811,
+        1834,
+        1874,
+        1875,
+        1876,
+        1877,
+        1878,
+        1879,
+        1880,
+        1881,
+        1882,
+        1883,
+        1884,
+        1885,
+        1886,
+        1898,
+        1899,
+        1900,
+        1901,
+        1903,
+        1904,
+        1905,
+        1906,
+        1907,
+        1916,
+        1917,
+        1918,
+        1919,
+        1923,
+        1926,
+        1930,
+        1931,
+        1958,
+        1960,
+        1969,
+        1998,
+        2056
+      ],
+      "readCount": 79,
+      "writeCount": 70
+    },
+    {
+      "field": "hpRegen",
+      "category": "面板派生属性",
+      "readLines": [
+        1478,
+        1918
+      ],
+      "writeLines": [
+        717
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "hungerTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917,
+        1930
+      ],
+      "writeLines": [
+        1766,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "hurricaneTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "hydraClock",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "hydraPower",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [],
+      "readCount": 1,
+      "writeCount": 0
+    },
+    {
+      "field": "hydraTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "ignoreDefense",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "imbueTokens",
+      "category": "任务/进度/经济",
+      "readLines": [
+        463,
+        1857,
+        2056
+      ],
+      "writeLines": [
+        463,
+        2056
+      ],
+      "readCount": 4,
+      "writeCount": 2
+    },
+    {
+      "field": "knockback",
+      "category": "装备与战斗修正",
+      "readLines": [],
+      "writeLines": [
+        710
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "level",
+      "category": "基础属性与资源",
+      "readLines": [
+        440,
+        445,
+        463,
+        630,
+        633,
+        640,
+        646,
+        647,
+        651,
+        657,
+        677,
+        678,
+        685,
+        707,
+        708,
+        714,
+        724,
+        979,
+        1439,
+        1472,
+        1478,
+        1513,
+        1532,
+        1578,
+        1625,
+        1673,
+        1690,
+        1713,
+        1720,
+        1918,
+        2056
+      ],
+      "writeLines": [
+        677,
+        678,
+        689,
+        724,
+        1998
+      ],
+      "readCount": 57,
+      "writeCount": 6
+    },
+    {
+      "field": "lifeOnKill",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        971
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "lifeSteal",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        636,
+        1478,
+        1766,
+        1930
+      ],
+      "writeLines": [
+        721,
+        1766
+      ],
+      "readCount": 5,
+      "writeCount": 2
+    },
+    {
+      "field": "lifeTapTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917,
+        1930
+      ],
+      "writeLines": [
+        1666,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "lightningDamage",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "lightningResist",
+      "category": "面板派生属性",
+      "readLines": [
+        1478
+      ],
+      "writeLines": [
+        721
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "lightRadius",
+      "category": "装备与战斗修正",
+      "readLines": [],
+      "writeLines": [
+        709
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "magicDamageReduction",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        621
+      ],
+      "writeLines": [
+        709
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "magicFind",
+      "category": "装备与战斗修正",
+      "readLines": [
+        1150,
+        1478
+      ],
+      "writeLines": [
+        721
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "mana",
+      "category": "基础属性与资源",
+      "readLines": [
+        621,
+        722,
+        795,
+        971,
+        1443,
+        1478,
+        1660,
+        1694,
+        1715,
+        1755,
+        1801,
+        1802,
+        1803,
+        1817,
+        1834,
+        1874,
+        1884,
+        1916,
+        1917,
+        1918,
+        1919,
+        1930,
+        1942,
+        1982,
+        2056
+      ],
+      "writeLines": [
+        621,
+        661,
+        665,
+        668,
+        722,
+        724,
+        971,
+        1443,
+        1660,
+        1694,
+        1715,
+        1755,
+        1801,
+        1802,
+        1803,
+        1819,
+        1834,
+        1874,
+        1884,
+        1916,
+        1917,
+        1918,
+        1919,
+        1930,
+        1943,
+        1982,
+        1998,
+        2056
+      ],
+      "readCount": 34,
+      "writeCount": 36
+    },
+    {
+      "field": "manaOnKill",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        971
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "manaRegen",
+      "category": "面板派生属性",
+      "readLines": [
+        1478,
+        1694,
+        1918
+      ],
+      "writeLines": [
+        717,
+        1694
+      ],
+      "readCount": 3,
+      "writeCount": 2
+    },
+    {
+      "field": "manaSteal",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "maulTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917,
+        1930
+      ],
+      "writeLines": [
+        1766,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "maxColdResist",
+      "category": "面板派生属性",
+      "readLines": [
+        620
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "maxFireResist",
+      "category": "面板派生属性",
+      "readLines": [
+        620
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "maxHp",
+      "category": "基础属性与资源",
+      "readLines": [
+        463,
+        631,
+        633,
+        636,
+        640,
+        646,
+        647,
+        653,
+        661,
+        665,
+        668,
+        678,
+        722,
+        724,
+        795,
+        971,
+        1443,
+        1478,
+        1694,
+        1766,
+        1811,
+        1834,
+        1916,
+        1917,
+        1918,
+        1930,
+        1931,
+        1958,
+        1960,
+        1969,
+        2056
+      ],
+      "writeLines": [
+        714,
+        1834,
+        1917,
+        1998
+      ],
+      "readCount": 55,
+      "writeCount": 5
+    },
+    {
+      "field": "maxLifePct",
+      "category": "装备与战斗修正",
+      "readLines": [],
+      "writeLines": [
+        710
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "maxLightningResist",
+      "category": "面板派生属性",
+      "readLines": [
+        620
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "maxMana",
+      "category": "基础属性与资源",
+      "readLines": [
+        621,
+        661,
+        665,
+        668,
+        678,
+        722,
+        724,
+        795,
+        971,
+        1443,
+        1478,
+        1694,
+        1834,
+        1916,
+        1917,
+        1918,
+        1930,
+        1982,
+        2056
+      ],
+      "writeLines": [
+        714,
+        1834,
+        1998
+      ],
+      "readCount": 32,
+      "writeCount": 3
+    },
+    {
+      "field": "maxManaPct",
+      "category": "装备与战斗修正",
+      "readLines": [],
+      "writeLines": [
+        710
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "maxPoisonResist",
+      "category": "面板派生属性",
+      "readLines": [
+        620
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "maxStamina",
+      "category": "基础属性与资源",
+      "readLines": [
+        661,
+        665,
+        668,
+        722,
+        724,
+        1478,
+        1827
+      ],
+      "writeLines": [
+        714,
+        1998
+      ],
+      "readCount": 10,
+      "writeCount": 2
+    },
+    {
+      "field": "mercAuraArmor",
+      "category": "佣兵光环/派生属性",
+      "readLines": [],
+      "writeLines": [
+        445
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "mercAuraDamage",
+      "category": "佣兵光环/派生属性",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        445,
+        1918
+      ],
+      "readCount": 1,
+      "writeCount": 2
+    },
+    {
+      "field": "mercAuraRegen",
+      "category": "佣兵光环/派生属性",
+      "readLines": [],
+      "writeLines": [
+        445
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "moveBuff",
+      "category": "临时战斗状态",
+      "readLines": [],
+      "writeLines": [
+        1694
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "moveSpeedBonus",
+      "category": "临时战斗状态",
+      "readLines": [],
+      "writeLines": [
+        1837
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "necromancerSkills",
+      "category": "技能等级/职业加成",
+      "readLines": [],
+      "writeLines": [
+        709
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "necroMinions",
+      "category": "召唤物/陷阱/同伴",
+      "readLines": [
+        1662,
+        1864,
+        1917
+      ],
+      "writeLines": [
+        1662,
+        1917,
+        1998
+      ],
+      "readCount": 13,
+      "writeCount": 5
+    },
+    {
+      "field": "necroPassiveName",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1661
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "necroPassiveTimer",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1661
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "nextXp",
+      "category": "基础属性与资源",
+      "readLines": [
+        677,
+        724,
+        1478
+      ],
+      "writeLines": [
+        677,
+        685,
+        724,
+        1998
+      ],
+      "readCount": 4,
+      "writeCount": 5
+    },
+    {
+      "field": "offWeaponDamagePct",
+      "category": "装备与战斗修正",
+      "readLines": [
+        715
+      ],
+      "writeLines": [
+        715
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "paladinAura",
+      "category": "职业技能/被动/光环",
+      "readLines": [
+        1916
+      ],
+      "writeLines": [
+        1694,
+        1916
+      ],
+      "readCount": 7,
+      "writeCount": 2
+    },
+    {
+      "field": "paladinAuraHeal",
+      "category": "职业技能/被动/光环",
+      "readLines": [
+        1916
+      ],
+      "writeLines": [
+        1694,
+        1916
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "paladinSkills",
+      "category": "技能等级/职业加成",
+      "readLines": [],
+      "writeLines": [
+        709
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "passiveSkillBuffTimer",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1800,
+        1825
+      ],
+      "readCount": 0,
+      "writeCount": 2
+    },
+    {
+      "field": "passiveSkillName",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1800,
+        1825
+      ],
+      "readCount": 0,
+      "writeCount": 2
+    },
+    {
+      "field": "passiveSkillRank",
+      "category": "职业技能/被动/光环",
+      "readLines": [],
+      "writeLines": [
+        1800,
+        1825
+      ],
+      "readCount": 0,
+      "writeCount": 2
+    },
+    {
+      "field": "poisonDaggerPower",
+      "category": "临时战斗状态",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        1664
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "poisonDaggerTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917,
+        1930
+      ],
+      "writeLines": [
+        1664,
+        1917
+      ],
+      "readCount": 5,
+      "writeCount": 2
+    },
+    {
+      "field": "poisonDamage",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1478,
+        1918,
+        1930
+      ],
+      "writeLines": [
+        721
+      ],
+      "readCount": 4,
+      "writeCount": 1
+    },
+    {
+      "field": "poisonDuration",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        721
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "poisonDurationReduction",
+      "category": "装备与战斗修正",
+      "readLines": [],
+      "writeLines": [
+        709
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "poisonResist",
+      "category": "面板派生属性",
+      "readLines": [
+        1478
+      ],
+      "writeLines": [
+        721
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "portalGrace",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917,
+        1918
+      ],
+      "writeLines": [
+        661,
+        668,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 3
+    },
+    {
+      "field": "questAllResistBonus",
+      "category": "任务/进度/经济",
+      "readLines": [
+        721,
+        2056
+      ],
+      "writeLines": [
+        2056
+      ],
+      "readCount": 5,
+      "writeCount": 1
+    },
+    {
+      "field": "questLifeBonus",
+      "category": "任务/进度/经济",
+      "readLines": [
+        463,
+        714
+      ],
+      "writeLines": [
+        463
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "resistAll",
+      "category": "装备与战斗修正",
+      "readLines": [
+        1829
+      ],
+      "writeLines": [
+        1829
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "resourceBase",
+      "category": "基础属性与资源",
+      "readLines": [
+        678,
+        714
+      ],
+      "writeLines": [
+        678,
+        688,
+        1997
+      ],
+      "readCount": 2,
+      "writeCount": 3
+    },
+    {
+      "field": "runewordTeleportCD",
+      "category": "临时战斗状态",
+      "readLines": [
+        1441,
+        1917
+      ],
+      "writeLines": [
+        1441,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "setBonusText",
+      "category": "位置/动画/UI",
+      "readLines": [
+        1478
+      ],
+      "writeLines": [
+        713
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "setCount",
+      "category": "位置/动画/UI",
+      "readLines": [],
+      "writeLines": [
+        711
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "setCounts",
+      "category": "位置/动画/UI",
+      "readLines": [],
+      "writeLines": [
+        711
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "shoutPower",
+      "category": "临时战斗状态",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        1969
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "shoutTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917,
+        1930
+      ],
+      "writeLines": [
+        1917,
+        1969
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "skillPoints",
+      "category": "基础属性与资源",
+      "readLines": [
+        463,
+        689,
+        724,
+        1478,
+        1513,
+        1532,
+        1578,
+        1625,
+        1673,
+        1674,
+        1690,
+        1713,
+        1720,
+        1850,
+        1851
+      ],
+      "writeLines": [
+        463,
+        689,
+        724,
+        1673,
+        1674,
+        1851,
+        1998
+      ],
+      "readCount": 36,
+      "writeCount": 27
+    },
+    {
+      "field": "skillTreeBonuses",
+      "category": "职业技能/被动/光环",
+      "readLines": [
+        1497
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "socketQuestTokens",
+      "category": "任务/进度/经济",
+      "readLines": [
+        463,
+        1437,
+        1470,
+        1857,
+        2056
+      ],
+      "writeLines": [
+        463,
+        1437
+      ],
+      "readCount": 7,
+      "writeCount": 2
+    },
+    {
+      "field": "sorceressPassiveRanks",
+      "category": "职业技能/被动/光环",
+      "readLines": [
+        710,
+        1715
+      ],
+      "writeLines": [
+        1715
+      ],
+      "readCount": 5,
+      "writeCount": 1
+    },
+    {
+      "field": "sorceressSkillRanks",
+      "category": "技能等级/职业加成",
+      "readLines": [
+        717
+      ],
+      "writeLines": [],
+      "readCount": 1,
+      "writeCount": 0
+    },
+    {
+      "field": "sorceressSkills",
+      "category": "技能等级/职业加成",
+      "readLines": [],
+      "writeLines": [
+        709
+      ],
+      "readCount": 0,
+      "writeCount": 1
+    },
+    {
+      "field": "stamina",
+      "category": "基础属性与资源",
+      "readLines": [
+        722,
+        1478,
+        1827
+      ],
+      "writeLines": [
+        661,
+        665,
+        668,
+        722,
+        724,
+        1827,
+        1998
+      ],
+      "readCount": 4,
+      "writeCount": 7
+    },
+    {
+      "field": "statPoints",
+      "category": "基础属性与资源",
+      "readLines": [
+        463,
+        678,
+        1478,
+        1479
+      ],
+      "writeLines": [
+        463,
+        678,
+        724,
+        1479,
+        1998
+      ],
+      "readCount": 5,
+      "writeCount": 5
+    },
+    {
+      "field": "statusBleed",
+      "category": "临时战斗状态",
+      "readLines": [
+        1874,
+        1917
+      ],
+      "writeLines": [
+        1874,
+        1917
+      ],
+      "readCount": 3,
+      "writeCount": 2
+    },
+    {
+      "field": "statusSlow",
+      "category": "临时战斗状态",
+      "readLines": [
+        928,
+        933,
+        1874,
+        1883,
+        1886,
+        1916,
+        1917,
+        1919
+      ],
+      "writeLines": [
+        928,
+        933,
+        1874,
+        1883,
+        1886,
+        1904,
+        1905,
+        1917,
+        1919
+      ],
+      "readCount": 14,
+      "writeCount": 14
+    },
+    {
+      "field": "str",
+      "category": "基础属性与资源",
+      "readLines": [
+        715,
+        1472
+      ],
+      "writeLines": [],
+      "readCount": 2,
+      "writeCount": 0
+    },
+    {
+      "field": "summonClock",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917,
+        1956,
+        1966,
+        1975
+      ],
+      "readCount": 2,
+      "writeCount": 5
+    },
+    {
+      "field": "summonPower",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1956,
+        1966,
+        1975
+      ],
+      "readCount": 1,
+      "writeCount": 3
+    },
+    {
+      "field": "summonTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917,
+        1956,
+        1966,
+        1975
+      ],
+      "readCount": 2,
+      "writeCount": 4
+    },
+    {
+      "field": "targetDefensePct",
+      "category": "伤害与特殊攻击",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "teleport",
+      "category": "装备与战斗修正",
+      "readLines": [
+        1441
+      ],
+      "writeLines": [
+        710
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "thunderstormClock",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "thunderstormPower",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1715
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "thunderstormTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917
+      ],
+      "writeLines": [
+        1715,
+        1917
+      ],
+      "readCount": 2,
+      "writeCount": 2
+    },
+    {
+      "field": "transformPower",
+      "category": "临时战斗状态",
+      "readLines": [
+        1930
+      ],
+      "writeLines": [
+        1764,
+        1965
+      ],
+      "readCount": 1,
+      "writeCount": 2
+    },
+    {
+      "field": "transformTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1764,
+        1917,
+        1930
+      ],
+      "writeLines": [
+        1764,
+        1917,
+        1965
+      ],
+      "readCount": 3,
+      "writeCount": 3
+    },
+    {
+      "field": "trapElement",
+      "category": "召唤物/陷阱/同伴",
+      "readLines": [
+        1918
+      ],
+      "writeLines": [],
+      "readCount": 1,
+      "writeCount": 0
+    },
+    {
+      "field": "trapPower",
+      "category": "临时战斗状态",
+      "readLines": [
+        1918
+      ],
+      "writeLines": [
+        1951
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "trapPulse",
+      "category": "召唤物/陷阱/同伴",
+      "readLines": [
+        1918
+      ],
+      "writeLines": [
+        1918,
+        1951
+      ],
+      "readCount": 2,
+      "writeCount": 3
+    },
+    {
+      "field": "trapShots",
+      "category": "召唤物/陷阱/同伴",
+      "readLines": [
+        1918
+      ],
+      "writeLines": [
+        1918
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "trapTimer",
+      "category": "临时战斗状态",
+      "readLines": [
+        1917,
+        1918
+      ],
+      "writeLines": [
+        1917,
+        1918,
+        1951
+      ],
+      "readCount": 2,
+      "writeCount": 3
+    },
+    {
+      "field": "trapX",
+      "category": "召唤物/陷阱/同伴",
+      "readLines": [
+        1918
+      ],
+      "writeLines": [
+        1951
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "trapY",
+      "category": "召唤物/陷阱/同伴",
+      "readLines": [
+        1918
+      ],
+      "writeLines": [
+        1951
+      ],
+      "readCount": 2,
+      "writeCount": 1
+    },
+    {
+      "field": "vit",
+      "category": "基础属性与资源",
+      "readLines": [
+        678,
+        714,
+        717
+      ],
+      "writeLines": [],
+      "readCount": 5,
+      "writeCount": 0
+    },
+    {
+      "field": "weaponDamagePct",
+      "category": "装备与战斗修正",
+      "readLines": [
+        715
+      ],
+      "writeLines": [
+        715
+      ],
+      "readCount": 1,
+      "writeCount": 1
+    },
+    {
+      "field": "x",
+      "category": "位置/动画/UI",
+      "readLines": [
+        443,
+        445,
+        619,
+        620,
+        625,
+        640,
+        657,
+        661,
+        725,
+        766,
+        767,
+        769,
+        770,
+        771,
+        772,
+        926,
+        927,
+        931,
+        933,
+        950,
+        980,
+        1441,
+        1662,
+        1663,
+        1664,
+        1665,
+        1666,
+        1667,
+        1668,
+        1669,
+        1670,
+        1694,
+        1715,
+        1756,
+        1757,
+        1758,
+        1759,
+        1760,
+        1761,
+        1762,
+        1763,
+        1764,
+        1766,
+        1776,
+        1786,
+        1800,
+        1801,
+        1806,
+        1807,
+        1808,
+        1809,
+        1810,
+        1811,
+        1830,
+        1836,
+        1840,
+        1842,
+        1843,
+        1844,
+        1845,
+        1846,
+        1847,
+        1864,
+        1869,
+        1873,
+        1874,
+        1879,
+        1880,
+        1883,
+        1887,
+        1894,
+        1897,
+        1898,
+        1899,
+        1900,
+        1901,
+        1903,
+        1904,
+        1906,
+        1907,
+        1913,
+        1916,
+        1917,
+        1918,
+        1919,
+        1920,
+        1923,
+        1928,
+        1931,
+        1932,
+        1933,
+        1948,
+        1949,
+        1950,
+        1951,
+        1953,
+        1954,
+        1955,
+        1956,
+        1959,
+        1961,
+        1963,
+        1964,
+        1965,
+        1966,
+        1968,
+        1969,
+        1970,
+        1971,
+        1973,
+        1974,
+        1976,
+        1977,
+        1978,
+        1979,
+        1981,
+        1982,
+        1983,
+        1984,
+        1989,
+        2013,
+        2059
+      ],
+      "writeLines": [
+        661,
+        662,
+        668,
+        1441,
+        1694,
+        1715,
+        1806,
+        1843,
+        1916,
+        1931,
+        1949,
+        1971,
+        1983,
+        2064
+      ],
+      "readCount": 239,
+      "writeCount": 17
+    },
+    {
+      "field": "xp",
+      "category": "基础属性与资源",
+      "readLines": [
+        677,
+        724,
+        1478
+      ],
+      "writeLines": [
+        677,
+        724,
+        1998
+      ],
+      "readCount": 3,
+      "writeCount": 5
+    },
+    {
+      "field": "y",
+      "category": "位置/动画/UI",
+      "readLines": [
+        443,
+        445,
+        619,
+        620,
+        625,
+        640,
+        657,
+        661,
+        725,
+        766,
+        767,
+        769,
+        770,
+        771,
+        772,
+        926,
+        927,
+        931,
+        933,
+        950,
+        980,
+        1441,
+        1662,
+        1663,
+        1664,
+        1665,
+        1666,
+        1667,
+        1668,
+        1669,
+        1670,
+        1694,
+        1715,
+        1756,
+        1757,
+        1758,
+        1759,
+        1760,
+        1761,
+        1762,
+        1763,
+        1764,
+        1766,
+        1776,
+        1786,
+        1800,
+        1801,
+        1806,
+        1807,
+        1808,
+        1809,
+        1810,
+        1811,
+        1830,
+        1836,
+        1840,
+        1842,
+        1843,
+        1844,
+        1845,
+        1846,
+        1847,
+        1864,
+        1869,
+        1873,
+        1874,
+        1879,
+        1880,
+        1883,
+        1887,
+        1894,
+        1897,
+        1898,
+        1899,
+        1900,
+        1901,
+        1903,
+        1904,
+        1906,
+        1907,
+        1913,
+        1916,
+        1917,
+        1918,
+        1919,
+        1920,
+        1923,
+        1928,
+        1931,
+        1932,
+        1933,
+        1948,
+        1949,
+        1950,
+        1951,
+        1953,
+        1954,
+        1955,
+        1956,
+        1959,
+        1961,
+        1963,
+        1964,
+        1965,
+        1966,
+        1968,
+        1969,
+        1970,
+        1971,
+        1973,
+        1974,
+        1976,
+        1977,
+        1978,
+        1979,
+        1981,
+        1982,
+        1983,
+        1984,
+        1989,
+        2013,
+        2059
+      ],
+      "writeLines": [
+        661,
+        662,
+        668,
+        1441,
+        1694,
+        1715,
+        1806,
+        1843,
+        1916,
+        1931,
+        1949,
+        1971,
+        1983,
+        2064
+      ],
+      "readCount": 240,
+      "writeCount": 17
+    }
+  ],
+  "equipmentStatKeys": [
+    "allResist",
+    "allSkills",
+    "amazonBowSkills",
+    "amazonPassiveMagicSkills",
+    "amazonSkills",
+    "armor",
+    "assassinShadowDisciplines",
+    "assassinSkills",
+    "attackRating",
+    "attackRatingPct",
+    "attackRatingPerLevel",
+    "attackRatingVsDemons",
+    "attackSpeed",
+    "attackerTakesDamage",
+    "attackerTakesLightning",
+    "barbarianCombatSkills",
+    "barbarianSkills",
+    "barbarianWarcries",
+    "blindTarget",
+    "blockChance",
+    "cannotBeFrozen",
+    "castSpeed",
+    "chainLightningChance",
+    "chainLightningWhenStruck",
+    "chargedBoltChance",
+    "chargedBoltWhenStruck",
+    "coldAbsorbPerLevel",
+    "coldDamage",
+    "coldDuration",
+    "coldMastery",
+    "coldResist",
+    "coldSkillDamage",
+    "convictionAura",
+    "critChance",
+    "crushingBlow",
+    "damage",
+    "damagePct",
+    "damagePerLevel",
+    "damageReduction",
+    "damageTakenToMana",
+    "damageToDemons",
+    "damageToUndead",
+    "deadlyStrike",
+    "defensePerLevel",
+    "defianceAura",
+    "dex",
+    "druidElementalSkills",
+    "druidShapeShiftingSkills",
+    "enchantWhenStruck",
+    "ene",
+    "enemyFireResist",
+    "enemyLightningResist",
+    "enhancedDefense",
+    "fanaticismAura",
+    "fasterBlockRate",
+    "fasterHitRecovery",
+    "fireBall",
+    "fireDamage",
+    "fireMastery",
+    "fireResist",
+    "fireSkills",
+    "fireWall",
+    "flatDamageReduction",
+    "freezePower",
+    "freezeResist",
+    "freezeTarget",
+    "frostNovaChance",
+    "frostNovaOnStrike",
+    "glacialSpikeChance",
+    "glacialSpikeWhenStruck",
+    "goldFind",
+    "holyBoltChance",
+    "holyBoltOnStrike",
+    "hp",
+    "hpPerLevel",
+    "hpRegen",
+    "iceBlastChance",
+    "iceBlastOnStrike",
+    "ignoreDefense",
+    "increasedChanceBlock",
+    "indestructible",
+    "knockback",
+    "lifeOnKill",
+    "lifeSteal",
+    "lightRadius",
+    "lightningDamage",
+    "lightningMastery",
+    "lightningResist",
+    "magicArrow",
+    "magicDamage",
+    "magicDamageReduction",
+    "magicFind",
+    "mana",
+    "manaOnKill",
+    "manaRegen",
+    "manaRegenPct",
+    "manaSteal",
+    "maxColdResist",
+    "maxFireResist",
+    "maxLifePct",
+    "maxLightningResist",
+    "maxManaPct",
+    "maxPoisonResist",
+    "meditationAura",
+    "meleeDefense",
+    "meteor",
+    "missileDefense",
+    "necromancerCurses",
+    "necromancerPoisonBoneSkills",
+    "necromancerSkills",
+    "necromancerSummoningSkills",
+    "novaChance",
+    "novaWhenStruck",
+    "openWounds",
+    "paladinCombatSkills",
+    "paladinDefensiveAuraSkills",
+    "paladinSkills",
+    "poisonDamage",
+    "poisonDuration",
+    "poisonDurationReduction",
+    "poisonResist",
+    "poisonSkillDamage",
+    "preventMonsterHeal",
+    "requirementsPct",
+    "runSpeed",
+    "shoutLevel",
+    "slowTarget",
+    "sockets",
+    "sorceressSkills",
+    "stamina",
+    "staminaDrainPct",
+    "staminaRegen",
+    "staminaRegenPerLevel",
+    "staticFieldChance",
+    "staticFieldWhenStruck",
+    "str",
+    "targetDefensePct",
+    "teleport",
+    "teleportCharges",
+    "vit",
+    "weakenChance",
+    "weakenOnStrike"
+  ],
+  "aggregateKeyCount": 115,
+  "duplicateAggregationKeys": [],
+  "statUsage": [
+    {
+      "field": "allResist",
+      "occurrences": 63,
+      "lines": [
+        74,
+        92,
+        463,
+        620,
+        695,
+        701,
+        710,
+        958,
+        1153,
+        1174,
+        1175,
+        1176,
+        1178,
+        1180,
+        1181,
+        1182,
+        1188,
+        1201,
+        1214,
+        1226,
+        1228,
+        1231,
+        1239,
+        1244,
+        1246,
+        1250,
+        1252,
+        1254,
+        1270,
+        1271,
+        1280,
+        1284,
+        1291,
+        1296,
+        1299,
+        1304,
+        1306,
+        1308,
+        1310,
+        1312,
+        1318,
+        1324,
+        1334,
+        1335,
+        1339,
+        1341,
+        1342,
+        1347,
+        1349,
+        1352,
+        1364,
+        1369,
+        1371,
+        1376,
+        1419,
+        1422,
+        1426,
+        1427,
+        1428,
+        1455,
+        2056
+      ],
+      "playerLines": [
+        620,
+        710
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [
+        2056
+      ],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "allSkills",
+      "occurrences": 32,
+      "lines": [
+        695,
+        701,
+        710,
+        958,
+        1181,
+        1189,
+        1266,
+        1290,
+        1299,
+        1300,
+        1312,
+        1318,
+        1335,
+        1347,
+        1349,
+        1350,
+        1358,
+        1365,
+        1419,
+        1421,
+        1425,
+        1426,
+        1455,
+        1498,
+        1676,
+        1677,
+        1678,
+        1835,
+        1917,
+        1939
+      ],
+      "playerLines": [
+        710,
+        1498,
+        1676,
+        1677,
+        1678,
+        1835,
+        1917,
+        1939
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "amazonBowSkills",
+      "occurrences": 3,
+      "lines": [
+        710,
+        1336,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "amazonPassiveMagicSkills",
+      "occurrences": 3,
+      "lines": [
+        710,
+        1337,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "amazonSkills",
+      "occurrences": 3,
+      "lines": [
+        710,
+        1334,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "armor",
+      "occurrences": 288,
+      "lines": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        66,
+        67,
+        68,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        97,
+        101,
+        439,
+        440,
+        441,
+        444,
+        447,
+        463,
+        621,
+        636,
+        679,
+        681,
+        687,
+        695,
+        701,
+        708,
+        716,
+        983,
+        1116,
+        1144,
+        1153,
+        1154,
+        1155,
+        1156,
+        1157,
+        1164,
+        1174,
+        1175,
+        1176,
+        1177,
+        1178,
+        1179,
+        1185,
+        1191,
+        1197,
+        1201,
+        1202,
+        1206,
+        1207,
+        1208,
+        1213,
+        1218,
+        1221,
+        1223,
+        1226,
+        1231,
+        1240,
+        1244,
+        1247,
+        1253,
+        1254,
+        1258,
+        1259,
+        1262,
+        1263,
+        1264,
+        1272,
+        1279,
+        1284,
+        1287,
+        1290,
+        1296,
+        1299,
+        1301,
+        1302,
+        1303,
+        1307,
+        1310,
+        1313,
+        1316,
+        1318,
+        1321,
+        1325,
+        1327,
+        1328,
+        1329,
+        1330,
+        1334,
+        1335,
+        1337,
+        1339,
+        1341,
+        1344,
+        1345,
+        1347,
+        1348,
+        1349,
+        1352,
+        1358,
+        1361,
+        1365,
+        1367,
+        1369,
+        1371,
+        1372,
+        1373,
+        1376,
+        1378,
+        1380,
+        1381,
+        1415,
+        1419,
+        1421,
+        1422,
+        1428,
+        1436,
+        1437,
+        1439,
+        1455,
+        1470,
+        1471,
+        1474,
+        1478,
+        1923,
+        1926,
+        2056
+      ],
+      "playerLines": [
+        621,
+        636,
+        716,
+        1478
+      ],
+      "gearLines": [
+        441,
+        708,
+        716
+      ],
+      "itemStatLines": [
+        2056
+      ],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "assassinShadowDisciplines",
+      "occurrences": 3,
+      "lines": [
+        710,
+        1344,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "assassinSkills",
+      "occurrences": 3,
+      "lines": [
+        710,
+        1341,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "attackRating",
+      "occurrences": 44,
+      "lines": [
+        68,
+        69,
+        92,
+        97,
+        695,
+        701,
+        707,
+        710,
+        1192,
+        1203,
+        1211,
+        1215,
+        1219,
+        1256,
+        1265,
+        1268,
+        1271,
+        1274,
+        1275,
+        1277,
+        1290,
+        1306,
+        1320,
+        1324,
+        1330,
+        1334,
+        1336,
+        1355,
+        1358,
+        1362,
+        1420,
+        1427,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        707,
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "attackRatingPct",
+      "occurrences": 15,
+      "lines": [
+        74,
+        701,
+        710,
+        1204,
+        1209,
+        1224,
+        1228,
+        1238,
+        1250,
+        1284,
+        1335,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "attackRatingPerLevel",
+      "occurrences": 13,
+      "lines": [
+        695,
+        701,
+        707,
+        1190,
+        1204,
+        1207,
+        1225,
+        1236,
+        1241,
+        1251,
+        1263,
+        1278,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        707
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "attackRatingVsDemons",
+      "occurrences": 7,
+      "lines": [
+        74,
+        695,
+        710,
+        1367,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "attackSpeed",
+      "occurrences": 55,
+      "lines": [
+        72,
+        447,
+        695,
+        701,
+        720,
+        1155,
+        1160,
+        1173,
+        1177,
+        1179,
+        1192,
+        1203,
+        1223,
+        1230,
+        1248,
+        1251,
+        1268,
+        1274,
+        1288,
+        1291,
+        1292,
+        1294,
+        1301,
+        1309,
+        1314,
+        1320,
+        1326,
+        1329,
+        1335,
+        1336,
+        1343,
+        1355,
+        1361,
+        1366,
+        1404,
+        1408,
+        1424,
+        1455,
+        1478,
+        1694,
+        1803,
+        1808,
+        1837,
+        1931,
+        1943,
+        1950,
+        1973
+      ],
+      "playerLines": [
+        720,
+        1478,
+        1694,
+        1803,
+        1808,
+        1837,
+        1931,
+        1943,
+        1950,
+        1973
+      ],
+      "gearLines": [
+        720
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "attackerTakesDamage",
+      "occurrences": 24,
+      "lines": [
+        98,
+        622,
+        695,
+        701,
+        709,
+        710,
+        1196,
+        1213,
+        1233,
+        1258,
+        1262,
+        1264,
+        1295,
+        1300,
+        1315,
+        1352,
+        1359,
+        1377,
+        1455
+      ],
+      "playerLines": [
+        622,
+        709,
+        710
+      ],
+      "gearLines": [
+        709,
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "attackerTakesLightning",
+      "occurrences": 5,
+      "lines": [
+        695,
+        701,
+        1215,
+        1254,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "barbarianCombatSkills",
+      "occurrences": 4,
+      "lines": [
+        695,
+        710,
+        1327,
+        1330
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "barbarianSkills",
+      "occurrences": 7,
+      "lines": [
+        695,
+        701,
+        709,
+        710,
+        1208,
+        1324
+      ],
+      "playerLines": [
+        709
+      ],
+      "gearLines": [
+        709,
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "barbarianWarcries",
+      "occurrences": 3,
+      "lines": [
+        695,
+        710,
+        1325
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "blindTarget",
+      "occurrences": 3,
+      "lines": [
+        74,
+        695,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "blockChance",
+      "occurrences": 18,
+      "lines": [
+        69,
+        621,
+        695,
+        710,
+        1176,
+        1221,
+        1250,
+        1266,
+        1310,
+        1315,
+        1354,
+        1379,
+        1428,
+        1455
+      ],
+      "playerLines": [
+        621,
+        710
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "cannotBeFrozen",
+      "occurrences": 14,
+      "lines": [
+        74,
+        695,
+        701,
+        709,
+        1200,
+        1231,
+        1233,
+        1312,
+        1380,
+        1455,
+        1874
+      ],
+      "playerLines": [
+        709,
+        1874
+      ],
+      "gearLines": [
+        709
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "castSpeed",
+      "occurrences": 23,
+      "lines": [
+        695,
+        701,
+        720,
+        1194,
+        1211,
+        1350,
+        1360,
+        1370,
+        1372,
+        1373,
+        1374,
+        1381,
+        1419,
+        1426,
+        1455,
+        1477,
+        1478,
+        1694,
+        1715,
+        1768,
+        1943
+      ],
+      "playerLines": [
+        720,
+        1477,
+        1478,
+        1694,
+        1715,
+        1768,
+        1943
+      ],
+      "gearLines": [
+        720
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "chainLightningChance",
+      "occurrences": 3,
+      "lines": [
+        695,
+        1296,
+        1348
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "chainLightningWhenStruck",
+      "occurrences": 3,
+      "lines": [
+        695,
+        1296,
+        1348
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "chargedBoltChance",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1329
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "chargedBoltWhenStruck",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1329
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "coldAbsorbPerLevel",
+      "occurrences": 1,
+      "lines": [
+        1308
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "coldDamage",
+      "occurrences": 24,
+      "lines": [
+        71,
+        94,
+        447,
+        695,
+        701,
+        721,
+        1161,
+        1200,
+        1204,
+        1229,
+        1277,
+        1326,
+        1338,
+        1343,
+        1360,
+        1366,
+        1404,
+        1408,
+        1455,
+        1478,
+        1930
+      ],
+      "playerLines": [
+        721,
+        1478,
+        1930
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "coldDuration",
+      "occurrences": 2,
+      "lines": [
+        1366,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "coldMastery",
+      "occurrences": 1,
+      "lines": [
+        1370
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "coldResist",
+      "occurrences": 30,
+      "lines": [
+        71,
+        94,
+        447,
+        695,
+        701,
+        721,
+        980,
+        1201,
+        1202,
+        1211,
+        1212,
+        1220,
+        1235,
+        1248,
+        1257,
+        1265,
+        1281,
+        1285,
+        1300,
+        1319,
+        1327,
+        1345,
+        1356,
+        1372,
+        1380,
+        1381,
+        1455,
+        1478
+      ],
+      "playerLines": [
+        721,
+        1478
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "coldSkillDamage",
+      "occurrences": 3,
+      "lines": [
+        1338,
+        1370,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "convictionAura",
+      "occurrences": 7,
+      "lines": [
+        695,
+        710,
+        1423,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "critChance",
+      "occurrences": 21,
+      "lines": [
+        447,
+        636,
+        695,
+        701,
+        720,
+        972,
+        1155,
+        1160,
+        1173,
+        1404,
+        1408,
+        1412,
+        1455,
+        1478,
+        1930
+      ],
+      "playerLines": [
+        636,
+        720,
+        1478,
+        1930
+      ],
+      "gearLines": [
+        720
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "crushingBlow",
+      "occurrences": 12,
+      "lines": [
+        74,
+        695,
+        701,
+        709,
+        1223,
+        1291,
+        1326,
+        1353,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        709,
+        1930
+      ],
+      "gearLines": [
+        709
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "damage",
+      "occurrences": 193,
+      "lines": [
+        72,
+        395,
+        396,
+        436,
+        439,
+        440,
+        441,
+        445,
+        447,
+        463,
+        630,
+        631,
+        633,
+        636,
+        640,
+        644,
+        646,
+        647,
+        653,
+        695,
+        696,
+        701,
+        706,
+        707,
+        715,
+        926,
+        932,
+        970,
+        980,
+        1153,
+        1154,
+        1155,
+        1156,
+        1173,
+        1219,
+        1228,
+        1233,
+        1241,
+        1247,
+        1251,
+        1288,
+        1309,
+        1408,
+        1412,
+        1455,
+        1478,
+        1492,
+        1524,
+        1569,
+        1617,
+        1650,
+        1653,
+        1658,
+        1660,
+        1662,
+        1665,
+        1669,
+        1670,
+        1682,
+        1694,
+        1698,
+        1704,
+        1714,
+        1715,
+        1755,
+        1756,
+        1762,
+        1776,
+        1785,
+        1788,
+        1800,
+        1801,
+        1802,
+        1803,
+        1804,
+        1806,
+        1807,
+        1810,
+        1820,
+        1846,
+        1873,
+        1875,
+        1886,
+        1895,
+        1897,
+        1902,
+        1917,
+        1918,
+        1919,
+        1923,
+        1926,
+        1928,
+        1931,
+        2056
+      ],
+      "playerLines": [
+        630,
+        633,
+        636,
+        715,
+        1478,
+        1660,
+        1694,
+        1714,
+        1715,
+        1755,
+        1776,
+        1800,
+        1801,
+        1802,
+        1803,
+        1820,
+        1931
+      ],
+      "gearLines": [
+        696,
+        706,
+        707
+      ],
+      "itemStatLines": [
+        2056
+      ],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "damagePct",
+      "occurrences": 41,
+      "lines": [
+        74,
+        439,
+        695,
+        696,
+        706,
+        715,
+        1192,
+        1204,
+        1209,
+        1229,
+        1260,
+        1271,
+        1274,
+        1284,
+        1291,
+        1292,
+        1309,
+        1320,
+        1326,
+        1336,
+        1343,
+        1350,
+        1360,
+        1366,
+        1420,
+        1422,
+        1423,
+        1424,
+        1427,
+        1455
+      ],
+      "playerLines": [
+        715
+      ],
+      "gearLines": [
+        696,
+        706,
+        715
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "damagePerLevel",
+      "occurrences": 8,
+      "lines": [
+        695,
+        701,
+        707,
+        1219,
+        1224,
+        1314,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        707
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "damageReduction",
+      "occurrences": 12,
+      "lines": [
+        74,
+        621,
+        695,
+        710,
+        1328,
+        1341,
+        1378,
+        1455
+      ],
+      "playerLines": [
+        621,
+        710
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "damageTakenToMana",
+      "occurrences": 14,
+      "lines": [
+        621,
+        695,
+        701,
+        709,
+        1189,
+        1239,
+        1286,
+        1295,
+        1322,
+        1349,
+        1373,
+        1455
+      ],
+      "playerLines": [
+        621,
+        709
+      ],
+      "gearLines": [
+        709
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "damageToDemons",
+      "occurrences": 12,
+      "lines": [
+        74,
+        695,
+        710,
+        1288,
+        1290,
+        1301,
+        1326,
+        1343,
+        1366,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "damageToUndead",
+      "occurrences": 21,
+      "lines": [
+        69,
+        92,
+        695,
+        701,
+        710,
+        1192,
+        1218,
+        1219,
+        1241,
+        1260,
+        1288,
+        1290,
+        1309,
+        1314,
+        1326,
+        1343,
+        1350,
+        1360,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "deadlyStrike",
+      "occurrences": 11,
+      "lines": [
+        74,
+        695,
+        701,
+        709,
+        1198,
+        1224,
+        1353,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        709,
+        1930
+      ],
+      "gearLines": [
+        709
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "defensePerLevel",
+      "occurrences": 18,
+      "lines": [
+        695,
+        701,
+        708,
+        1196,
+        1201,
+        1208,
+        1212,
+        1234,
+        1239,
+        1245,
+        1253,
+        1267,
+        1272,
+        1279,
+        1322,
+        1337,
+        1359,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        708
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "defianceAura",
+      "occurrences": 6,
+      "lines": [
+        695,
+        710,
+        716,
+        1428,
+        1455
+      ],
+      "playerLines": [
+        710
+      ],
+      "gearLines": [
+        710,
+        716
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "dex",
+      "occurrences": 96,
+      "lines": [
+        73,
+        96,
+        447,
+        678,
+        688,
+        694,
+        695,
+        701,
+        715,
+        716,
+        720,
+        958,
+        980,
+        1153,
+        1155,
+        1177,
+        1179,
+        1188,
+        1192,
+        1203,
+        1224,
+        1229,
+        1244,
+        1247,
+        1250,
+        1252,
+        1273,
+        1274,
+        1277,
+        1278,
+        1279,
+        1286,
+        1287,
+        1291,
+        1292,
+        1297,
+        1304,
+        1306,
+        1309,
+        1314,
+        1316,
+        1329,
+        1334,
+        1336,
+        1338,
+        1342,
+        1343,
+        1347,
+        1350,
+        1352,
+        1362,
+        1366,
+        1373,
+        1379,
+        1390,
+        1455,
+        1472,
+        1478,
+        1930,
+        1997,
+        2002
+      ],
+      "playerLines": [
+        715,
+        716,
+        720,
+        1472,
+        1930
+      ],
+      "gearLines": [
+        715,
+        716
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "druidElementalSkills",
+      "occurrences": 3,
+      "lines": [
+        695,
+        710,
+        1287
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "druidShapeShiftingSkills",
+      "occurrences": 3,
+      "lines": [
+        695,
+        710,
+        1287
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "enchantWhenStruck",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1327
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "ene",
+      "occurrences": 67,
+      "lines": [
+        73,
+        447,
+        678,
+        688,
+        694,
+        695,
+        701,
+        714,
+        717,
+        958,
+        970,
+        980,
+        1153,
+        1156,
+        1197,
+        1285,
+        1350,
+        1370,
+        1455,
+        1478,
+        1997,
+        2002
+      ],
+      "playerLines": [
+        678,
+        714,
+        717
+      ],
+      "gearLines": [
+        714
+      ],
+      "itemStatLines": [
+        678
+      ],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "enemyFireResist",
+      "occurrences": 2,
+      "lines": [
+        1370,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "enemyLightningResist",
+      "occurrences": 2,
+      "lines": [
+        1370,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "enhancedDefense",
+      "occurrences": 21,
+      "lines": [
+        74,
+        695,
+        701,
+        1191,
+        1201,
+        1258,
+        1259,
+        1264,
+        1296,
+        1302,
+        1308,
+        1319,
+        1327,
+        1328,
+        1353,
+        1354,
+        1355,
+        1356,
+        1378,
+        1389,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "fanaticismAura",
+      "occurrences": 7,
+      "lines": [
+        695,
+        710,
+        720,
+        1427,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710,
+        720
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "fasterBlockRate",
+      "occurrences": 6,
+      "lines": [
+        72,
+        695,
+        1310,
+        1315,
+        1354,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "fasterHitRecovery",
+      "occurrences": 19,
+      "lines": [
+        72,
+        695,
+        720,
+        1215,
+        1285,
+        1306,
+        1316,
+        1327,
+        1328,
+        1337,
+        1353,
+        1367,
+        1369,
+        1377,
+        1455,
+        1477,
+        1478
+      ],
+      "playerLines": [
+        720,
+        1477,
+        1478
+      ],
+      "gearLines": [
+        720
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "fireBall",
+      "occurrences": 3,
+      "lines": [
+        1376,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "fireDamage",
+      "occurrences": 18,
+      "lines": [
+        71,
+        93,
+        695,
+        701,
+        710,
+        1211,
+        1214,
+        1262,
+        1290,
+        1297,
+        1314,
+        1326,
+        1343,
+        1348,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "fireMastery",
+      "occurrences": 3,
+      "lines": [
+        1370,
+        1376,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "fireResist",
+      "occurrences": 38,
+      "lines": [
+        71,
+        93,
+        447,
+        463,
+        695,
+        701,
+        721,
+        980,
+        1161,
+        1191,
+        1195,
+        1207,
+        1211,
+        1213,
+        1218,
+        1236,
+        1245,
+        1262,
+        1267,
+        1279,
+        1286,
+        1292,
+        1301,
+        1302,
+        1327,
+        1328,
+        1355,
+        1365,
+        1372,
+        1379,
+        1412,
+        1455,
+        1478,
+        1899,
+        1907
+      ],
+      "playerLines": [
+        721,
+        1478,
+        1899,
+        1907
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "fireSkills",
+      "occurrences": 6,
+      "lines": [
+        701,
+        709,
+        710,
+        1214,
+        1455
+      ],
+      "playerLines": [
+        709
+      ],
+      "gearLines": [
+        709,
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "fireWall",
+      "occurrences": 3,
+      "lines": [
+        1376,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "flatDamageReduction",
+      "occurrences": 18,
+      "lines": [
+        72,
+        621,
+        695,
+        701,
+        709,
+        710,
+        1191,
+        1197,
+        1216,
+        1234,
+        1252,
+        1258,
+        1262,
+        1275,
+        1455
+      ],
+      "playerLines": [
+        621,
+        709,
+        710
+      ],
+      "gearLines": [
+        709,
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "freezePower",
+      "occurrences": 7,
+      "lines": [
+        695,
+        701,
+        721,
+        1161,
+        1229,
+        1455
+      ],
+      "playerLines": [
+        721
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "freezeResist",
+      "occurrences": 13,
+      "lines": [
+        695,
+        710,
+        1188,
+        1240,
+        1248,
+        1295,
+        1303,
+        1330,
+        1338,
+        1354,
+        1455,
+        1917
+      ],
+      "playerLines": [
+        710,
+        1917
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "freezeTarget",
+      "occurrences": 6,
+      "lines": [
+        74,
+        695,
+        701,
+        1277,
+        1329,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "frostNovaChance",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1314
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "frostNovaOnStrike",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1314
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "glacialSpikeChance",
+      "occurrences": 1,
+      "lines": [
+        1337
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "glacialSpikeWhenStruck",
+      "occurrences": 1,
+      "lines": [
+        1337
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "goldFind",
+      "occurrences": 12,
+      "lines": [
+        73,
+        695,
+        701,
+        721,
+        976,
+        1270,
+        1294,
+        1325,
+        1338,
+        1455,
+        1478
+      ],
+      "playerLines": [
+        721,
+        976,
+        1478
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "holyBoltChance",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1301
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "holyBoltOnStrike",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1301
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "hp",
+      "occurrences": 370,
+      "lines": [
+        74,
+        93,
+        395,
+        396,
+        439,
+        440,
+        441,
+        443,
+        444,
+        445,
+        447,
+        463,
+        622,
+        631,
+        633,
+        640,
+        644,
+        646,
+        647,
+        651,
+        653,
+        661,
+        665,
+        668,
+        678,
+        685,
+        688,
+        695,
+        701,
+        707,
+        714,
+        722,
+        724,
+        790,
+        795,
+        818,
+        927,
+        928,
+        929,
+        930,
+        931,
+        932,
+        933,
+        934,
+        950,
+        971,
+        980,
+        1153,
+        1154,
+        1157,
+        1174,
+        1175,
+        1178,
+        1179,
+        1180,
+        1181,
+        1182,
+        1189,
+        1190,
+        1194,
+        1200,
+        1203,
+        1206,
+        1235,
+        1240,
+        1257,
+        1259,
+        1267,
+        1272,
+        1281,
+        1286,
+        1296,
+        1306,
+        1313,
+        1321,
+        1324,
+        1330,
+        1349,
+        1352,
+        1361,
+        1367,
+        1369,
+        1370,
+        1371,
+        1374,
+        1380,
+        1408,
+        1419,
+        1422,
+        1425,
+        1443,
+        1445,
+        1447,
+        1455,
+        1457,
+        1464,
+        1468,
+        1478,
+        1662,
+        1694,
+        1715,
+        1756,
+        1766,
+        1774,
+        1776,
+        1782,
+        1800,
+        1802,
+        1811,
+        1834,
+        1858,
+        1864,
+        1874,
+        1875,
+        1876,
+        1877,
+        1878,
+        1879,
+        1880,
+        1881,
+        1882,
+        1883,
+        1884,
+        1885,
+        1886,
+        1887,
+        1895,
+        1898,
+        1899,
+        1900,
+        1901,
+        1902,
+        1903,
+        1904,
+        1905,
+        1906,
+        1907,
+        1908,
+        1910,
+        1916,
+        1917,
+        1918,
+        1919,
+        1923,
+        1926,
+        1929,
+        1930,
+        1931,
+        1958,
+        1960,
+        1969,
+        1997,
+        1998,
+        2002,
+        2056
+      ],
+      "playerLines": [
+        463,
+        661,
+        665,
+        668,
+        722,
+        724,
+        795,
+        927,
+        928,
+        929,
+        930,
+        931,
+        933,
+        934,
+        971,
+        1443,
+        1478,
+        1694,
+        1766,
+        1811,
+        1834,
+        1874,
+        1875,
+        1876,
+        1877,
+        1878,
+        1879,
+        1880,
+        1881,
+        1882,
+        1883,
+        1884,
+        1885,
+        1886,
+        1887,
+        1898,
+        1899,
+        1900,
+        1901,
+        1903,
+        1904,
+        1905,
+        1906,
+        1907,
+        1910,
+        1916,
+        1917,
+        1918,
+        1919,
+        1923,
+        1926,
+        1930,
+        1931,
+        1958,
+        1960,
+        1969,
+        1998,
+        2056
+      ],
+      "gearLines": [
+        707,
+        714
+      ],
+      "itemStatLines": [
+        678,
+        2056
+      ],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "hpPerLevel",
+      "occurrences": 3,
+      "lines": [
+        707,
+        1344,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        707
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "hpRegen",
+      "occurrences": 26,
+      "lines": [
+        72,
+        98,
+        447,
+        695,
+        701,
+        717,
+        1162,
+        1190,
+        1196,
+        1220,
+        1312,
+        1319,
+        1335,
+        1347,
+        1369,
+        1376,
+        1377,
+        1379,
+        1380,
+        1412,
+        1455,
+        1478,
+        1918
+      ],
+      "playerLines": [
+        717,
+        1478,
+        1918
+      ],
+      "gearLines": [
+        717
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "iceBlastChance",
+      "occurrences": 1,
+      "lines": [
+        1320
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "iceBlastOnStrike",
+      "occurrences": 1,
+      "lines": [
+        1320
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "ignoreDefense",
+      "occurrences": 8,
+      "lines": [
+        74,
+        695,
+        710,
+        1343,
+        1424,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "increasedChanceBlock",
+      "occurrences": 2,
+      "lines": [
+        1379,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "indestructible",
+      "occurrences": 7,
+      "lines": [
+        74,
+        695,
+        1315,
+        1320,
+        1326,
+        1366,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "knockback",
+      "occurrences": 8,
+      "lines": [
+        70,
+        695,
+        710,
+        1225,
+        1291,
+        1455,
+        1684
+      ],
+      "playerLines": [
+        710
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "lifeOnKill",
+      "occurrences": 7,
+      "lines": [
+        695,
+        710,
+        971,
+        1424,
+        1455
+      ],
+      "playerLines": [
+        710,
+        971
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "lifeSteal",
+      "occurrences": 39,
+      "lines": [
+        72,
+        98,
+        447,
+        636,
+        695,
+        701,
+        721,
+        1160,
+        1177,
+        1216,
+        1228,
+        1229,
+        1250,
+        1256,
+        1262,
+        1270,
+        1288,
+        1318,
+        1329,
+        1341,
+        1356,
+        1358,
+        1364,
+        1371,
+        1376,
+        1404,
+        1408,
+        1428,
+        1455,
+        1478,
+        1766,
+        1930
+      ],
+      "playerLines": [
+        636,
+        721,
+        1478,
+        1766,
+        1930
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "lightRadius",
+      "occurrences": 15,
+      "lines": [
+        695,
+        701,
+        709,
+        1189,
+        1197,
+        1260,
+        1285,
+        1312,
+        1325,
+        1339,
+        1348,
+        1354,
+        1355,
+        1455
+      ],
+      "playerLines": [
+        709
+      ],
+      "gearLines": [
+        709
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "lightningDamage",
+      "occurrences": 16,
+      "lines": [
+        71,
+        95,
+        695,
+        710,
+        1270,
+        1278,
+        1288,
+        1320,
+        1322,
+        1326,
+        1350,
+        1374,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "lightningMastery",
+      "occurrences": 1,
+      "lines": [
+        1370
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "lightningResist",
+      "occurrences": 28,
+      "lines": [
+        71,
+        95,
+        447,
+        463,
+        695,
+        701,
+        721,
+        980,
+        1196,
+        1211,
+        1218,
+        1233,
+        1245,
+        1264,
+        1287,
+        1315,
+        1327,
+        1328,
+        1345,
+        1365,
+        1372,
+        1374,
+        1378,
+        1423,
+        1455,
+        1478
+      ],
+      "playerLines": [
+        721,
+        1478
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "magicArrow",
+      "occurrences": 2,
+      "lines": [
+        1336,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "magicDamage",
+      "occurrences": 4,
+      "lines": [
+        695,
+        1326,
+        1336,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "magicDamageReduction",
+      "occurrences": 18,
+      "lines": [
+        74,
+        621,
+        695,
+        701,
+        709,
+        1208,
+        1211,
+        1253,
+        1275,
+        1319,
+        1324,
+        1337,
+        1341,
+        1342,
+        1372,
+        1455
+      ],
+      "playerLines": [
+        621,
+        709
+      ],
+      "gearLines": [
+        709
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "magicFind",
+      "occurrences": 38,
+      "lines": [
+        74,
+        95,
+        695,
+        701,
+        721,
+        970,
+        1150,
+        1180,
+        1182,
+        1188,
+        1190,
+        1195,
+        1202,
+        1215,
+        1259,
+        1265,
+        1275,
+        1281,
+        1284,
+        1294,
+        1297,
+        1308,
+        1325,
+        1330,
+        1334,
+        1352,
+        1358,
+        1359,
+        1369,
+        1372,
+        1373,
+        1421,
+        1423,
+        1455,
+        1478
+      ],
+      "playerLines": [
+        721,
+        1150,
+        1478
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "mana",
+      "occurrences": 196,
+      "lines": [
+        74,
+        94,
+        447,
+        621,
+        661,
+        665,
+        668,
+        678,
+        685,
+        688,
+        695,
+        701,
+        714,
+        722,
+        724,
+        795,
+        970,
+        971,
+        1153,
+        1156,
+        1180,
+        1181,
+        1182,
+        1188,
+        1194,
+        1195,
+        1198,
+        1211,
+        1212,
+        1214,
+        1220,
+        1257,
+        1262,
+        1263,
+        1274,
+        1284,
+        1299,
+        1315,
+        1335,
+        1347,
+        1350,
+        1358,
+        1360,
+        1370,
+        1371,
+        1373,
+        1374,
+        1376,
+        1377,
+        1380,
+        1419,
+        1425,
+        1426,
+        1443,
+        1445,
+        1447,
+        1455,
+        1457,
+        1464,
+        1468,
+        1478,
+        1524,
+        1569,
+        1626,
+        1628,
+        1631,
+        1637,
+        1643,
+        1660,
+        1682,
+        1694,
+        1698,
+        1704,
+        1714,
+        1715,
+        1755,
+        1801,
+        1802,
+        1803,
+        1817,
+        1819,
+        1834,
+        1858,
+        1874,
+        1884,
+        1916,
+        1917,
+        1918,
+        1919,
+        1930,
+        1942,
+        1943,
+        1982,
+        1997,
+        1998,
+        2002,
+        2056
+      ],
+      "playerLines": [
+        621,
+        661,
+        665,
+        668,
+        722,
+        724,
+        795,
+        971,
+        1443,
+        1478,
+        1660,
+        1694,
+        1715,
+        1755,
+        1801,
+        1802,
+        1803,
+        1817,
+        1819,
+        1834,
+        1874,
+        1884,
+        1916,
+        1917,
+        1918,
+        1919,
+        1930,
+        1942,
+        1943,
+        1982,
+        1998,
+        2056
+      ],
+      "gearLines": [
+        714
+      ],
+      "itemStatLines": [
+        678
+      ],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "manaOnKill",
+      "occurrences": 7,
+      "lines": [
+        70,
+        695,
+        710,
+        971,
+        1455
+      ],
+      "playerLines": [
+        710,
+        971
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "manaRegen",
+      "occurrences": 18,
+      "lines": [
+        70,
+        98,
+        447,
+        695,
+        701,
+        717,
+        1156,
+        1162,
+        1404,
+        1408,
+        1420,
+        1455,
+        1478,
+        1694,
+        1918
+      ],
+      "playerLines": [
+        717,
+        1478,
+        1694,
+        1918
+      ],
+      "gearLines": [
+        717
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "manaRegenPct",
+      "occurrences": 13,
+      "lines": [
+        695,
+        701,
+        717,
+        1188,
+        1195,
+        1198,
+        1220,
+        1285,
+        1376,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        717
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "manaSteal",
+      "occurrences": 23,
+      "lines": [
+        74,
+        98,
+        695,
+        701,
+        710,
+        1194,
+        1209,
+        1223,
+        1238,
+        1256,
+        1270,
+        1284,
+        1288,
+        1329,
+        1339,
+        1341,
+        1356,
+        1360,
+        1371,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "maxColdResist",
+      "occurrences": 8,
+      "lines": [
+        74,
+        620,
+        695,
+        701,
+        710,
+        1244,
+        1455
+      ],
+      "playerLines": [
+        620,
+        710
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "maxFireResist",
+      "occurrences": 8,
+      "lines": [
+        74,
+        620,
+        695,
+        701,
+        710,
+        1244,
+        1455
+      ],
+      "playerLines": [
+        620,
+        710
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "maxLifePct",
+      "occurrences": 7,
+      "lines": [
+        74,
+        695,
+        710,
+        714,
+        1364,
+        1455
+      ],
+      "playerLines": [
+        710
+      ],
+      "gearLines": [
+        710,
+        714
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "maxLightningResist",
+      "occurrences": 8,
+      "lines": [
+        74,
+        620,
+        695,
+        701,
+        710,
+        1244,
+        1455
+      ],
+      "playerLines": [
+        620,
+        710
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "maxManaPct",
+      "occurrences": 6,
+      "lines": [
+        74,
+        695,
+        710,
+        714,
+        1455
+      ],
+      "playerLines": [
+        710
+      ],
+      "gearLines": [
+        710,
+        714
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "maxPoisonResist",
+      "occurrences": 8,
+      "lines": [
+        74,
+        620,
+        695,
+        701,
+        710,
+        1244,
+        1455
+      ],
+      "playerLines": [
+        620,
+        710
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "meditationAura",
+      "occurrences": 4,
+      "lines": [
+        695,
+        717,
+        1420,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        717
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "meleeDefense",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1313
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "meteor",
+      "occurrences": 5,
+      "lines": [
+        1376,
+        1455,
+        1698,
+        1704
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "missileDefense",
+      "occurrences": 6,
+      "lines": [
+        70,
+        695,
+        1313,
+        1369,
+        1378,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "necromancerCurses",
+      "occurrences": 3,
+      "lines": [
+        710,
+        1381,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "necromancerPoisonBoneSkills",
+      "occurrences": 3,
+      "lines": [
+        710,
+        1379,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "necromancerSkills",
+      "occurrences": 9,
+      "lines": [
+        695,
+        701,
+        709,
+        710,
+        1238,
+        1241,
+        1376,
+        1455
+      ],
+      "playerLines": [
+        709
+      ],
+      "gearLines": [
+        709,
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "necromancerSummoningSkills",
+      "occurrences": 3,
+      "lines": [
+        710,
+        1378,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "novaChance",
+      "occurrences": 3,
+      "lines": [
+        695,
+        1302,
+        1336
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "novaWhenStruck",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1302
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "openWounds",
+      "occurrences": 5,
+      "lines": [
+        74,
+        695,
+        701,
+        1238,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "paladinCombatSkills",
+      "occurrences": 4,
+      "lines": [
+        695,
+        710,
+        1309
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "paladinDefensiveAuraSkills",
+      "occurrences": 3,
+      "lines": [
+        695,
+        710,
+        1307
+      ],
+      "playerLines": [],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "paladinSkills",
+      "occurrences": 9,
+      "lines": [
+        695,
+        701,
+        709,
+        710,
+        1256,
+        1260,
+        1306,
+        1455
+      ],
+      "playerLines": [
+        709
+      ],
+      "gearLines": [
+        709,
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "poisonDamage",
+      "occurrences": 25,
+      "lines": [
+        70,
+        96,
+        447,
+        695,
+        701,
+        721,
+        1155,
+        1161,
+        1206,
+        1238,
+        1292,
+        1299,
+        1302,
+        1326,
+        1361,
+        1404,
+        1455,
+        1478,
+        1918,
+        1930
+      ],
+      "playerLines": [
+        721,
+        1478,
+        1918,
+        1930
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "poisonDuration",
+      "occurrences": 15,
+      "lines": [
+        96,
+        695,
+        701,
+        721,
+        1206,
+        1238,
+        1292,
+        1299,
+        1302,
+        1326,
+        1361,
+        1930
+      ],
+      "playerLines": [
+        721,
+        1930
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "poisonDurationReduction",
+      "occurrences": 10,
+      "lines": [
+        695,
+        701,
+        709,
+        1206,
+        1226,
+        1230,
+        1246,
+        1344,
+        1455
+      ],
+      "playerLines": [
+        709
+      ],
+      "gearLines": [
+        709
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "poisonResist",
+      "occurrences": 24,
+      "lines": [
+        70,
+        96,
+        447,
+        695,
+        701,
+        721,
+        980,
+        1211,
+        1219,
+        1230,
+        1240,
+        1246,
+        1256,
+        1294,
+        1300,
+        1321,
+        1327,
+        1344,
+        1378,
+        1379,
+        1455,
+        1478
+      ],
+      "playerLines": [
+        721,
+        1478
+      ],
+      "gearLines": [
+        721
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "poisonSkillDamage",
+      "occurrences": 2,
+      "lines": [
+        1381,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "preventMonsterHeal",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1322
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "requirementsPct",
+      "occurrences": 17,
+      "lines": [
+        73,
+        695,
+        1213,
+        1287,
+        1307,
+        1308,
+        1309,
+        1313,
+        1316,
+        1337,
+        1349,
+        1372,
+        1373,
+        1378,
+        1380,
+        1455,
+        1472
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [
+        1472
+      ],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "runSpeed",
+      "occurrences": 22,
+      "lines": [
+        695,
+        701,
+        1236,
+        1244,
+        1250,
+        1265,
+        1273,
+        1280,
+        1286,
+        1297,
+        1303,
+        1318,
+        1330,
+        1339,
+        1345,
+        1362,
+        1364,
+        1378,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "shoutLevel",
+      "occurrences": 5,
+      "lines": [
+        695,
+        714,
+        716,
+        1425,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [
+        714,
+        716
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "slowTarget",
+      "occurrences": 5,
+      "lines": [
+        695,
+        701,
+        1225,
+        1270,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "sockets",
+      "occurrences": 153,
+      "lines": [
+        686,
+        687,
+        987,
+        988,
+        989,
+        990,
+        991,
+        992,
+        993,
+        994,
+        995,
+        996,
+        997,
+        998,
+        999,
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1014,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040,
+        1041,
+        1098,
+        1099,
+        1100,
+        1101,
+        1116,
+        1185,
+        1285,
+        1288,
+        1307,
+        1308,
+        1309,
+        1310,
+        1325,
+        1326,
+        1344,
+        1389,
+        1390,
+        1415,
+        1430,
+        1437,
+        1438,
+        1439,
+        1452,
+        1455,
+        1470,
+        1857
+      ],
+      "playerLines": [],
+      "gearLines": [
+        1430,
+        1439
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "sorceressSkills",
+      "occurrences": 9,
+      "lines": [
+        695,
+        701,
+        709,
+        710,
+        1198,
+        1369,
+        1370,
+        1374
+      ],
+      "playerLines": [
+        709
+      ],
+      "gearLines": [
+        709,
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "stamina",
+      "occurrences": 50,
+      "lines": [
+        447,
+        661,
+        665,
+        668,
+        678,
+        688,
+        695,
+        701,
+        714,
+        722,
+        724,
+        1280,
+        1286,
+        1294,
+        1303,
+        1380,
+        1455,
+        1478,
+        1524,
+        1682,
+        1827,
+        1997,
+        1998,
+        2002
+      ],
+      "playerLines": [
+        661,
+        665,
+        668,
+        722,
+        724,
+        1478,
+        1827,
+        1998
+      ],
+      "gearLines": [
+        714
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "staminaDrainPct",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "staminaRegen",
+      "occurrences": 7,
+      "lines": [
+        695,
+        701,
+        1273,
+        1286,
+        1312,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "staminaRegenPerLevel",
+      "occurrences": 1,
+      "lines": [
+        1345
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "staticFieldChance",
+      "occurrences": 3,
+      "lines": [
+        695,
+        1294,
+        1321
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "staticFieldWhenStruck",
+      "occurrences": 3,
+      "lines": [
+        695,
+        1294,
+        1321
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "str",
+      "occurrences": 339,
+      "lines": [
+        73,
+        97,
+        447,
+        678,
+        688,
+        694,
+        695,
+        701,
+        715,
+        958,
+        980,
+        987,
+        988,
+        989,
+        990,
+        991,
+        992,
+        993,
+        994,
+        995,
+        996,
+        997,
+        998,
+        999,
+        1000,
+        1001,
+        1002,
+        1003,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009,
+        1010,
+        1014,
+        1018,
+        1019,
+        1020,
+        1021,
+        1022,
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1032,
+        1033,
+        1034,
+        1035,
+        1036,
+        1037,
+        1038,
+        1039,
+        1040,
+        1041,
+        1047,
+        1048,
+        1049,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1056,
+        1057,
+        1058,
+        1059,
+        1060,
+        1061,
+        1064,
+        1065,
+        1066,
+        1067,
+        1068,
+        1069,
+        1070,
+        1071,
+        1072,
+        1073,
+        1074,
+        1075,
+        1076,
+        1077,
+        1078,
+        1081,
+        1082,
+        1083,
+        1084,
+        1085,
+        1086,
+        1087,
+        1088,
+        1089,
+        1090,
+        1091,
+        1092,
+        1093,
+        1094,
+        1095,
+        1153,
+        1154,
+        1173,
+        1178,
+        1185,
+        1191,
+        1192,
+        1196,
+        1197,
+        1200,
+        1201,
+        1203,
+        1207,
+        1208,
+        1209,
+        1212,
+        1213,
+        1216,
+        1218,
+        1219,
+        1221,
+        1224,
+        1225,
+        1226,
+        1229,
+        1234,
+        1235,
+        1236,
+        1240,
+        1245,
+        1247,
+        1248,
+        1250,
+        1251,
+        1252,
+        1253,
+        1254,
+        1257,
+        1258,
+        1259,
+        1260,
+        1263,
+        1264,
+        1265,
+        1266,
+        1267,
+        1268,
+        1271,
+        1272,
+        1273,
+        1274,
+        1277,
+        1278,
+        1279,
+        1280,
+        1285,
+        1286,
+        1287,
+        1288,
+        1291,
+        1292,
+        1294,
+        1295,
+        1296,
+        1297,
+        1299,
+        1301,
+        1302,
+        1303,
+        1304,
+        1306,
+        1307,
+        1308,
+        1309,
+        1310,
+        1313,
+        1314,
+        1315,
+        1316,
+        1319,
+        1320,
+        1321,
+        1322,
+        1325,
+        1326,
+        1327,
+        1328,
+        1329,
+        1330,
+        1334,
+        1336,
+        1337,
+        1338,
+        1339,
+        1342,
+        1343,
+        1344,
+        1345,
+        1347,
+        1348,
+        1349,
+        1350,
+        1352,
+        1353,
+        1354,
+        1355,
+        1356,
+        1362,
+        1365,
+        1366,
+        1367,
+        1371,
+        1372,
+        1373,
+        1377,
+        1378,
+        1379,
+        1380,
+        1381,
+        1390,
+        1415,
+        1421,
+        1455,
+        1472,
+        1478,
+        1997,
+        2002
+      ],
+      "playerLines": [
+        715,
+        1472
+      ],
+      "gearLines": [
+        715
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "targetDefensePct",
+      "occurrences": 6,
+      "lines": [
+        70,
+        695,
+        710,
+        1455,
+        1930
+      ],
+      "playerLines": [
+        710,
+        1930
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "teleport",
+      "occurrences": 9,
+      "lines": [
+        393,
+        695,
+        710,
+        1350,
+        1421,
+        1441,
+        1455,
+        1894
+      ],
+      "playerLines": [
+        710,
+        1441
+      ],
+      "gearLines": [
+        710
+      ],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "teleportCharges",
+      "occurrences": 2,
+      "lines": [
+        1350,
+        1455
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": false,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "vit",
+      "occurrences": 70,
+      "lines": [
+        73,
+        447,
+        678,
+        688,
+        694,
+        695,
+        701,
+        714,
+        717,
+        958,
+        980,
+        1153,
+        1154,
+        1174,
+        1175,
+        1176,
+        1287,
+        1455,
+        1478,
+        1997,
+        2002
+      ],
+      "playerLines": [
+        678,
+        714,
+        717
+      ],
+      "gearLines": [
+        714
+      ],
+      "itemStatLines": [
+        678
+      ],
+      "explicitAggregateList": true,
+      "itemLabelLine": 1455,
+      "likelyNeedsConsumerReview": false
+    },
+    {
+      "field": "weakenChance",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1316
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    },
+    {
+      "field": "weakenOnStrike",
+      "occurrences": 2,
+      "lines": [
+        695,
+        1316
+      ],
+      "playerLines": [],
+      "gearLines": [],
+      "itemStatLines": [],
+      "explicitAggregateList": true,
+      "itemLabelLine": null,
+      "likelyNeedsConsumerReview": true
+    }
+  ],
+  "skillIds": {
+    "AMAZON_SKILL_IDS": [
+      "pt1r1c1",
+      "pt1r2c2",
+      "pt1r2c3",
+      "pt1r3c1",
+      "pt1r3c3",
+      "pt1r4c2",
+      "pt1r4c3",
+      "pt1r5c1",
+      "pt1r6c2",
+      "pt1r6c3",
+      "pt2r1c1",
+      "pt2r1c3",
+      "pt2r2c2",
+      "pt2r3c1",
+      "pt2r3c2",
+      "pt2r4c3",
+      "pt2r5c1",
+      "pt2r5c2",
+      "pt2r6c1",
+      "pt2r6c3",
+      "pt3r1c2",
+      "pt3r1c3",
+      "pt3r2c1",
+      "pt3r2c2",
+      "pt3r3c3",
+      "pt3r4c1",
+      "pt3r4c2",
+      "pt3r5c2",
+      "pt3r5c3",
+      "pt3r6c1"
+    ],
+    "BARBARIAN_IDS": [
+      "pt1r1c1",
+      "pt1r1c3",
+      "pt1r2c1",
+      "pt1r2c2",
+      "pt1r3c3",
+      "pt1r4c1",
+      "pt1r5c2",
+      "pt1r5c3",
+      "pt1r6c1",
+      "pt1r6c2",
+      "pt2r1c1",
+      "pt2r1c2",
+      "pt2r1c3",
+      "pt2r2c1",
+      "pt2r2c2",
+      "pt2r2c3",
+      "pt2r3c1",
+      "pt2r4c3",
+      "pt2r5c1",
+      "pt2r6c3",
+      "pt3r1c2",
+      "pt3r2c1",
+      "pt3r2c3",
+      "pt3r3c2",
+      "pt3r3c3",
+      "pt3r4c1",
+      "pt3r4c2",
+      "pt3r5c3",
+      "pt3r6c1",
+      "pt3r6c2"
+    ],
+    "ASSASSIN_IDS": [
+      "pt1r1c2",
+      "pt1r1c3",
+      "pt1r2c1",
+      "pt1r2c3",
+      "pt1r3c2",
+      "pt1r4c1",
+      "pt1r4c3",
+      "pt1r5c1",
+      "pt1r5c3",
+      "pt1r6c2",
+      "pt2r1c2",
+      "pt2r1c3",
+      "pt2r2c1",
+      "pt2r3c2",
+      "pt2r3c3",
+      "pt2r4c1",
+      "pt2r4c2",
+      "pt2r5c3",
+      "pt2r6c1",
+      "pt2r6c2",
+      "pt3r1c2",
+      "pt3r2c1",
+      "pt3r2c3",
+      "pt3r3c1",
+      "pt3r3c2",
+      "pt3r4c3",
+      "pt3r5c1",
+      "pt3r5c2",
+      "pt3r6c1",
+      "pt3r6c3"
+    ],
+    "NECROMANCER_IDS": [
+      "pt1r1c1",
+      "pt1r1c2",
+      "pt1r1c3",
+      "pt1r2c1",
+      "pt1r2c2",
+      "pt1r2c3",
+      "pt1r3c1",
+      "pt1r3c2",
+      "pt1r4c2",
+      "pt1r6c2",
+      "pt2r1c1",
+      "pt2r1c2",
+      "pt2r1c3",
+      "pt2r2c1",
+      "pt2r2c2",
+      "pt2r2c3",
+      "pt2r3c2",
+      "pt2r4c2",
+      "pt2r5c2",
+      "pt2r6c2",
+      "pt3r1c1",
+      "pt3r1c2",
+      "pt3r1c3",
+      "pt3r2c1",
+      "pt3r2c2",
+      "pt3r3c1",
+      "pt3r3c2",
+      "pt3r4c1",
+      "pt3r5c1",
+      "pt3r6c1"
+    ],
+    "PALADIN_IDS": [
+      "pt1r1c1",
+      "pt1r1c3",
+      "pt1r2c2",
+      "pt1r2c3",
+      "pt1r3c1",
+      "pt1r3c3",
+      "pt1r4c2",
+      "pt1r5c1",
+      "pt1r6c2",
+      "pt1r6c3",
+      "pt2r1c1",
+      "pt2r2c2",
+      "pt2r2c3",
+      "pt2r3c1",
+      "pt2r4c1",
+      "pt2r4c2",
+      "pt2r5c2",
+      "pt2r5c3",
+      "pt2r6c1",
+      "pt2r6c3",
+      "pt3r1c1",
+      "pt3r1c3",
+      "pt3r2c2",
+      "pt3r3c1",
+      "pt3r3c3",
+      "pt3r4c1",
+      "pt3r4c2",
+      "pt3r5c1",
+      "pt3r5c3",
+      "pt3r6c2"
+    ],
+    "DRUID_IDS": [
+      "pt1r1c1",
+      "pt1r2c1",
+      "pt1r2c3",
+      "pt1r3c1",
+      "pt1r3c3",
+      "pt1r4c2",
+      "pt1r5c1",
+      "pt1r5c2",
+      "pt1r6c1",
+      "pt1r6c2",
+      "pt2r1c1",
+      "pt2r1c2",
+      "pt2r2c3",
+      "pt2r3c1",
+      "pt2r3c3",
+      "pt2r4c1",
+      "pt2r4c2",
+      "pt2r5c2",
+      "pt2r5c3",
+      "pt2r6c1",
+      "pt3r1c2",
+      "pt3r1c3",
+      "pt3r2c1",
+      "pt3r2c2",
+      "pt3r3c3",
+      "pt3r4c1",
+      "pt3r4c2",
+      "pt3r5c3",
+      "pt3r6c1",
+      "pt3r6c2"
+    ],
+    "SORCERESS_IDS": [
+      "pt1r1c2",
+      "pt1r1c3",
+      "pt1r2c1",
+      "pt1r2c2",
+      "pt1r3c3",
+      "pt1r4c2",
+      "pt1r5c1",
+      "pt1r5c3",
+      "pt1r6c1",
+      "pt1r6c2",
+      "pt2r1c2",
+      "pt2r2c1",
+      "pt2r2c3",
+      "pt2r3c1",
+      "pt2r3c2",
+      "pt2r4c2",
+      "pt2r4c3",
+      "pt2r5c1",
+      "pt2r5c3",
+      "pt2r6c2",
+      "pt3r1c2",
+      "pt3r1c3",
+      "pt3r2c1",
+      "pt3r3c1",
+      "pt3r3c2",
+      "pt3r4c1",
+      "pt3r4c3",
+      "pt3r5c2",
+      "pt3r6c2",
+      "pt3r6c3"
+    ]
+  },
+  "skillCounts": {
+    "AMAZON_SKILL_IDS": 30,
+    "BARBARIAN_IDS": 30,
+    "ASSASSIN_IDS": 30,
+    "NECROMANCER_IDS": 30,
+    "PALADIN_IDS": 30,
+    "DRUID_IDS": 30,
+    "SORCERESS_IDS": 30
+  },
+  "functionLocations": {
+    "runeEffectForSlot": 66,
+    "runeSocketStats": 67,
+    "gemName": 89,
+    "gemRequiredLevel": 90,
+    "gemEffectForSlot": 91,
+    "gemStats": 101,
+    "runeStats": 102,
+    "makeGem": 104,
+    "makeRune": 105,
+    "normalizeSpecialItem": 106,
+    "autoCube": 107,
+    "areaEdge": 317,
+    "fixedUniquesForArea": 354,
+    "currentArea": 369,
+    "areaPortalLayout": 370,
+    "areaVisualMap": 379,
+    "rollEliteAffixes": 394,
+    "applyEliteAffixes": 395,
+    "monsterDifficulty": 396,
+    "monsterForMap": 397,
+    "load": 398,
+    "desertAuraName": 437,
+    "mercenaryStats": 439,
+    "hireMercenary": 440,
+    "openMercenary": 441,
+    "dismissMercenary": 442,
+    "reviveMercenary": 443,
+    "equipMercenaryItem": 444,
+    "updateMercenary": 445,
+    "resize": 448,
+    "townNpcRoster": 457,
+    "questStateForDifficulty": 458,
+    "questPrerequisiteMet": 459,
+    "questCanOffer": 460,
+    "unlockQuest": 461,
+    "completeQuest": 462,
+    "giveQuestReward": 463,
+    "triggerQuestObject": 465,
+    "spawnQuestObjects": 466,
+    "buildWorld": 467,
+    "buildDetailedArea": 482,
+    "buildAreaNavGraph": 613,
+    "nearestNavNode": 618,
+    "navPathForEnemy": 619,
+    "effectiveResist": 620,
+    "incomingDamage": 621,
+    "reflectSocketDamage": 622,
+    "blocked": 623,
+    "move": 624,
+    "moveEnemy": 625,
+    "spawnUberWave": 626,
+    "spawnUberTristram": 633,
+    "spawn": 634,
+    "enterArea": 657,
+    "enterMap": 663,
+    "enterTown": 665,
+    "portalList": 666,
+    "usePortal": 667,
+    "enterUberArena": 668,
+    "notify": 670,
+    "toast": 671,
+    "save": 672,
+    "restore": 673,
+    "recalcStats": 693,
+    "gainXP": 724,
+    "screen": 725,
+    "diamond": 726,
+    "drawTerrainFeatures": 727,
+    "navCellBlocked": 761,
+    "navNearestWalkable": 762,
+    "navLineClear": 763,
+    "navHeapPush": 764,
+    "navHeapPop": 765,
+    "findAutoPath": 766,
+    "setAutoDestination": 767,
+    "stopAutoPath": 768,
+    "autoPathVector": 769,
+    "updateMinimap": 770,
+    "openLocalMap": 771,
+    "drawGround": 772,
+    "drawProp": 773,
+    "drawWorldProp": 774,
+    "drawBuilding": 775,
+    "drawHeldWeapon": 776,
+    "drawClassSignature": 777,
+    "drawActor": 790,
+    "monsterShape": 833,
+    "monsterSpecial": 919,
+    "drawMonster": 939,
+    "addEffect": 952,
+    "killEnemy": 953,
+    "shieldBaseForTier": 1110,
+    "shieldBlockForClass": 1111,
+    "armorBaseForTier": 1115,
+    "getItemMaxSockets": 1116,
+    "helmBaseForTier": 1117,
+    "weaponBaseRecord": 1140,
+    "weaponBaseForTier": 1141,
+    "weaponBaseForEnglish": 1142,
+    "weaponBaseDisplay": 1143,
+    "effectiveMagicFind": 1149,
+    "rollRarity": 1150,
+    "areaItemLevel": 1151,
+    "uniqueMonsterLevel": 1165,
+    "uniqueEligibleRows": 1166,
+    "makeCatalogUniqueItem": 1170,
+    "makeGreenSetItem": 1386,
+    "makeItem": 1392,
+    "detectRuneword": 1430,
+    "rollRuneId": 1433,
+    "rollGemTier": 1434,
+    "makeSocketItem": 1435,
+    "socketBonus": 1436,
+    "openSockets": 1437,
+    "chooseSocketTarget": 1438,
+    "insertSocketItem": 1439,
+    "removeSocketItems": 1440,
+    "useRunewordTeleport": 1441,
+    "useQuickSlot": 1443,
+    "consumeStackItem": 1444,
+    "assignQuickSlot": 1445,
+    "setDifficulty": 1446,
+    "openDifficulty": 1447,
+    "makeBootItem": 1448,
+    "itemStats": 1455,
+    "addInventoryItem": 1456,
+    "pickupDrop": 1464,
+    "addStashItem": 1465,
+    "isEquipped": 1466,
+    "destroyItem": 1467,
+    "inventoryCategory": 1468,
+    "setInventoryFilter": 1469,
+    "openInventory": 1470,
+    "openEquipment": 1471,
+    "equipItem": 1472,
+    "unequipItem": 1473,
+    "openRunewordGuide": 1474,
+    "openStash": 1475,
+    "breakpointStatus": 1476,
+    "classBreakpointText": 1477,
+    "openCharacter": 1478,
+    "addStat": 1479,
+    "currentSkills": 1488,
+    "recommendedSkillOrder": 1489,
+    "classSkillTreeBonus": 1497,
+    "effectiveSkillRank": 1498,
+    "classSkillDataList": 1499,
+    "classSkillHardRank": 1500,
+    "classSkillSynergyBonus": 1501,
+    "classSkillSynergyMultiplier": 1502,
+    "classSkillSynergyBonusFromSource": 1503,
+    "amazonEffectiveRank": 1504,
+    "assassinEffectiveRank": 1505,
+    "barbarianEffectiveRank": 1506,
+    "necromancerEffectiveRank": 1507,
+    "druidEffectiveRank": 1508,
+    "paladinEffectiveRank": 1509,
+    "sorceressEffectiveRank": 1510,
+    "amazonRank": 1511,
+    "amazonPrereqMet": 1512,
+    "amazonCanLearn": 1513,
+    "amazonSkillIndex": 1514,
+    "roundToDecimal": 1515,
+    "getBaseIncrement": 1516,
+    "setSpecialStats": 1517,
+    "getSynergySkill": 1518,
+    "setSkillStats": 1519,
+    "barbarianRank": 1529,
+    "barbarianIndex": 1530,
+    "barbarianPrereqMet": 1531,
+    "barbarianCanLearn": 1532,
+    "barbarianSynergyRank": 1533,
+    "barbarianStat": 1534,
+    "barbarianMasteryBonus": 1563,
+    "barbarianSpecial": 1564,
+    "assassinRank": 1575,
+    "assassinIndex": 1576,
+    "assassinPrereqMet": 1577,
+    "assassinCanLearn": 1578,
+    "assassinSynergyFor": 1579,
+    "assassinSynergyMultiplier": 1580,
+    "assassinStat": 1581,
+    "assassinStatWithSynergy": 1613,
+    "necromancerRank": 1622,
+    "necromancerIndex": 1623,
+    "necromancerPrereqMet": 1624,
+    "necromancerCanLearn": 1625,
+    "necromancerStat": 1626,
+    "necromancerSpecial": 1658,
+    "necromancerSynergyBonus": 1659,
+    "castNecromancerSkill": 1660,
+    "applyRecommendedSkills": 1673,
+    "resetSkills": 1674,
+    "classTreeRank": 1675,
+    "amazonPassiveRank": 1676,
+    "assassinPassiveRank": 1677,
+    "barbarianPassiveRank": 1678,
+    "paladinRank": 1687,
+    "paladinIndex": 1688,
+    "paladinPrereqMet": 1689,
+    "paladinCanLearn": 1690,
+    "paladinSynergy": 1691,
+    "paladinStat": 1692,
+    "paladinSpecial": 1693,
+    "castPaladinSkill": 1694,
+    "sorceressRank": 1710,
+    "sorceressIndex": 1711,
+    "sorceressPrereqMet": 1712,
+    "sorceressCanLearn": 1713,
+    "sorceressStat": 1714,
+    "castSorceressSkill": 1715,
+    "druidRank": 1717,
+    "druidIndex": 1718,
+    "druidPrereqMet": 1719,
+    "druidCanLearn": 1720,
+    "druidSynergy": 1721,
+    "druidStat": 1722,
+    "druidSpecial": 1754,
+    "castDruidSkill": 1755,
+    "summonCombatAlly": 1770,
+    "updateCombatAllies": 1780,
+    "treeSkillList": 1792,
+    "treeSkillBar": 1793,
+    "treeSkillRank": 1794,
+    "assignTreeSkill": 1795,
+    "refreshTreeSkillButtons": 1796,
+    "chooseTreeSkillSlot": 1797,
+    "castTreeSkill": 1798,
+    "castBarbarianSkill": 1813,
+    "openSkillTree": 1850,
+    "upgradeSkill": 1851,
+    "questMarker": 1852,
+    "questProgress": 1853,
+    "openNpc": 1854,
+    "acceptQuest": 1861,
+    "turnInQuest": 1862,
+    "drawAtmosphere": 1863,
+    "draw": 1864,
+    "bossSpecial": 1870,
+    "eliteSpecial": 1890,
+    "styleRadius": 1915,
+    "update": 1916,
+    "combatKillCheck": 1929,
+    "playerHit": 1930,
+    "attack": 1931,
+    "inAimFan": 1932,
+    "chooseTarget": 1933,
+    "skillSynergyBonus": 1935,
+    "skill": 1936,
+    "openWaypoint": 1988,
+    "interact": 1989,
+    "showModal": 1990,
+    "openMap": 1992,
+    "chooseClass": 1993,
+    "openClassSelect": 2002,
+    "sceneNeedsContinuousLoop": 2004,
+    "targetFrameInterval": 2012,
+    "scheduleFrame": 2017,
+    "stopFrame": 2018,
+    "frame": 2019,
+    "wakeGameLoop": 2029,
+    "pauseGameForBackground": 2030,
+    "resumeGameFromBackground": 2039,
+    "begin": 2053,
+    "joyMove": 2058,
+    "joyEnd": 2058
+  },
+  "projectFiles": [
+    "README.md",
+    "assets",
+    "audit",
+    "game.js",
+    "index.html",
+    "manifest.webmanifest",
+    "style.css",
+    "sw.js"
+  ]
+}
