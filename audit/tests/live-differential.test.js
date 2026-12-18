@@ -54,9 +54,11 @@ test('live playerHit adds Critical Strike and Deadly Strike instead of D2 overla
   g.player.deadlyStrike = 50;
   g.player.damage = 100;
   g.player.dex = 25;
-  const enemy = {hp:10000,defense:0,faction:'野兽',resist:{},alive:true};
+  // Keep the test focused on critical-strike stacking: level advantage makes the hit roll deterministic at the 95% cap.
+  g.player.level = 99;
+  const enemy = {hp:10000,defense:0,level:1,faction:'野兽',resist:{},alive:true};
   const result = g.playerHit(enemy,100,'physical');
-  // The adapter fixes Math.random at 0.8: current code sees 100% after simple addition.
+  // The adapter fixes Math.random at 0.8: hit succeeds at the 95% cap; critical chance remains 100%.
   assert.equal(result.critical,true);
   assert.equal(result.dmg,180);
   assert.equal(R.d2CombinedCriticalChance(50,50),75);
@@ -405,4 +407,17 @@ test('gear aggregation does not double-count duplicated stat keys', () => {
 test('static scanner detects no duplicate equipment aggregation keys', () => {
   const registry=require('../reports/field-registry.json');
   assert.deepEqual(registry.duplicateAggregationKeys,[]);
+});
+
+test('live spell-style elemental hits bypass physical attack-rating checks', () => {
+  const g = loadGameSnapshot({random:()=>0.9});
+  g.player.level = 1;
+  g.player.dex = 0;
+  g.player.attackRating = 0;
+  g.player.critChance = 0;
+  g.player.deadlyStrike = 0;
+  const enemy = {hp:10000,defense:999999,level:85,faction:'恶魔',resist:{fire:0},alive:true};
+  const result = g.playerHit(enemy,100,'fire');
+  assert.notEqual(result.miss,true);
+  assert.ok(result.dmg > 0);
 });
