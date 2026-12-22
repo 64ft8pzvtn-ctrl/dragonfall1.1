@@ -1,0 +1,872 @@
+[
+  {
+    "field": "attackerTakesLightning",
+    "occurrences": 5,
+    "lines": [
+      698,
+      704,
+      1203,
+      1242,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "blindTarget",
+    "occurrences": 3,
+    "lines": [
+      74,
+      698,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "chainLightningChance",
+    "occurrences": 3,
+    "lines": [
+      698,
+      1284,
+      1336
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "chainLightningWhenStruck",
+    "occurrences": 3,
+    "lines": [
+      698,
+      1284,
+      1336
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "chargedBoltChance",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1317
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "chargedBoltWhenStruck",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1317
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "coldAbsorbPerLevel",
+    "occurrences": 1,
+    "lines": [
+      1296
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "coldDuration",
+    "occurrences": 2,
+    "lines": [
+      1354,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "coldMastery",
+    "occurrences": 1,
+    "lines": [
+      1358
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "coldSkillDamage",
+    "occurrences": 3,
+    "lines": [
+      1326,
+      1358,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "enchantWhenStruck",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1315
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "enemyFireResist",
+    "occurrences": 2,
+    "lines": [
+      1358,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "enemyLightningResist",
+    "occurrences": 2,
+    "lines": [
+      1358,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "enhancedDefense",
+    "occurrences": 21,
+    "lines": [
+      74,
+      698,
+      704,
+      1179,
+      1189,
+      1246,
+      1247,
+      1252,
+      1284,
+      1290,
+      1296,
+      1307,
+      1315,
+      1316,
+      1341,
+      1342,
+      1343,
+      1344,
+      1366,
+      1377,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "fasterBlockRate",
+    "occurrences": 6,
+    "lines": [
+      72,
+      698,
+      1298,
+      1303,
+      1342,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "fireBall",
+    "occurrences": 3,
+    "lines": [
+      1364,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "fireMastery",
+    "occurrences": 3,
+    "lines": [
+      1358,
+      1364,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "fireWall",
+    "occurrences": 3,
+    "lines": [
+      1364,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "freezeTarget",
+    "occurrences": 6,
+    "lines": [
+      74,
+      698,
+      704,
+      1265,
+      1317,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "frostNovaChance",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1302
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "frostNovaOnStrike",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1302
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "glacialSpikeChance",
+    "occurrences": 1,
+    "lines": [
+      1325
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "glacialSpikeWhenStruck",
+    "occurrences": 1,
+    "lines": [
+      1325
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "holyBoltChance",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1289
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "holyBoltOnStrike",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1289
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "iceBlastChance",
+    "occurrences": 1,
+    "lines": [
+      1308
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "iceBlastOnStrike",
+    "occurrences": 1,
+    "lines": [
+      1308
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "increasedChanceBlock",
+    "occurrences": 2,
+    "lines": [
+      1367,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "indestructible",
+    "occurrences": 7,
+    "lines": [
+      74,
+      698,
+      1303,
+      1308,
+      1314,
+      1354,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "lightningMastery",
+    "occurrences": 1,
+    "lines": [
+      1358
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "magicArrow",
+    "occurrences": 2,
+    "lines": [
+      1324,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "magicDamage",
+    "occurrences": 4,
+    "lines": [
+      698,
+      1314,
+      1324,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "meleeDefense",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1301
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "meteor",
+    "occurrences": 5,
+    "lines": [
+      1364,
+      1443,
+      1725,
+      1731
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "missileDefense",
+    "occurrences": 6,
+    "lines": [
+      70,
+      698,
+      1301,
+      1357,
+      1366,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "novaChance",
+    "occurrences": 3,
+    "lines": [
+      698,
+      1290,
+      1324
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "novaWhenStruck",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1290
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "openWounds",
+    "occurrences": 5,
+    "lines": [
+      74,
+      698,
+      704,
+      1226,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "poisonSkillDamage",
+    "occurrences": 2,
+    "lines": [
+      1369,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "preventMonsterHeal",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1310
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "runSpeed",
+    "occurrences": 22,
+    "lines": [
+      698,
+      704,
+      1224,
+      1232,
+      1238,
+      1253,
+      1261,
+      1268,
+      1274,
+      1285,
+      1291,
+      1306,
+      1318,
+      1327,
+      1333,
+      1350,
+      1352,
+      1366,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "slowTarget",
+    "occurrences": 5,
+    "lines": [
+      698,
+      704,
+      1213,
+      1258,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "staminaDrainPct",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "staminaRegen",
+    "occurrences": 7,
+    "lines": [
+      698,
+      704,
+      1261,
+      1274,
+      1300,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "staminaRegenPerLevel",
+    "occurrences": 1,
+    "lines": [
+      1333
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "staticFieldChance",
+    "occurrences": 3,
+    "lines": [
+      698,
+      1282,
+      1309
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "staticFieldWhenStruck",
+    "occurrences": 3,
+    "lines": [
+      698,
+      1282,
+      1309
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "teleportCharges",
+    "occurrences": 2,
+    "lines": [
+      1338,
+      1443
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": false,
+    "itemLabelLine": 1443,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "weakenChance",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1304
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  },
+  {
+    "field": "weakenOnStrike",
+    "occurrences": 2,
+    "lines": [
+      698,
+      1304
+    ],
+    "playerLines": [],
+    "gearLines": [],
+    "itemStatLines": [],
+    "explicitAggregateList": true,
+    "itemLabelLine": null,
+    "likelyNeedsConsumerReview": true,
+    "status": "no-direct-runtime-consumer-found",
+    "note": "静态扫描未找到直接 player.field / gear.field / item.stats.field 运行消费；可能是数据展示、动态索引、预先折入底材或未实现机制，需人工追踪。"
+  }
+]
