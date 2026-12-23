@@ -269,3 +269,9 @@
 .item-card small,.item-card p{position:relative;z-index:1}
 .item-card button{box-shadow:inset 0 1px 0 rgba(255,230,180,.12),0 2px 4px rgba(0,0,0,.35)}
 @media(max-width:700px){.item-card{padding-left:68px;min-height:104px}.item-art{left:6px;width:54px;height:62px}}
+
+.auto-pickup-panel{margin:10px 0 14px;padding:12px;border:1px solid #756342;border-radius:9px;background:rgba(22,25,23,.92)}
+.auto-pickup-panel>p{font-size:12px;color:#c5b99f;margin:6px 0 10px}
+.auto-pickup-options{display:flex;flex-wrap:wrap;gap:8px 16px}
+.auto-pickup-options label{display:inline-flex;align-items:center;gap:5px;font-size:13px;white-space:nowrap}
+.auto-pickup-options input{accent-color:#c8a45c}
